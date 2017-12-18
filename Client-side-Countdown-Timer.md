@@ -5,12 +5,17 @@ One day your boss tells you to build a countdown timer for whatever stupid promo
 Besides Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language, eh?
 
 Hope this saves you.
+### HTML
+````html
+<div id="timer"></div>
+````
 
 ### JavaScript
 ````javascript
 "use strict";
 
-var deadline = "Wed, 29 June 2016 18:30:00 GMT-04:00";
+//Set "GMT-04:00" during Daylight Saving Time (Mar - Nov)
+var deadline = "Mon, 24 Dec 2018 00:00:00 GMT-05:00";
 
 function getEndTime(endtime) {
   var t = Date.parse(endtime) - (new Date()).getTime();
@@ -28,24 +33,29 @@ function getEndTime(endtime) {
     days: days
   };
 }
+
 function countdown(id, endtime) {
   var clock = document.getElementById(id);
   var timeinterval = setInterval(function() {
     var end = getEndTime(endtime);
     var remain = end.t;
+
+    // Formatting number to have two digits with 0 prefixed
     var days = ("0" + end.days).slice(-2);
     var hours = ("0" + end.hours).slice(-2);
     var minutes = ("0" + end.minutes).slice(-2);
     var seconds = ("0" + end.seconds).slice(-2);
+
+    // No need to use html table but some font-family have digits with different width. It makes numbers twitch every second.. So give enough space between numbers if you don't use table.
     clock.innerHTML = '<table>' +
-                        '<tr class="days">' +
+                        '<tr>' +
                           '<td colspan="2">' + days +'</td><td>days</td>' +
                         '</tr>' +
-                        '<tr class="hours">' +
+                        '<tr>' +
                           '<td>' + hours + ':</td><td>' + minutes + ':</td><td>' + seconds + '</td>' +
                         '</tr>' +
-                        '<tr class="units">' +
-                          '<td>hrs</td><td>min</td><td>sec</td>' +
+                        '<tr>' +
+                          '<td>H</td><td>M</td><td>S</td>' +
                         '</tr>' +
                       '</table>';
     if (remain <= 1000) {
