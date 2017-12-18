@@ -1,7 +1,8 @@
 # How to build global countdown timer using JavaScript
 
 One day your boss tells you to build a countdown timer for whatever stupid promotions. She doesn't know you don't have access to server-side language and you're sick of explaining it over and over again.
-Wait.. Canada is multi-timezone country so how can I get it work the same way in different timezones using stupid client-side language?
+
+Besides Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language?
 
 Here's my solution.
 
