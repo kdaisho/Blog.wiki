@@ -1,1 +1,1 @@
-[Home](https://www.github.com/kdaisho/blog/home)
+[Home](https://www.github.com/kdaisho/Blog/wiki)
