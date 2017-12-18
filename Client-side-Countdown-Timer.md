@@ -1,8 +1,8 @@
 # How to build global countdown timer using JavaScript
 
-One day your boss tells you to build a countdown timer for whatever stupid promotions. She doesn't know you don't have access to server-side language and you're sick of explaining it over and over again.
+One day your boss tells you to build a countdown timer for whatever stupid promotions. Then she adds the timer has to end at the same time across Canada. She doesn't that know you don't have access to server-side language and you're sick of explaining it over and over again.
 
-Besides Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language, eh?
+Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language, eh?
 
 Hope this saves you.
 ### HTML
@@ -46,7 +46,7 @@ function countdown(id, endtime) {
     var minutes = ("0" + end.minutes).slice(-2);
     var seconds = ("0" + end.seconds).slice(-2);
 
-    // No need to use html table but some font-family have digits with different width. It makes numbers twitch every second.. So give enough space between numbers if you don't use table.
+    // Inserting timer
     clock.innerHTML = '<table>' +
                         '<tr>' +
                           '<td colspan="2">' + days +'</td><td>days</td>' +
@@ -65,3 +65,6 @@ function countdown(id, endtime) {
 }
 countdown('timer', deadline);
 ````
+
+I used html table in the example above but there's no need to use it at all. But some type of fonts have letters with different width and it makes numbers twitch every time it is inserted.
+To prevent this give enough space between numbers or use table like the example above.
