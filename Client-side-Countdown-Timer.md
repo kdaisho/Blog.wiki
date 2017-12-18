@@ -2,7 +2,8 @@
 
 If you are asked to build a countdown timer but you don't have access to server-side language.
 
-`"use strict";
+````javascript
+"use strict";
 var deadline = "Wed, 29 June 2016 18:30:00 GMT-04:00";
 function getEndTime(endtime) {
   var t = Date.parse(endtime) - (new Date()).getTime();
@@ -45,4 +46,5 @@ function countdown(id, endtime) {
     }
   }, 1000);
 }
-countdown('timer', deadline);`
+countdown('timer', deadline);
+````
