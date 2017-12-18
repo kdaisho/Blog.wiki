@@ -2,13 +2,16 @@
 
 One day your boss tells you to build a countdown timer for whatever stupid promotions. She doesn't know you don't have access to server-side language and you're sick of explaining it over and over again.
 
-Besides Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language?
+Besides Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language, eh?
 
-Here's my solution.
+Hope this saves you.
 
+### JavaScript
 ````javascript
 "use strict";
+
 var deadline = "Wed, 29 June 2016 18:30:00 GMT-04:00";
+
 function getEndTime(endtime) {
   var t = Date.parse(endtime) - (new Date()).getTime();
   // var end = Date.parse(endtime);
