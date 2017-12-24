@@ -126,6 +126,7 @@ In the blocks of code above, I actually added only this part..
         ],
 ````
 and also added that qc3_custom array to PostController.php to use.
+
 PostController.php
 ````php
 public function store(Request $request)
