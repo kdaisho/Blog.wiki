@@ -143,3 +143,4 @@ $post->body = Purifier::clean($request->body, 'qc3_custom');
 ...
 }
 ````
+P.S. Avoid using HTML.TargetBlank => 'true' instead of 'Attr.AllowedFrameTargets' => ['_blank'], it adds target="_blank" to all anchor tags so you'll lose your choice.
