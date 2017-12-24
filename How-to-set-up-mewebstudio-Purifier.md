@@ -45,7 +45,7 @@ return [
         ],
         'qc3_custom' => [
             'Attr.EnableID' => 'true',
-            'HTML.TargetBlank' => 'true',
+            'Attr.AllowedFrameTargets' => ['_blank'],
             'HTML.SafeIframe'      => 'true',
             'URI.SafeIframeRegexp' => '%^(http://|https://|//)(www.youtube.com/embed/|player.vimeo.com/video/|www.google.com/maps/embed)%',
         ],
@@ -120,7 +120,7 @@ In the blocks of code above, I actually added only this part..
 ````php
 'qc3_custom' => [
             'Attr.EnableID' => 'true',
-            'HTML.TargetBlank' => 'true',
+            'Attr.AllowedFrameTargets' => ['_blank'],
             'HTML.SafeIframe'      => 'true',
             'URI.SafeIframeRegexp' => '%^(http://|https://|//)(www.youtube.com/embed/|player.vimeo.com/video/|www.google.com/maps/embed)%',
         ],
