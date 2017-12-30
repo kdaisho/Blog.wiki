@@ -1,10 +1,10 @@
 # How to build global countdown timer using JavaScript
 
-One day your boss tells you to build a countdown timer for whatever stupid promotions. Then she adds the timer has to end at the same time across Canada. She doesn't that know you don't have access to server-side language and you're sick of explaining it over and over again.
+One day your boss tells you to build a countdown timer for whatever promotions. Then she adds that the timer has to end AT THE SAME TIME across provinces. She doesn't that know the fact that you don't and won't have access to server-side languages. You're sick of explaining it over and over again.
 
-Canada is multi-timezone country so how can you get it work the same way in different timezones using client-side language, eh?
+Like everyone knows, Canada is multi-timezone country so how can we get it work the same way in different timezones using client-side language, eh?
 
-Hope this saves you.
+Here's my solution.
 ### HTML
 ````html
 <div id="timer"></div>
