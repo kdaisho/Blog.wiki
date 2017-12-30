@@ -1,1 +1,2 @@
-* 
+* [Countdown Timer](https://github.com/kdaisho/Blog/wiki/Client-side-Countdown-Timer)
+* [scrollIntoView animation is available on Chrome](https://github.com/kdaisho/Blog/wiki/scrollIntoView()-smooth-animation-is-finally-available-on-Chrome)
