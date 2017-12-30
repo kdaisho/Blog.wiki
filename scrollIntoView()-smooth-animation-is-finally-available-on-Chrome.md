@@ -1,5 +1,5 @@
 ## Great News
-IF you are a logger, a logger who cuts down jQuery trees on your sites, plants ones called vanilla in place. Here's our latest win.
+IF you are a logger, a logger who cuts down jQuery trees on your sites, plants clean trees called vanilla in place. Here's our latest win.
 Chrome has silently started to take arguments on scrollIntoView method which almost everyone sets to 'smooth'.
 
 ### jQuery
