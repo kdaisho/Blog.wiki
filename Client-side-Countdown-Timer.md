@@ -68,5 +68,5 @@ countdown('timer', deadline);
 * Pros: You can implement only in HTML and JavaScript.
 * Cons: This timer relies on client's system time as it is written in JS. That means if client's system time is set wrong, timer displays wrong remaining hours. But imagine how many of computers always connected to internet have wrong system time? Look at your phone.
 
-Note: html table is used in the example above but there's no need for you to do the same at all. The reason behind is almost all font types have letters with unique width and it makes displayed hours (especially seconds) TWITCH every second.
-To prevent that you need to give enough space between digits or use table like the example above so that character width won't affect whole layout.
+Note: html table is used in the example above but there's no need for you to do the same at all. The reason behind is almost all font types have letters with unique width and it makes all digits in line (especially seconds) TWITCH every single second.
+To prevent it you need to give enough space between digits OR use table layout so that character width won't affect the whole line.
