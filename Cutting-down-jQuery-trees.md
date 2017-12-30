@@ -1,4 +1,17 @@
-## jQuery
+## Overall
+Take a look at the two files to compare, one is written using jQuery and the other is written only in vanilla JavaScript.
+### File Size
+* jQuery: 5.0KB
+* Vanilla: 5.6KB
+
+Vanilla gets larger file size as I had to write more but it's not really a lot.
+
+### Saved 93KB as a whole
+My portfolio site used to be using jQuery1.11.3 from CDN and it's files size was, even it's minified, 93.71KB*. This is huge as a single JS file for websites like mine which has minimal interactions. Now my JS files are jQuery free so I can remove the hyperlink safely. Bye bye jQuery.
+
+[*jQuery file size](https://mathiasbynens.be/demo/jquery-size)
+
+### jQuery
 ````javascript
 $(document).ready(function() {
 
@@ -152,7 +165,7 @@ $(document).ready(function() {
 });
 ````
 
-## Vanilla
+### Vanilla
 ````javascript
 "use strict";
 
