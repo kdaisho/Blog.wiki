@@ -1,5 +1,5 @@
 ## Overall
-Hi, I've been working on removing jQuery out of my sites and I guess the work is done at this point. Thinking I should keep notes for future me because I know I will forget the details. Reason I want to replace jQuery with vanilla is JavaScript is now good enough to be used everywhere without fallbacks since notorious downloaders called IE keeps unselected by all internet users across countries. Good good.
+Hi, I've been working on removing jQuery out of my sites and I guess the work is done at this point. Thinking I should keep notes for future me because I know I will forget the details. One of the reason I want to replace jQuery with vanilla is JavaScript is now good enough to be used everywhere without fallbacks since notorious downloaders called IE keeps unselected by all internet users across countries. Good good.
 
 Here's outcome. Take a look at the two files to compare, one is written using jQuery and the other is written only in vanilla JavaScript.
 ### File Size
