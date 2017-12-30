@@ -27,7 +27,7 @@ $('.scroll-from').click(function(e) {
     }, 500)
 });
 </script>
-
+````
 ### Vanilla
 ````html
 <!-- From -->
@@ -35,8 +35,11 @@ $('.scroll-from').click(function(e) {
 <a href="#work" class="link">WORK</a>
 
 <!-- To -->
-<section class="about">About Us</section>
-<section class="work">Our Work</section>
+<a class="dest-link"></a>
+<h2 class="about">About Us</h2>
+
+<a class="dest-link"></a>
+<h2 class="work">Our Work</h2>
 
 <script>
 //Get nav-buttons and destination anchor elements then convert them into an array
