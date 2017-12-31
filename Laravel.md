@@ -1,1 +1,2 @@
 * [How to set up mewebstudio Purifier](https://github.com/kdaisho/Blog/wiki/How-to-set-up-mewebstudio-Purifier)
+* [Things to do after modifying .env file](https://github.com/kdaisho/Blog/wiki/Things-to-do-after-modifying-.env-file)
