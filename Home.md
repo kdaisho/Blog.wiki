@@ -1,5 +1,5 @@
-# Welcome to the my blog
-This is a weblog that serves as an archive of tips and techniques to be better developer.
+# Welcome to my blog
+This is a weblog that serves for myself as an archive of tips and knowledges.
 
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
