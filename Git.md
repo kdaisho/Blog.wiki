@@ -1,1 +1,1 @@
-* [When .gitignore now working](https://github.com/kdaisho/Blog/wiki/When-gitignore-not-working)
+* [When .gitignore not working](https://github.com/kdaisho/Blog/wiki/When-gitignore-not-working)
