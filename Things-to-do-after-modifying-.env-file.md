@@ -10,7 +10,7 @@ Then do
 ````
 php artisan config:cache
 ````
-to take advantage of caching on config files to save a couple of milliseconds of loading time.
+to take advantage of caching config files to save a couple of milliseconds of loading time.
 
 Note: if there's links using closures, you can't use caching. All links should be using routing if you want to set cache. You can check your routing list by typing
 ````
