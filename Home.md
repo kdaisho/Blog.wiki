@@ -3,3 +3,4 @@ This is a weblog that serves as an archive of tips and techniques to be better d
 
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
+* [Recipes](http://www.daishodesign.com/JS_Recipes/)
