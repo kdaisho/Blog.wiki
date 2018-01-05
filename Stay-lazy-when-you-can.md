@@ -1,4 +1,5 @@
 Konnichiwa,
+
 In the military, they say whenever you can, walk instead of run. Stand still instead of walk. Lay down on the ground instead of stand still. Sleep instead of just lying down.
 
 Saving energy for what to come is considered as a very positive virtue even it makes you look a bit lazy. The same goes for web development.
