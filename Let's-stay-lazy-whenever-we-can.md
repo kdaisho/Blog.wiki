@@ -13,7 +13,7 @@ Aujourd'hui, 50
 Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-breaking space) between digits and percentage sign to make them behave as one word. Easy-peasy. But what about other special characters like dollar sign or when there are tons of them in the document you get from your copywriter? You can still do it by hand or you might want to use "search and replace" of your text editor but what always happens to you is you get revised version called "latest.docx" after doing it.
 
 Let's save our brain power from repeated, boring and error-prone tasks to allocate resources (time and effort) for real tasks.
-It is important for us to keep thinking to get lazier than we were yesterday because the more we are the more resources available for anything we want.
-
-*** Non-Breaking Space Injector
-[Non-Breaking Space Injector](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
+It is important for us to keep thinking to get lazier than we were yesterday because the more we are the more brain power available for anything we want.
+Here's a helper tool that I built. If you spot errors or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>. Thank you
+### Non-Breaking Space Injector
+Integrator Helper Tool: [Non-Breaking Space Injector](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
