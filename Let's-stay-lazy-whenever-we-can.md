@@ -14,6 +14,9 @@ Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-b
 
 Let's save our brain power from repeated, boring and error-prone tasks to allocate resources (time and effort) for real tasks.
 It is important for us to keep thinking to get lazier than we were yesterday because the more we are the more brain power available for anything we want.
-Here's a helper tool that I built. If you spot errors or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>. Thank you
+
+Here's a helper tool that I built originally for myself. Please use and save a couple of seconds.
+
+If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>. Thank you
 ### Non-Breaking Space Injector
 Integrator Helper Tool: [Non-Breaking Space Injector](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
