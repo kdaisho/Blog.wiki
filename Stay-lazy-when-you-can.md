@@ -10,4 +10,4 @@ You might've been asked to DO SOMETHING by your supervisor or French copywriter 
 Aujourd'hui, 50
 % de rabais
 ````
-Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-breaking space) between digits and percentage sign to make them behave as one word. Easy-peasy. But what about other special characters like dollar sign or when there are tons of them in the document you get from your copywriter? You can still do it by hand or you might want to use "search and replace" of your text editor but you know what? What always happens to me is I get revised version called "latest.docx" after I've done it.
+Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-breaking space) between digits and percentage sign to make them behave as one word. Easy-peasy. But what about other special characters like dollar sign or when there are tons of them in the document you get from your copywriter? You can still do it by hand or you might want to use "search and replace" of your text editor but what always happens to you is you get revised version called "latest.docx" after doing it.
