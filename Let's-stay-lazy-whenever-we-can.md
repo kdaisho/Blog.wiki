@@ -17,6 +17,6 @@ It is important for us to keep thinking to get lazier than we were yesterday bec
 
 Here's a helper tool that I built originally for myself. Please use and save a couple of seconds.
 
-If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>. Thank you
+If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>.
 ### Non-Breaking Space Injector
 Integrator Helper Tool: [Non-Breaking Space Injector](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
