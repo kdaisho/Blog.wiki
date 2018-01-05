@@ -19,4 +19,4 @@ Here's a helper tool that I built for myself as I'm terrible at reading document
 
 If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>.
 ### Non-Breaking Space Injector
-Integrator Helper Tool: [Non-Breaking Space Injector](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
+Integrator Helper Tool: [DEMO](http://www.daishodesign.com/JS_Recipes/nbsp-injector/)
