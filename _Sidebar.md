@@ -2,4 +2,4 @@
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
 * [Git](https://github.com/kdaisho/Blog/wiki/Git)
-* [My Recipes](https://github.com/kdaisho/Blog/wiki/My-Recipes)
+* [My Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/My-Recipes)
