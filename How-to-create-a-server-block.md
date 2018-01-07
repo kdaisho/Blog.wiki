@@ -6,8 +6,9 @@ Creating directories and change directory in one line. `sudo mkdir -p /var/www/d
 \*It looks like the last `/html` is additional. You can (I guess) omit it if you don't like it.
 #### 3. Reassign ownership of the web directories to my normal user account.
 `sudo chown -R $USER:$USER /var/www/daishodesign.com/html`
-#### 4. Create server block file called `daishodesign.com` in `/etc/nginx/sites-available/`
-Let's make it easy. Copy existing file (Say `example.com` if there is) by typing `cp example.com daishodesign.com` then start edit it as shown below.
+#### 4. Create server block file
+Navigate to `/etc/nginx/sites-available/` then create server block file with name of `daishodesign.com`<br>
+\*If you have done the same thing before, just copy existing server block file of other site (Say `example.com` if there is) to make your life easier. Type `cp example.com daishodesign.com` then edit it as shown below.
 ````
 server {
     listen 80;
@@ -25,7 +26,7 @@ server {
 }
 ````
 #### 5. Test and restart Nginx
-If everything is okay you'll get this messages.
+Type `sudo nginx -t` to test what you've done so far. If everything is okay you'll get this messages.
 ````
 nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
 nginx: configuration file /etc/nginx/nginx.conf test is successful
