@@ -33,7 +33,7 @@ nginx: configuration file /etc/nginx/nginx.conf test is successful
 ````
 Restart Nginx with `sudo systemctl restart nginx`
 #### 6. Go back to your local machine
-Open new tab in your teminal. It's time to work on your local machine. Make sure there's `$` sign at the beginning of your command line which shows you are on local machine.
+Open new tab in your teminal. It's time to work on your local machine. Make sure there's `$` sign at the beginning of your command line which shows you are on local machine. On the other hand, if you see `#` sign, you are on remote server so don't do anything crazy.
 #### 7. Modify local host file
 Check if the site is up and running Open hosts file by `sudo nano /etc/hosts` then add a line `xxx.xxx.xx.xxx daishodesign.com www.daishodesign.com` \*Replace `xxx.xxx.xx.xxx` with your server's IP.
 #### 8. Test
