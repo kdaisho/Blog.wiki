@@ -58,6 +58,8 @@ Could not delete non-existent rule (v6)
 Because there wasn't any ALLOWs for HTTP. At this point I noticed there isn't any ALLOWs for SSH access. I opened new window and tried to connect to my server via ssh.
 It failed. That means I let myself be kicked out by firewall I've just set. I should have to do something before time's out.
 `sudo ufw allow ssh`
+OR
+`sudo ufw allow 22/tcp` according to this site (https://www.cyberciti.biz/faq/howto-configure-setup-firewall-with-ufw-on-ubuntu-linux/)
 Rule added for ssh as 22
 ````
 To                         Action      From
