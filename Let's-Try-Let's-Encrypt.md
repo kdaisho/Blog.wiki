@@ -51,8 +51,36 @@ It returned
 Could not delete non-existent rule
 Could not delete non-existent rule (v6)
 ````
+Because there wasn't ALLOWs for HTTP. At this point I noticed there's no ALLOWs for ssh access. I opened new window and tried to connect to my server via ssh.
+It failed. That means I let myself be kicked out by firewall I've just set. I should have to do something before time's out.
+`sudo ufw allow ssh` Rule added.
+````
+To                         Action      From
+--                         ------      ----
+Nginx Full                 ALLOW       Anywhere                  
+22                         ALLOW       Anywhere                  
+Nginx Full (v6)            ALLOW       Anywhere (v6)             
+22 (v6)                    ALLOW       Anywhere (v6)
+````
+:)
+#### Ready to use Certbot to get certificate
+`sudo certbot --nginx -d mybrailler.com -d www.mybrailler.com`
 
+I was asked my email address as it is first time for me. There were a couple of prompt for agreeing their policies. Keep hitting Y.
 
+````
+Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.
+-------------------------------------------------------------------------------
+1: No redirect - Make no further changes to the webserver configuration.
+2: Redirect - Make all requests redirect to secure HTTPS access. Choose this for
+new sites, or if you're confident your site works on HTTPS. You can undo this
+change by editing your web server's configuration.
+-------------------------------------------------------------------------------
+Select the appropriate number [1-2] then [enter] (press 'c' to cancel):
+````
+I chose 2: Redirect as I wanted my users to use encrypt pages.
+
+#### Done
 IMPORTANT NOTES:
  - Congratulations! Your certificate and chain have been saved at:
    /etc/letsencrypt/live/mybrailler.com/fullchain.pem
@@ -69,7 +97,5 @@ IMPORTANT NOTES:
    making regular backups of this folder is ideal.
  - If you like Certbot, please consider supporting our work by:
 ````
-I tried to check ufw status
-`sudo ufw status`
-It returned
-`Status: inactive`
+#### Do dry run to to make sure auto renew is on
+`sudo certbot renew --dry-run`
