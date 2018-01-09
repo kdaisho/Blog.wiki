@@ -23,19 +23,23 @@ Then
 It will uses **29.4 MB** of disk space. You'll get prompt to continue. Hit [Y]
 
 #### Check firewall status
-`sudo ufw status` It returned
-`Status: inactive` again
+I tried to check ufw status
+`sudo ufw status`
+It returned
+`Status: inactive`
 `sudo ufw status verbose`
 `Status: inactive` :(
 So I tried
 `sudo apt-get install ufw`
-Maybe it was not needed at all because status was still inactive after the installation.
+In retropspect it was not needed at all because status was still inactive after the installation.
 
 #### Trying to kick the firewall
-`sudo ufw enable` So it asked
+I found the command online for waking it up.
+`sudo ufw enable`
+It warned me
 `Command may disrupt existing ssh connections. Proceed with operation (y|n)?`
-Yeah right enabling firewall could have myself being kicked out of connection but hit [y]
-Then I tried again
+Yeah right enabling firewall could lead myself being kicked out of connection but I hit [y], no choice.
+I tried checking status again.
 `sudo ufw status`
 `Status: active` :)
 So I added
@@ -44,16 +48,17 @@ So I added
 Rule added
 Rule added (v6)
 ````
-I added to delete regular HTTP as I won't need it anymore. I have `Full` now.
+I added command below to delete regular HTTP as I won't need it anymore. I have `Full` now.
 `sudo ufw delete allow 'Nginx HTTP'`
 It returned
 ````
 Could not delete non-existent rule
 Could not delete non-existent rule (v6)
 ````
-Because there wasn't ALLOWs for HTTP. At this point I noticed there's no ALLOWs for ssh access. I opened new window and tried to connect to my server via ssh.
+Because there wasn't any ALLOWs for HTTP. At this point I noticed there isn't any ALLOWs for SSH access. I opened new window and tried to connect to my server via ssh.
 It failed. That means I let myself be kicked out by firewall I've just set. I should have to do something before time's out.
-`sudo ufw allow ssh` Rule added.
+`sudo ufw allow ssh`
+Rule added for ssh as 22
 ````
 To                         Action      From
 --                         ------      ----
@@ -63,7 +68,7 @@ Nginx Full (v6)            ALLOW       Anywhere (v6)
 22 (v6)                    ALLOW       Anywhere (v6)
 ````
 :)
-#### Ready to use Certbot to get certificate
+#### Use Certbot to get certificate
 `sudo certbot --nginx -d mybrailler.com -d www.mybrailler.com`
 
 I was asked my email address as it is first time for me. There were a couple of prompt for agreeing their policies. Keep hitting Y.
