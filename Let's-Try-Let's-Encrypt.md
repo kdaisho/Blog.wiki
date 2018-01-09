@@ -86,6 +86,7 @@ Select the appropriate number [1-2] then [enter] (press 'c' to cancel):
 I chose 2: Redirect as I wanted my users to use encrypt pages.
 
 #### Done
+````
 IMPORTANT NOTES:
  - Congratulations! Your certificate and chain have been saved at:
    /etc/letsencrypt/live/mybrailler.com/fullchain.pem
