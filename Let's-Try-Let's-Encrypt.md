@@ -11,11 +11,48 @@ gpg: keyserver communications error: unknown pubkey algorithm
 gpg: keyserver receive failed: unknown pubkey algorithm
 Failed to add key.
 ````
-Try this
+I Tried this
 ````
 sudo apt-key adv --recv-key --keyserver keyserver.ubuntu.com YOURKEY
 ````
+And it worked!
+So I continued
+`sudo apt-get update`
+Then
+`sudo apt-get install python-certbot-nginx`
+It will uses **29.4 MB** of disk space. You'll get prompt to continue. Hit [Y]
+
+#### Check firewall status
+`sudo ufw status` It returned
+`Status: inactive` again
+`sudo ufw status verbose`
+`Status: inactive` :(
+So I tried
+`sudo apt-get install ufw`
+Maybe it was not needed at all because status was still inactive after the installation.
+
+#### Trying to kick the firewall
+`sudo ufw enable` So it asked
+`Command may disrupt existing ssh connections. Proceed with operation (y|n)?`
+Yeah right enabling firewall could have myself being kicked out of connection but hit [y]
+Then I tried again
+`sudo ufw status`
+`Status: active` :)
+So I added
+`sudo ufw allow 'Nginx Full'` it returned
 ````
+Rule added
+Rule added (v6)
+````
+I added to delete regular HTTP as I won't need it anymore. I have `Full` now.
+`sudo ufw delete allow 'Nginx HTTP'`
+It returned
+````
+Could not delete non-existent rule
+Could not delete non-existent rule (v6)
+````
+
+
 IMPORTANT NOTES:
  - Congratulations! Your certificate and chain have been saved at:
    /etc/letsencrypt/live/mybrailler.com/fullchain.pem
@@ -32,3 +69,7 @@ IMPORTANT NOTES:
    making regular backups of this folder is ideal.
  - If you like Certbot, please consider supporting our work by:
 ````
+I tried to check ufw status
+`sudo ufw status`
+It returned
+`Status: inactive`
