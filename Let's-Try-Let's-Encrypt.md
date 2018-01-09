@@ -60,7 +60,8 @@ It failed. That means I let myself be kicked out by firewall I've just set. I sh
 `sudo ufw allow ssh`
 OR
 `sudo ufw allow 22/tcp` according to this site [nixCraft](https://www.cyberciti.biz/faq/howto-configure-setup-firewall-with-ufw-on-ubuntu-linux/)
-Rule added for ssh as 22
+
+Rule added for ssh shown below
 ````
 To                         Action      From
 --                         ------      ----
