@@ -2,7 +2,7 @@ If you get this
 ````
 gpg: keyring `/tmp/tmptwv64yji/secring.gpg' created
 gpg: keyring `/tmp/tmptwv64yji/pubring.gpg' created
-gpg: requesting key 75BCA694 from hkp server keyserver.ubuntu.com
+gpg: requesting key XXXXXXX from hkp server keyserver.ubuntu.com
 gpgkeys: key YOURKEY can't be retrieved
 gpg: no valid OpenPGP data found.
 gpg: Total number processed: 0
