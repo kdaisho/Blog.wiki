@@ -1,5 +1,5 @@
 `sudo nano /etc/nginx/nginx.conf`
-
+Edit file below
 ````
 ##
 # `gzip` Settings
