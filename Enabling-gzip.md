@@ -32,7 +32,7 @@ gzip_http_version 1.1;
 gzip_min_length 256;
 gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;
 ````
-Need to add `gzip_min_length 256;` to prevent small files (smaller 256 bytes from being compressed. No benefits compressing those small files.
+Need to add `gzip_min_length 256;` This instruct Nginx not to compress small files (less than 256 bytes) as there's no benefits compressing those tiny files.
 Do test
 `sudo nginx -t`
 Restart Nginx
