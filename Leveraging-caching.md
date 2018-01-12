@@ -44,4 +44,4 @@ Restart nginx
 ````
 sudo systemctl restart nginx
 ````
-Done. Check the result with [GTmetrix](https://gtmetrix.com/) and [PageSpeed Insights[(https://developers.google.com/speed/pagespeed/insights/)
+Done. Check the result with [GTmetrix](https://gtmetrix.com/) and [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
