@@ -1,1 +1,1 @@
-* [Performance is the most important UI consideration](https://)
+* [Performance is the most important UI consideration](https://github.com/kdaisho/Blog/wiki/Performance-is-the-most-important-UI-consideration)
