@@ -10,7 +10,7 @@ mentality which leads to losing number of users by destroying trust between them
 
 #### Leaving site performance as bad as rank F for more than six months proves enough they don't care users at all.
 
-I've been running a couple of websites and they are (were) not really fast. I've tried everything I know to improve page speed but it seemed I hit the ceiling.
+I've been running a couple of websites and they were not really fast. I've tried everything I knew to improve page speed but it seemed I hit the ceiling.
 
 
 *PageSpeed*
