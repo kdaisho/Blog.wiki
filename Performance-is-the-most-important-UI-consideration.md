@@ -6,6 +6,6 @@ When you hear they say
 but if you find they don't do maximum investment to improve site performance, they're definitely having
 > customer-second (maybe third)
 
-mentality which could lead to losing number of users by destroying slowly trust between themselves and users.
+mentality which could lead to losing number of users by destroying trust between themselves and users.
 
 #### Not improving site performance for more than six months proves enough they don't care users at all
