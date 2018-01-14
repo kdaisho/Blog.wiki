@@ -16,17 +16,20 @@ But there's one more trick that I can apply which was leveraging caching and thi
 
 So I did. [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
 
-## Result
+# Result
+## Portfolio Site
 #### Before
-*PageSpeed*
-![PageSpeed](https://user-images.githubusercontent.com/10104683/34920674-3b8fc2c8-f944-11e7-9307-6362adb3c681.jpg)
-
-*Yslow*
-![YSlow](https://user-images.githubusercontent.com/10104683/34920675-3b99f41e-f944-11e7-87c0-7b261f9bc08a.jpg)
+*PageSpeed: C (74%), YSlow: C (79%)*
+![PageSpeed of portfolio](https://user-images.githubusercontent.com/10104683/34920674-3b8fc2c8-f944-11e7-9307-6362adb3c681.jpg)
 
 #### After
-*PageSpeed*
-![PageSpeed](https://user-images.githubusercontent.com/10104683/34921857-867a58dc-f955-11e7-9ff3-a1f7fd32ad7c.jpg)
+*PageSpeed: C (93%), YSlow: C (89%)*
+![PageSpeed of portfolio](https://user-images.githubusercontent.com/10104683/34921857-867a58dc-f955-11e7-9ff3-a1f7fd32ad7c.jpg)
 
-*Yslow*
-![YSlow](https://user-images.githubusercontent.com/10104683/34921858-8686c748-f955-11e7-8fab-bc528f260451.jpg)
+There was great amount of improvement; PageSpeed by 19% and YSlow by 10%
+
+## Blog
+*PageSpeed: B (87%), YSlow: C (72%)*
+![PageSpeed of Quebec3](https://user-images.githubusercontent.com/10104683/34921891-33ba0e3e-f956-11e7-8e7b-ad2e400877b4.jpg)
+*PageSpeed: A (92%), YSlow: C (73%)*
+![PageSpeed of Quebec3](https://user-images.githubusercontent.com/10104683/34921902-3ddeeaec-f956-11e7-96ec-7496f2f134dc.jpg)
