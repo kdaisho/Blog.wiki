@@ -6,7 +6,7 @@ When you hear they say
 but if you find they are not doing maximum investment to improve site performance, they're definitely having
 > money-first, customer-second (maybe third)
 
-mentality which leads to losing number of users by destroying trust between themselves and users.
+mentality which eventually leads to losing number of users by destroying trust between themselves and users.
 
 #### Leaving site performance as poor as rank F for more than six months proves enough they don't care users at all.
 
