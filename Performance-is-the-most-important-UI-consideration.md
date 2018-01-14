@@ -1,0 +1,3 @@
+Hi, when people talk about UI, they usually mean it's the size of CTAs, text color or contrast for better readability, the position of things like that. But those things often sound to me as lame excuses for driving users in their favour. Word UI is being abused by some business models just to get more clicks on their CTAs for better sales. They often say
+> We're customer centric. 
+is a bullshit unless they do maximum investment to improve site performance.
