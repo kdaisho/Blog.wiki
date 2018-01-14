@@ -6,7 +6,11 @@ When you hear they say
 but if you find they don't do maximum investment to improve site performance, they're definitely having
 > customer-second (maybe third)
 
-mentality which could lead to losing number of users by destroying trust between themselves and users.
+mentality which leads to losing number of users by destroying trust between themselves and users.
 
 #### Leaving site performance as bad as rank F for more than six months proves enough they don't care users at all.
+
+I've been running a couple of websites and they are (were) not really fast. I've tried everything I know to improve page speed but I hit the ceiling.
+
+I try to care my site performance not for my users but for myself. Fast page is satisfying 
 
