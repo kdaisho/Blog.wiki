@@ -8,4 +8,4 @@ but if you find they don't do maximum investment to improve site performance, th
 
 mentality which could lead to losing number of users by destroying trust between themselves and users.
 
-#### Not improving site performance for more than six months proves enough they don't care users at all
+#### Not improving site performance for more than six months proves enough they don't care users at all.
