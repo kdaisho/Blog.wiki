@@ -1,4 +1,4 @@
-When people talk about UI, they often mean it's the size of CTAs, text color or contrast for better readability, page layout or the position of important elements they think important to users and things like that. But those things often sound enough to me as lame excuses for driving the site in their favour. In those circumstances the word `UI` has been abused by marketing just to get more clicks on CTAs for better sales than that of yesterday.
+When people talk about UI, they often mean it's the size of CTAs, text color or contrast for better readability, page layout or the position of important elements they think important to users. But those things often sound enough to me as lame excuses for driving the site in their favour just to get more clicks.
 
 When you hear they say
 > We're customer-centric. 
