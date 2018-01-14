@@ -16,8 +16,10 @@ But there's one more trick that I can apply which was leveraging caching and thi
 
 So I did. [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
 
-# Result
-## Portfolio Site
+# Results
+Let's take a look at the outcome of caching.
+## daishodesign.com
+Portfolio site built on static HTML
 #### Before
 *PageSpeed: C (74%), YSlow: C (79%)*
 ![PageSpeed of portfolio](https://user-images.githubusercontent.com/10104683/34920674-3b8fc2c8-f944-11e7-9307-6362adb3c681.jpg)
@@ -28,8 +30,35 @@ So I did. [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-c
 
 There was great amount of improvement; PageSpeed by 19% and YSlow by 10%
 
-## Blog
+## Quebec3.com
+Blog built on Laravel5.5
+#### Before
 *PageSpeed: B (87%), YSlow: C (72%)*
 ![PageSpeed of Quebec3](https://user-images.githubusercontent.com/10104683/34921891-33ba0e3e-f956-11e7-8e7b-ad2e400877b4.jpg)
+
+#### After
 *PageSpeed: A (92%), YSlow: C (73%)*
 ![PageSpeed of Quebec3](https://user-images.githubusercontent.com/10104683/34921902-3ddeeaec-f956-11e7-96ec-7496f2f134dc.jpg)
+
+Improvement for this site is not so impressive as it was originally not so bad; PageSpeed by 5% and YSlow by 1%. But it's ranked `A` which is very satisfying :)
+
+## MyBrailler.com
+Braille typing practice app built on Angular4
+#### Before
+*PageSpeed: A (95%), YSlow: B (86%)*
+![PageSpeed of MyBrailler](https://user-images.githubusercontent.com/10104683/34921975-6599d1f4-f957-11e7-9697-523c1c6e6348.jpg)
+
+#### After
+*PageSpeed: A (98%), YSlow: A (93%)*
+![PageSpeed of MyBrailler](https://user-images.githubusercontent.com/10104683/34921979-76963268-f957-11e7-996c-ff093b093d16.jpg)
+
+This site was a bit unique compared to others as it is a typing practice website for visually impaired users. It has less images but it runs tons of JavaScript as it is SPA.
+Improvement: PageSpeed by 3%, YSlow by 7%
+
+It lands on A for both criteria.
+
+To sum up, keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engins and you still might hear SEO is the key. But I believe performance is as important factor as SEO because there's obvious benefit to ALL users.
+
+No one on earth complaints about fast website.
+
+Everyone gets benefit out of fast website. Everyone.
