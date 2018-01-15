@@ -15,7 +15,9 @@ Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-b
 Let's save our brain power from repeated, boring and error-prone tasks to allocate resources (time and effort) for real tasks.
 It is important for us to use our brains to get lazier than we were yesterday because the more we are the more brain power available.
 
-Here's a helper tool I built for myself as I'm terrible at reading documents especially if it's written in French. Please incorporate this tool into your daily workflow to save tons of seconds and your brain power.
+Here's a helper tool I built for myself as I'm terrible at reading documents especially if it's written in French. 
+
+Please try to incorporate this tool into your daily workflow to save tons of seconds and your brain power.
 
 If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>.
 ### Non-Breaking Space Injector
