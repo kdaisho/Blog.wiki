@@ -27,7 +27,7 @@ I tweaked caching of 3 sites below.
 
 Let's take a look one by one.
 ## daishodesign.com
-Portfolio site built on static HTML
+Portfolio site built on static HTML with a help from AngularJs(1.5)
 #### Before
 *PageSpeed: C (74%), YSlow: C (79%)*
 ![PageSpeed of portfolio](https://user-images.githubusercontent.com/10104683/34920674-3b8fc2c8-f944-11e7-9307-6362adb3c681.jpg)
