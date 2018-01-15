@@ -19,7 +19,7 @@ But there's one more thing that I could apply. Leveraging caching; this was what
 So I tried it. It was a bit intimidating to me as I'm still new to Nginx. But what would I lose if I fail? [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
 
 # Results
-Let's take a look at what I've got. I'm quite happy with the results and the fact that I didn't destroy my sites.
+I'm quite happy with the results and the fact that I didn't destroy my sites.
 I tweaked caching of 3 sites below.
 * [daishodesign.com](http://daishodesign.com/)
 * [mybrailler.com](https://mybrailler.com/home)
