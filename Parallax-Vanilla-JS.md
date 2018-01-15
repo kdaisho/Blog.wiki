@@ -18,7 +18,7 @@ const html = document.getElementsByTagName('html');
 				const _dot = document.getElementById('dot');
 				console.log(_dot);
 				function MouseWheelHandler(event) {
-					event.preventDefault();
+prevent(event);
 					event.deltaY < 0 ? console.log('scrolling up'):console.log('scrolling down');
 					count++;
 					let newcount = 600;
@@ -49,6 +49,12 @@ const html = document.getElementsByTagName('html');
 					if (newcount < '500') {
 						stopper = true;
 						console.log('stopper: ' + stopper);
+					}
+				}
+var prevent = function prevent(x) {
+					if (!stopper) {
+						console.log('preventing');
+						return x.preventDefault();
 					}
 				}
 ````
