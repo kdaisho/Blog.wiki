@@ -48,7 +48,7 @@ Blog built on Laravel5.5
 *PageSpeed: A (92%), YSlow: C (73%)*
 ![PageSpeed of Quebec3](https://user-images.githubusercontent.com/10104683/34921902-3ddeeaec-f956-11e7-96ec-7496f2f134dc.jpg)
 
-Improvement for this site is not so impressive as it was originally not so bad; PageSpeed by 5% and YSlow by 1%. But it's ranked `A` which is very satisfying :)
+Improvement for this site is not so impressive as it was originally not so bad; PageSpeed by 5% and YSlow by 1%. But it's ranked `A` for PageSpeed which is very satisfying :)
 
 ## [MyBrailler.com](https://mybrailler.com/home)
 Braille typing practice app built on Angular4
