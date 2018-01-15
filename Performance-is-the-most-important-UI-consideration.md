@@ -1,4 +1,4 @@
-When I hear people talk about UI, they often mean it's the size of CTAs, text color or contrast for better readability, page layout or the locations of important elements they think important to users. But those things often sound enough to me as lame excuses for driving the site in their favour just to get more clicks.
+When I hear people talk about UI, they often mean it's the size of CTAs, text color or contrast for better readability, page layout or the location of messages they think important to users. But those things often sound enough to me as lame excuses for driving the site in their favour just to get more clicks.
 
 When you hear they say
 > We're customer-centric. 
