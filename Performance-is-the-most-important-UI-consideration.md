@@ -24,6 +24,7 @@ I leveraged caching of 3 sites below
 * [daishodesign.com](http://daishodesign.com/)
 * [mybrailler.com](https://mybrailler.com/home)
 * [quebec3.com](https://quebec3.com/)
+
 Let's take a look one by one.
 ## daishodesign.com
 Portfolio site built on static HTML
