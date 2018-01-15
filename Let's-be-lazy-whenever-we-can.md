@@ -10,7 +10,7 @@ You might've been asked to DO SOMETHING by your supervisor or French copywriter 
 Aujourd'hui, 50
 % de rabais
 ````
-Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-breaking space) between digits and percentage sign to make them behave as one word. Easy-peasy. But what about other special characters like dollar sign or when there are tons of them in the document you get from your copywriter? You can still do it by hand or you might want to use "search and replace" of your text editor. But you know what always happens to us is we get revised version called "latest.docx" after doing it.
+Of course I know you know how to not let it happen. We can add &amp;nbsp; (non-breaking space) between digits and percentage sign to make them behave as one word. Easy-peasy. But what about other special characters like dollar sign or when there are tons of them in the document you get from your copywriter? You can still do it by hand or if you know a little bit of regex you'll apply "search and replace" of your text editor. But you know what always happens to us is we get revised version called "latest.docx" after doing it.
 
 Let's save our brain power from repeated, boring and error-prone tasks to allocate resources (time and effort) for real tasks.
 It is important for us to use our brains to get lazier than we were yesterday because the more we are the more brain power available.
