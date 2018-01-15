@@ -38,7 +38,7 @@ Portfolio site built on static HTML with a help from AngularJs(1.5)
 *PageSpeed: C (93%), YSlow: C (89%)*
 ![PageSpeed of portfolio](https://user-images.githubusercontent.com/10104683/34921857-867a58dc-f955-11e7-9ff3-a1f7fd32ad7c.jpg)
 
-There was great amount of improvement; PageSpeed by 19% and YSlow by 10%
+There's a hit!; Improving PageSpeed by 19% and YSlow by 10%
 
 ## [Quebec3.com](https://quebec3.com/)
 Blog built on Laravel5.5
