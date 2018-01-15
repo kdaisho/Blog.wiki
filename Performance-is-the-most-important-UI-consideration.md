@@ -19,7 +19,7 @@ But there's one more trick that I could apply. Leveraging caching; this was what
 So I did. [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
 
 # Results
-Let's take a look at the outcome of caching.
+Let's take a look at what I got.
 ## daishodesign.com
 Portfolio site built on static HTML
 #### Before
