@@ -5,7 +5,7 @@ In the military they say whenever you can, walk rather than run. Stay rather tha
 Saving energy for what to come is considered very important even it would make you look a lazy person.<br>The same goes for web development.
 
 ---
-You might've been asked to DO SOMETHING by your supervisor or French copywriter to stop unexpected line break from happening. Let's say this French line "Aujourd'hui, 50 % de rabais" breaks at right before the percentage sign on small devices. It looks bad.
+You might've been asked to DO SOMETHING by your supervisor or French copywriter to stop unexpected line break in French copy. Let's say this French line "Aujourd'hui, 50 % de rabais" breaks at right before the percentage sign on small devices. It looks bad.
 ````
 Aujourd'hui, 50
 % de rabais
