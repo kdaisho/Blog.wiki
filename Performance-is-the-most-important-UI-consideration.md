@@ -1,4 +1,4 @@
-When I hear non-tech people (marketing) discuss about website UI, they often mean it's the size of CTAs, color contrast for better readability, page layout or the location of messages they think important to users. But those things often sound falsy to me as they are lame excuses for driving both site and users in their favour just to get more clicks.
+When I hear non-tech people (marketing) discuss about website UI, they often mean it's the size of CTAs, text contrast for better readability, page layout or the location of messages they think important to users. But those things often sound falsy to me as they are lame excuses for driving both site and users in their favour just to get more clicks.
 
 When you hear they say
 > We're customer-centric. 
