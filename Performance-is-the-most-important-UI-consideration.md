@@ -12,7 +12,9 @@ strategy model which eventually leads to losing number of users by destroying tr
 
 ***
 # In My Case
-I've been running a couple of websites and they were not fast at all. One of them is my portfolio site and its grade for PageSpeed was C (74%) and YSlow was also C (79%) on [GTmetrix](https://gtmetrix.com/). I've tried a couple of tricks I knew to improve both of them but it seemed I've hit the ceiling at some point. It was some times ago.
+I've been running a couple of websites and I admit they were not fast enough for me to complain other business models for being slow.
+
+One of them is my portfolio site and its rank for PageSpeed was C (74%) and YSlow was also C (79%) on [GTmetrix](https://gtmetrix.com/). I've tried a couple of tricks I knew to improve both of them but it seemed I've hit the ceiling at some point. It was some times ago.
 
 But there's one more thing that I could apply. Leveraging caching; this was what GTmetrix suggested to me.
 
