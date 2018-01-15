@@ -19,7 +19,7 @@ Here's a helper tool I built for myself as I'm terrible at reading documents esp
 
 Please try to incorporate this tool into your daily workflow to save tons of seconds and your brain power.
 
-If you spot any error or you have requests let me know at <a mailto="info@daishodesign.com">info@daishodesign.com</a>.
+If you spot any error or you have requests let me know at <a mailto="daishokomiyama@mgail.com">daishokomiyama@gmail.com</a>.
 ### Non-Breaking Space Injector
 Integrator Helper Tool:
 [Repository](https://github.com/kdaisho/French-Formatter/),
