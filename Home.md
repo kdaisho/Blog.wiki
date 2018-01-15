@@ -1,4 +1,3 @@
-# Welcome to my blog
 Archive of tips and learns
 ## [Performance is the most important UI consideration](https://github.com/kdaisho/Blog/wiki/Performance-is-the-most-important-UI-consideration)
 When I hear people talk about UI, they often mean it's the size of CTAs, color contrast for better readability, page layout or the location of messages they think important to users. But those things...
