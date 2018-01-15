@@ -63,7 +63,7 @@ Braille typing practice app built on Angular4
 This site is a unique one compared to others as it is a typing practice website for visually impaired users. It has less images but it runs tons of JavaScript as it is SPA.
 Improvement: PageSpeed by 3%, YSlow by 7%
 
-It lands on A for both criteria. Nearly perfect :)
+It lands on `A` for both criteria. Nearly perfect :)
 
 # To sum up
 Keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engins and you still might hear SEO is the key.
