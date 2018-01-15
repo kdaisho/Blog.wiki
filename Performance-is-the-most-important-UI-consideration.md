@@ -72,6 +72,6 @@ Keep seeking for room to improve your site performance is the quality of must-ha
 
 I'm starting to know from my experiences performance is as an important factor as SEO because not like SEO, there's obvious benefit to ALL users.
 
-Some think (including myself) pages filled with bunch of obvious search keywords as shit, but no one on earth complaints about lightweight website for being fast.
+Some think (including myself) webpages filled with obvious search keywords as shit, but no one on earth complaints about lightweight website for being fast.
 
 Everyone gets benefit. EVERYONE.
