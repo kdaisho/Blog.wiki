@@ -19,7 +19,7 @@ But there's one more trick that I could apply. Leveraging caching; this was what
 So I tried it. It was a bit intimidating to me as I'm still new to Nginx. But what would I lose if I fail? [Leveraging Caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
 
 # Results
-Let's take a look at what I got. I'm happy with the result and the fact that I didn't destroy the sites.
+Let's take a look at what I've got. I'm happy with the result and the fact that I didn't destroy the sites.
 ## daishodesign.com
 Portfolio site built on static HTML
 #### Before
