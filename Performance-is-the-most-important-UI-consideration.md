@@ -72,4 +72,4 @@ I believe performance is as an important factor as SEO because not like SEO, the
 
 Some think (including myself) pages filled with bunch of obvious search keywords as shit, but no one on earth complaints about lightweight website for being fast.
 
-Everyone gets benefit. Everyone.
+Everyone gets benefit. EVERYONE.
