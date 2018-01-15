@@ -3,10 +3,10 @@ When I hear people talk about UI, they often mean it's the size of CTAs, text co
 When you hear they say
 > We're customer-centric. 
 
-but if you find they are not doing maximum investment to improve site performance, they're definitely having
+but if you find they are not doing maximum investment to improve site performance, they're probably having
 > money-first, customer-second (maybe third)
 
-mentality which eventually leads to losing number of users by destroying trust between themselves and users.
+strategy model which eventually leads to losing number of users by destroying trust between themselves and users.
 
 #### Leaving site performance as poor as rank F for more than six months proves enough they don't care users at all.
 
