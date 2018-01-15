@@ -74,4 +74,4 @@ I'm starting to know from my experiences performance is as an important factor a
 
 Some might think (including myself) webpages filled with obvious search keywords as shit, but no one on earth complaints about lightweight website for being fast.
 
-Everyone can get benefit. Literally EVERYONE that's what differs from SEO.
+Everyone can get benefit. Literally EVERYONE. That's what differs from SEO.
