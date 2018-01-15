@@ -1,6 +1,6 @@
 Konnichiwa,
 
-In the military, they say whenever you can, walk rather than run. Stay rather than walk. Lay down on the ground rather than standing. Take a nap rather than just lying down.
+In the military they say whenever you can, walk rather than run. Stay rather than walk. Lay down on the ground rather than standing. Take a nap rather than just lying down.
 
 Saving energy for what to come is considered very important even it would make you look a lazy person.<br>The same goes for web development.
 
