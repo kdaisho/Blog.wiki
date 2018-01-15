@@ -60,7 +60,7 @@ Braille typing practice app built on Angular4
 *PageSpeed: A (98%), YSlow: A (93%)*
 ![PageSpeed of MyBrailler](https://user-images.githubusercontent.com/10104683/34921979-76963268-f957-11e7-996c-ff093b093d16.jpg)
 
-This site was a bit unique compared to others as it is a typing practice website for visually impaired users. It has less images but it runs tons of JavaScript as it is SPA.
+This site is a unique one compared to others as it is a typing practice website for visually impaired users. It has less images but it runs tons of JavaScript as it is SPA.
 Improvement: PageSpeed by 3%, YSlow by 7%
 
 It lands on A for both criteria. Nearly perfect :)
