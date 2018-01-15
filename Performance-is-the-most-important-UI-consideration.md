@@ -20,7 +20,7 @@ So I tried it. It was a bit intimidating to me as I'm still new to Nginx. But wh
 
 # Results
 Let's take a look at what I've got. I'm quite happy with the results and the fact that I didn't destroy my sites.
-I leveraged caching of 3 sites below
+I tweaked caching of 3 sites below.
 * [daishodesign.com](http://daishodesign.com/)
 * [mybrailler.com](https://mybrailler.com/home)
 * [quebec3.com](https://quebec3.com/)
