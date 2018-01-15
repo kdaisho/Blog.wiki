@@ -12,7 +12,7 @@ mentality which eventually leads to losing number of users by destroying trust b
 
 ***
 # In My Case
-I've been running a couple of websites and they were not fast at all. One of them is my portfolio site and its grades for PageSpeed was C (74%) and YSlow was also C (79%) on [GTmetrix](https://gtmetrix.com/). I've tried a couple of tricks I knew to improve both of them but it seemed I've hit the ceiling at some point.
+I've been running a couple of websites and they were not fast at all. One of them is my portfolio site and its grade for PageSpeed was C (74%) and YSlow was also C (79%) on [GTmetrix](https://gtmetrix.com/). I've tried a couple of tricks I knew to improve both of them but it seemed I've hit the ceiling at some point. It was some times ago.
 
 But there's one more trick that I can apply which was leveraging caching and this was what GTmetrix suggested to me.
 
