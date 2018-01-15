@@ -26,7 +26,7 @@ I tweaked caching of 3 sites below.
 * [quebec3.com](https://quebec3.com/)
 
 Let's take a look one by one.
-## daishodesign.com
+## [daishodesign.com](http://daishodesign.com/)
 Portfolio site built on static HTML with a help from AngularJs(1.5)
 #### Before
 *PageSpeed: C (74%), YSlow: C (79%)*
@@ -38,7 +38,7 @@ Portfolio site built on static HTML with a help from AngularJs(1.5)
 
 There was great amount of improvement; PageSpeed by 19% and YSlow by 10%
 
-## Quebec3.com
+## [Quebec3.com](https://quebec3.com/)
 Blog built on Laravel5.5
 #### Before
 *PageSpeed: B (87%), YSlow: C (72%)*
@@ -50,7 +50,7 @@ Blog built on Laravel5.5
 
 Improvement for this site is not so impressive as it was originally not so bad; PageSpeed by 5% and YSlow by 1%. But it's ranked `A` which is very satisfying :)
 
-## MyBrailler.com
+## [MyBrailler.com](https://mybrailler.com/home)
 Braille typing practice app built on Angular4
 #### Before
 *PageSpeed: A (95%), YSlow: B (86%)*
