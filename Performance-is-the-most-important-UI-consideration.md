@@ -68,7 +68,7 @@ Improvement: PageSpeed by 3%, YSlow by 7%
 It lands on `A` for both criteria. Nearly perfect :)
 
 # To sum up
-Keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engines and you still might hear SEO is the key.
+Keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engines and you still might hear SEO is the key for it.
 
 I believe performance is as an important factor as SEO because not like SEO, there's obvious benefit to ALL users.
 
