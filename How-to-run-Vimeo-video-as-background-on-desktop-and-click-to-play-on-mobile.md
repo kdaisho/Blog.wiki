@@ -65,3 +65,5 @@ All you need to do is to instantiate api dynamically in JS, not in HTML then als
 	player.on('finish', showThumbnail);
 }());
 ````
+One thing to add: Event 'ended' is not working on production (it somehow works in local environment though). Instead 'finish' works even it's not on official documentation. They need to fix it.
+[Vimeo Player Doc](https://github.com/vimeo/player.js)
