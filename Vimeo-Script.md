@@ -6,7 +6,7 @@
 		videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
 		player,
 		options = {
-			id: xxxxxxxx,//put your video id
+			id: 250623305,
 			loop: false,
 			autoplay: false,
 			byline: false,
@@ -21,8 +21,9 @@
 	}
 
 	function setForMobile() {
-		//force background false on mobile otherwise won't play
+		//set background false on mobile otherwise won't play
 		options.background = false;
+		options.api = false;
 		//then instantiate
 		player = new Vimeo.Player(videoContainerMobile, options);
 
@@ -49,7 +50,7 @@
 		videoContainerMobile.style.display = 'none';
 	}
 
-	player.on('ended', showThumbnail);
-	//video script ends
+	// player.on('ended', showThumbnail); //mystery: 'ended' doesn't work on production
+	player.on('finish', showThumbnail);
 }());
 ````
