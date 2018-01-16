@@ -1,6 +1,6 @@
-When we hear non-tech people (I mean Marketing) discuss about website UI, they often mean it's the size of CTAs, text contrast for better readability, page layout or the location of messages they think important to users. But those things often sound falsy to me as they are usually lame excuses for driving both website and users in their favour just to get more clicks than yesterday.
+When we hear people discuss about UX, they often mean it's video embedding, parallax effect on homepage, beautiful full-sized photos or copy they think catchy to grab attentions. But those things are not appreciated as expected besides it rather destroy user experiences by forcing users to wait three seconds.
 
-When you hear they say
+When you hear people say
 > We're customer-centric. 
 
 but if you find they are not doing maximum investment to improve site performance, they're probably having
@@ -10,7 +10,7 @@ strategy model which eventually leads to losing number of users by destroying tr
 
 #### Leaving site performance as poor as rank F for more than six months proves enough they don't care users at all.
 
-Stop sweating on it if you don't get any help form marketing as it's not going to work on your own especially if you are mere front-end. We definitely need work together.
+You should stop sweating on it if you don't get any help form marketing as it's not going to work on your own efforts. We definitely need work together.
 
 ***
 # In My Case
