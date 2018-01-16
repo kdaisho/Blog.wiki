@@ -6,7 +6,7 @@
 		videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
 		player,
 		options = {
-			id: 250623305,
+			id: xxxxxxxx,//put your video id
 			loop: false,
 			autoplay: false,
 			byline: false,
