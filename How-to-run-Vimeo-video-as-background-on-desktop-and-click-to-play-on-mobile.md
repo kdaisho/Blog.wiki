@@ -1,3 +1,14 @@
+You get a request. They want video (Vimeo) to run nicely in the background but also want it to run nicely on mobile devices.
+
+It is quite easy if you can focus on only desktop but in reality they want to see on mobile as well.
+
+If you set the parameter background true, the video plays in the background, no sound, autoplay and it loops forever. Nice.
+However, because of the parameter, the video won't play even it is trigger to play. You need another iframe without background parameter, or set it false.
+
+You don't want to write 2 almost identical iframes just for that.
+
+All you need to do is to instantiate api dynamically in JS, not in HTML then also apply options as a set of parameters so that the page won't need to load two iframes.
+
 ````javascript
 (function() {
 	//video script starts
