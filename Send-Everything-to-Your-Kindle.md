@@ -1,6 +1,6 @@
-# Great news for all kindle users.
+# Kindle now accepts HTML (even 5!)
 
-Kindle now accepts HTML (even 5!) as kindle format so you can make your document/book with HTML.
+Good news. Kindle now accepts HTML (even 5!) as kindle format so you can make your document/book with HTML.
 
 I've found an useful tool for converting text to HTML.
 
