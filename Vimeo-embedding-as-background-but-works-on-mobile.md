@@ -83,7 +83,7 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
   function init(el) {
     //set default parameters
     options = {
-      id: xxxxxxxx,//replace with your video id
+      id: 250623305,
       loop: false,
       autoplay: false,
       byline: false,
@@ -101,7 +101,8 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
   }
 
   videoThumbnail.addEventListener('click', function() {
-    playVideo();
+    setViewVideoStart();
+    player.play();
   }, false);
 
   function setViewForMobile() {
@@ -109,23 +110,18 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
     videoContainerDesktop.style.display = 'none';
   }
 
-  function playVideo() {
-    setViewForVideo();
-    player.play();
-  }
-
-  function setViewForVideo() {
+  function setViewVideoStart() {
     videoThumbnail.style.display = 'none';
     videoContainerMobile.style.display = 'block';
   }
 
-  function setViewForVideoEnd() {
+  function setViewVideoEnd() {
     videoThumbnail.style.display = 'block';
     videoContainerMobile.style.display = 'none';
   }
 
-  // player.on('ended', setViewForVideoEnd); //mystery: 'ended' doesn't work on production
-  player.on('finish', setViewForVideoEnd);
+  // player.on('ended', setViewVideoEnd); //mystery: 'ended' doesn't work on production
+  player.on('finish', setViewVideoEnd);
   //<- video script
 }());
 ````
