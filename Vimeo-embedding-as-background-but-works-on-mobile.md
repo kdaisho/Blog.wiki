@@ -17,7 +17,7 @@ All you need to do is to instantiate api dynamically in JS, not in HTML then als
 		videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
 		player,
 		options = {
-			id: 250623305,
+			id: xxxxxxxx,//replace with your video id
 			loop: false,
 			autoplay: false,
 			byline: false,
@@ -67,3 +67,65 @@ All you need to do is to instantiate api dynamically in JS, not in HTML then als
 ````
 One thing to add: Event 'ended' is not working on production (it somehow works in local environment though). Instead 'finish' works even it's not on official documentation. They need to fix it.
 [Vimeo Player Doc](https://github.com/vimeo/player.js)
+
+### Experiment
+````javascript
+(function() {
+  //video script ->
+  var videoContainerDesktop = document.getElementById('iframeForDeskTop'),
+    videoContainerMobile = document.getElementById('reit-vimeo-vid'),
+    videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
+    player,
+    options;
+
+  isMobile() ? init(videoContainerMobile) : init(videoContainerDesktop);
+        
+  function init(el) {
+    //set default parameters
+    options = {
+      id: xxxxxxxx,//replace with your video id
+      loop: false,
+      autoplay: false,
+      byline: false,
+      background: true,
+      title: false
+    };
+
+    if(el === videoContainerMobile) {
+      //set background false on mobile or video won't play
+      options.background = false;
+      setViewForMobile();
+    }
+    //instantiate player with custom parameters
+    player = new Vimeo.Player(el, options);
+  }
+
+  videoThumbnail.addEventListener('click', function() {
+    playVideo();
+  }, false);
+
+  function setViewForMobile() {
+    videoThumbnail.style.display = 'block';
+    videoContainerDesktop.style.display = 'none';
+  }
+
+  function playVideo() {
+    setViewForVideo();
+    player.play();
+  }
+
+  function setViewForVideo() {
+    videoThumbnail.style.display = 'none';
+    videoContainerMobile.style.display = 'block';
+  }
+
+  function setViewForVideoEnd() {
+    videoThumbnail.style.display = 'block';
+    videoContainerMobile.style.display = 'none';
+  }
+
+  // player.on('ended', setViewForVideoEnd); //mystery: 'ended' doesn't work on production
+  player.on('finish', setViewForVideoEnd);
+  //<- video script
+}());
+````
