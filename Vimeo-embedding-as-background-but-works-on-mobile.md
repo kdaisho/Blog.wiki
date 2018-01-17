@@ -83,7 +83,7 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
   function init(el) {
     //set default parameters
     options = {
-      id: 250623305,
+      id: xxxxxxxx,//replace with your video id
       loop: false,
       autoplay: false,
       byline: false,
