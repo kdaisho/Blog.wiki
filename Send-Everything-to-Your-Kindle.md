@@ -1,0 +1,9 @@
+# Great news for all kindle users.
+
+Kindle now accepts HTML (even 5!) as kindle format so you can make your document/book with HTML.
+
+I've found an useful tool for converting text to HTML.
+
+[HTML Cleaner](https://html-cleaner.com/)
+
+Send to your email with kindle, e.g. `youremail@kindle.com.` with your file attached.
