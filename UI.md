@@ -1,1 +1,1 @@
-* [Performance is the most important UI consideration](https://github.com/kdaisho/Blog/wiki/Performance-is-the-most-important-UI-consideration)
+* [Performance is the most important UX consideration](https://github.com/kdaisho/Blog/wiki/Performance-is-the-most-important-UX-consideration)
