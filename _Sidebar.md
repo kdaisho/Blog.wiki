@@ -5,7 +5,7 @@
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
 * [Git](https://github.com/kdaisho/Blog/wiki/Git)
 * [Nginx](https://github.com/kdaisho/Blog/wiki/Nginx)
-* [UX](https://github.com/kdaisho/Blog/wiki/UI)
+* [UX](https://github.com/kdaisho/Blog/wiki/UX)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/_Recipes)
 
