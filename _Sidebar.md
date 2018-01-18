@@ -7,5 +7,5 @@
 * [Nginx](https://github.com/kdaisho/Blog/wiki/Nginx)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
-* [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/_Recipes)
+* [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
 
