@@ -72,8 +72,8 @@ It lands on `A` for both criteria. Nearly perfect :)
 # To sum up
 Keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engines and you still might hear SEO is the key for it.
 
-I'm starting to know from my experiences performance is as an important factor as SEO because not like SEO, there's obvious benefit to ALL users.
+Improving the page performance could be one of shortcuts to improve SEO because search engines are designed to benefit all users by providing what users are looking for in a most effective manner.
 
-Some might think (including myself) webpages filled with obvious search keywords as shit, but no one on earth complaints about lightweight website for being fast.
+Some might think, including myself a homepage filled 3 MB gorgeous parallax effect with 2 seconds of loading time is shit, but no one on earth complaints about lightweight website for being fast.
 
-Everyone can get benefit. Literally EVERYONE. That's what differs from SEO.
+Everyone can get benefit. Literally EVERYONE.
