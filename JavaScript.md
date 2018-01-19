@@ -2,3 +2,4 @@
 * [scrollIntoView animation is available on Chrome](https://github.com/kdaisho/Blog/wiki/scrollIntoView()-smooth-animation-is-finally-available-on-Chrome)
 * [Cutting down jQuery trees](https://github.com/kdaisho/Blog/wiki/Cutting-down-jQuery-trees)
 * [Use tools to be lazy](https://github.com/kdaisho/Blog/wiki/Let's-be-lazy-whenever-we-can)
+* [pageYOffset, scrollY, document.body.innerHeight](https://github.com/kdaisho/Blog/wiki/pageYOffset,-scrollY,-document.body.innerHeight)
