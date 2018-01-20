@@ -1,5 +1,4 @@
-Hello,
-I'm going to write down what I just did for setting up Git Hooks for daishodesign.com.
+This is a note about what I've done for setting up Git Hooks. The website is `daishodesign.com.` domain is already taken and setup.
 
 #### Create a directory
 Create a directory `site-daishodesign.git` under `/var/repo/`
