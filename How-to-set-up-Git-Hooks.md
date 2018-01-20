@@ -27,5 +27,13 @@ Give execution permissions to `post-receive` file
 ````sudo chmod +x post-receive````
 
 #### Add production remote to local git
-**Go back to local**, then add a production remote
+**Go back to local** and navigate to the root directory of your site to add a production remote
 ````git remote add production ssh://root@daishodesign.com/var/repo/site-daishodesign.git````
+
+That's it.
+
+You can push your commits with
+````git push origin master````
+to your Github repo and you can also push all your changes to production with
+````git push production master````
+It's super fast compared to sending all files using a FTP software. Not only it's faster but also safer because you can't miss files that you changed.
