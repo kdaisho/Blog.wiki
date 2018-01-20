@@ -1,4 +1,6 @@
-Hi,<br>this post explains several steps I have done to get `daishodesign.com` up and running on Ubuntu16.04 Nginx web server.
+Hi,
+
+This post explains several steps I have done to get `daishodesign.com` up and running on Ubuntu16.04 Nginx web server.
 #### 1. Connect via SSH to your server
 `ssh root@xxx.xxx.xx.xxx`
 #### 2. Create a directory in /var/www/ then put a test html file
