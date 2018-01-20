@@ -1,5 +1,3 @@
-Hi,
-
 This post explains several steps I have done to get `daishodesign.com` up and running on Ubuntu16.04 Nginx web server.
 #### 1. Connect via SSH to your server
 `ssh root@xxx.xxx.xx.xxx`
