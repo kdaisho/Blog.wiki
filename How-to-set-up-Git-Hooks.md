@@ -2,10 +2,10 @@ This is a note about what I've done for setting up Git Hooks. The website is `da
 [How to create a server block](https://github.com/kdaisho/Blog/wiki/How-to-create-a-server-block)
 
 #### Create a directory
-Create a directory `site-daishodesign.git` under `/var/repo/`
+Create `site-daishodesign.git` under `/var/repo/`
 
 #### Initiate Git
-Initiate with bare flag
+Initiate Git with bare flag
 ````git init --bare````
 The commande above should have created the directory `hooks/`.
 Navigate into it.
