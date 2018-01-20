@@ -1,4 +1,5 @@
 This is a note about what I've done for setting up Git Hooks. The website is `daishodesign.com.` domain is already taken and setup.
+[How to create a server block](https://github.com/kdaisho/Blog/wiki/How-to-create-a-server-block)
 
 #### Create a directory
 Create a directory `site-daishodesign.git` under `/var/repo/`
