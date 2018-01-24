@@ -1,4 +1,4 @@
-When we hear people discuss about UX, they often mean it's video embedding, parallax effect on homepage, beautiful full-sized photos or copy they think catchy to grab attentions. But those things are not appreciated as expected besides it rather destroy user experiences by forcing users to wait three seconds.
+When you hear people around you discuss about UX, they often mean it's video embedding, parallax effect on homepage, beautiful full-sized photos or copy they think catchy to grab attentions. But those things are not appreciated as expected besides it rather destroy user experiences by forcing users to wait three seconds.
 
 When you hear people say
 > We're customer-centric. 
