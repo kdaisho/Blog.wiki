@@ -4,3 +4,4 @@
 * [Use tools to be lazy](https://github.com/kdaisho/Blog/wiki/Let's-be-lazy-whenever-we-can)
 * [pageYOffset, scrollY, document.body.innerHeight](https://github.com/kdaisho/Blog/wiki/pageYOffset,-scrollY,-document.body.innerHeight)
 * [Vimeo api](https://github.com/kdaisho/Blog/wiki/Vimeo-embedding-as-background-but-works-on-mobile)
+* [How to set style with ! important flag](https://github.com/kdaisho/Blog/wiki/How-to-set-style-with-important-flag)
