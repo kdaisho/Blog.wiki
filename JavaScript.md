@@ -3,3 +3,4 @@
 * [Cutting down jQuery trees](https://github.com/kdaisho/Blog/wiki/Cutting-down-jQuery-trees)
 * [Use tools to be lazy](https://github.com/kdaisho/Blog/wiki/Let's-be-lazy-whenever-we-can)
 * [pageYOffset, scrollY, document.body.innerHeight](https://github.com/kdaisho/Blog/wiki/pageYOffset,-scrollY,-document.body.innerHeight)
+* [Vimeo api](https://github.com/kdaisho/Blog/wiki/Vimeo-embedding-as-background-but-works-on-mobile)
