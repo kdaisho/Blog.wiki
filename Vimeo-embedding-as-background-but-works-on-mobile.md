@@ -84,6 +84,8 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
     //set default parameters
     options = {
       id: xxxxxxxx,//replace with your video id
+      //choose to use id or url
+      //url: 'https://vimeo.com/video/xxxxxxxx',
       loop: false,
       autoplay: false,
       byline: false,
