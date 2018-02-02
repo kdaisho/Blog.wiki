@@ -124,6 +124,7 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
 
   // player.on('ended', setViewVideoEnd); //mystery: 'ended' doesn't work on production
   player.on('finish', setViewVideoEnd);
+  player.on('pause', setViewVideoEnd);
   //<- video script
 }());
 ````
