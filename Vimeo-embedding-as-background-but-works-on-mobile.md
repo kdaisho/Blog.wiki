@@ -12,7 +12,7 @@ All you need to do is to instantiate api dynamically in JS, not in HTML then als
 ````javascript
 (function() {
 	//video script starts
-	var videoContainerDesktop = document.getElementById('iframeForDeskTop'),
+	var videoContainerDesktop = document.getElementById('iframeForDesktop'),
 		videoContainerMobile = document.getElementById('reit-vimeo-vid'),
 		videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
 		player,
@@ -72,7 +72,7 @@ One thing to add: Event 'ended' is not working on production (it somehow works i
 ````javascript
 (function() {
   //video script ->
-  var videoContainerDesktop = document.getElementById('iframeForDeskTop'),
+  var videoContainerDesktop = document.getElementById('iframeForDesktop'),
     videoContainerMobile = document.getElementById('reit-vimeo-vid'),
     videoThumbnail = document.getElementById('reit-vimeo_play_v_2017'),
     player,
