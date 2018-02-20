@@ -1,0 +1,1 @@
+It seems impossible to disable allowfullscreen dynamically.
