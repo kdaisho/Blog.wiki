@@ -72,8 +72,6 @@ It lands on `A` for both criteria. Nearly perfect :)
 # To sum up
 Keep seeking for room to improve your site performance is the quality of must-have as a developer today. There are tons of considerations for your sites to increase chances to appear on the first page in search engines and you still might hear SEO is the key for it.
 
-Improving the page performance could be one of shortcuts to improve SEO because modern search engines are designed to benefit all users by providing what users want in a most effective manner. Page speed plays an important role for it. 
+Improving the page performance could be the best workaround for us to improve SEO. Modern search algorithm is designed to benefit all users by providing what they're looking up in a most effective manner. Good page speed shows the site is a good candidate for it.
 
-Some might think, including myself a homepage filled 3 MB gorgeous parallax effect with 2 seconds of loading time is shit, but no one on earth complaints about lightweight website for being fast.
-
-Everyone can get benefit. Literally EVERYONE.
+A homepage with parallax effect taking 2.5 seconds to load is not only bad, but also proves the owner of the site doesn't care user's data usage and time.
