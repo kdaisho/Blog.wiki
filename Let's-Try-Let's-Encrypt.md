@@ -110,7 +110,17 @@ IMPORTANT NOTES:
 `sudo certbot renew --dry-run`
 
 
-# As of Jan 11, 2018
+# Issue: Jan 11, 2018
 Let's Encrypt team announced TLS-SNI validation will remain disabled for new accounts. They continue to renewal only validation.
 https://community.letsencrypt.org/t/2018-01-11-update-regarding-acme-tls-sni-and-shared-hosting-infrastructure/50188
 https://github.com/certbot/certbot/issues/5405
+
+I tried
+````
+sudo certbot certonly --webroot -w /var/www/daishodesign.com -d daishodesign.com -d www.daishodesign.com
+````
+But I got this
+````
+Failed authorization procedure. daishodesign.com (http-01): urn:acme:error:unauthorized :: The client lacks sufficient authorization :: Invalid response from http://daishodesign.com/.well-known/acme-challenge/-l_Niy9bYjAZmEvbXCZnWTgxlmDZr1YMkMNfY7sswaI: 
+````
+I couldn't get it worked. (Mar 3, 2018)
