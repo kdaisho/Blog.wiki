@@ -108,3 +108,8 @@ IMPORTANT NOTES:
 ````
 #### Do dry run to to make sure auto renew is on
 `sudo certbot renew --dry-run`
+
+
+# As of Jan 11, 2018
+Let's Encrypt team announced TLS-SNI validation will remain disabled for new accounts. They continue to renewal only validation.
+(https://community.letsencrypt.org/t/2018-01-11-update-regarding-acme-tls-sni-and-shared-hosting-infrastructure/50188)
