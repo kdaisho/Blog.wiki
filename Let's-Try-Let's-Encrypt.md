@@ -115,11 +115,11 @@ Let's Encrypt team announced TLS-SNI validation will remain disabled for new acc
 * [2018.01.11 Update Regarding ACME TLS-SNI and Shared Hosting Infrastructure](https://community.letsencrypt.org/t/2018-01-11-update-regarding-acme-tls-sni-and-shared-hosting-infrastructure/50188)
 * [Client with the currently selected authenticator does not support any combination of challenges that will satisfy the CA](https://github.com/certbot/certbot/issues/5405)
 
-I tried
+After reading articles above I tried
 ````
 sudo certbot certonly --webroot -w /var/www/daishodesign.com -d daishodesign.com -d www.daishodesign.com
 ````
-But I got this
+But I got this.
 ````
 Failed authorization procedure. daishodesign.com (http-01): urn:acme:error:unauthorized :: The client lacks sufficient authorization :: Invalid response from http://daishodesign.com/.well-known/acme-challenge/-l_Niy9bYjAZmEvbXCZnWTgxlmDZr1YMkMNfY7sswaI: 
 ````
