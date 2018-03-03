@@ -33,7 +33,7 @@ So I tried
 `sudo apt-get install ufw`
 In retropspect it was not needed at all because status was still inactive after the installation.
 
-#### Trying to kick the firewall
+#### Kick start the firewall
 I found the command online for waking it up.
 `sudo ufw enable`
 It warned me
