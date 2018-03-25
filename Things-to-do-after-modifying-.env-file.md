@@ -4,7 +4,7 @@ Do
 ````
 php artisan config:clear
 ````
-to clear the cache. Otherwise you're not going to see the changes you've made. Makes you sad.
+to clear the cache. Otherwise you're not going to see the changes you've made. It makes you cry.
 
 Then do
 ````
