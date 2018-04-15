@@ -1,4 +1,4 @@
-Being able to organize functions is one of necessary skillsets for JS dev who has two to three years of experience.
+They say being able to organize functions is one of necessary skillsets for JS dev who has two to three years of experience. Agreed.
 
 ### state 1
 ````js
