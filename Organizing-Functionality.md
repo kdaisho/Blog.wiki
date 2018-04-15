@@ -1,7 +1,7 @@
 They say being able to organize functions is one of necessary skillsets for JS dev who has two to three years of experience. Agreed.
 
 ### Task
-Refactor 1. "header.js", 2. "carousel.js", and 3. "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
+Refactor "header.js", "carousel.js", and "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
 ### 1. header.js
 #### before
 ````js
