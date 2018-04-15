@@ -185,11 +185,66 @@ var Carousel = (function() {
 
 })();
 ````
+### 3. details.js
+#### before
+````js
+$(document).ready(function(){
+
+	var $items = $("[rel=js-carousel] > [rel=js-content] > [rel=js-items]");
+	var $content = $("[rel=js-details]");
+
+	function loadPerson(ID) {
+		$.ajax("details/" + ID + ".html",{ dataType: "text" })
+		.then(function(content){
+			$content.html(content);
+		});
+	}
+
+	function personClicked(evt) {
+		evt.preventDefault();
+		evt.stopPropagation();
+		evt.stopImmediatePropagation();
+
+		var ID = $(evt.target).attr("rel").replace(/^.*(\d+)$/,"$1");
+		loadPerson(ID);
+	}
+
+	$items.on("click","> [rel^=js-item-]",personClicked);
+
+});
+````
+#### after
+````js
+var Details = (function() {
+
+	function loadPerson(ID) {
+		$.ajax('details/' + ID + '.html', {
+			dataType: 'text'
+		}).then(function(content) {
+			$('[rel="js-details"]').html(content);
+		});
+	}
+
+	function init() {		
+		$content = $("[rel=js-details]");
+	}
+
+	var $content;
+
+	return {
+		init: init,
+		loadPerson: loadPerson
+	};
+
+})();
+````
 
 #### app.js
 ````js
 $(document).ready(function() {
     Header.init();
+    Carousel.init();
+    Details.init();
 });
 ````
 
@@ -197,6 +252,8 @@ $(document).ready(function() {
 ````html
 ...
 <script src="js/header.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/details.js"></script>
 <script src="js/app.js"></script>
 ...
 ````
