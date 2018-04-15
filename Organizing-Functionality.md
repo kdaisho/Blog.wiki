@@ -29,9 +29,9 @@ $(document).ready(function(){
 ````
 
 ### Task
-Refactor "header.js", "carousel.js", and "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
-
-#### header.js: before
+Refactor 1. "header.js", 2. "carousel.js", and 3. "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
+### 1. header.js
+#### before
 ````js
 var $modal = $("[rel=js-modal]");
 
@@ -48,8 +48,7 @@ $("[rel=js-header]").on("click","> [rel^=js]",function(evt){
 	});
 });
 ````
-
-#### header.js: after
+#### after
 ````js
 var Header = (function() {
 
@@ -72,6 +71,113 @@ var Header = (function() {
 		$modal = $("[rel=js-modal]");
 		$("[rel=js-header]").on("click","> [rel^=js]", clickHeaderLink);
 	}
+
+	return {
+		init: init
+	};
+
+})();
+````
+### 2. carousel.js
+#### before
+````js
+$(document).ready(function(){
+
+	function scrollLeft(evt) {
+		evt.preventDefault();
+		evt.stopPropagation();
+		evt.stopImmediatePropagation();
+
+		if (position > 0) {
+			position = Math.max(0,position - 250);
+		}
+
+		$items.css({ left: (-position) + "px" });
+	}
+
+	function scrollRight(evt){
+		evt.preventDefault();
+		evt.stopPropagation();
+		evt.stopImmediatePropagation();
+
+		if (position < maxPosition) {
+			position = Math.min(maxPosition,position + 250);
+		}
+
+		$items.css({ left: (-position) + "px" });
+	}
+
+	var $content = $("[rel=js-carousel] > [rel=js-content]");
+	var $items = $content.children("[rel=js-items]");
+	var $left = $("[rel=js-carousel] > [rel=js-controls] > [rel=js-left]");
+	var $right = $("[rel=js-carousel] > [rel=js-controls] > [rel=js-right]");
+
+
+	var contentWidth = $content.width();
+	var itemsWidth = $items.width();
+	var position = 0;
+	var maxPosition = (itemsWidth - contentWidth);
+
+	$left.click(scrollLeft);
+	$right.click(scrollRight);
+
+});
+
+````
+#### after
+````js
+var Carousel = (function() {
+
+	function scrollLeft(evt) {
+		evt.preventDefault();
+		evt.stopPropagation();
+		evt.stopImmediatePropagation();
+
+		if (position > 0) {
+			position = Math.max(0,position - 250);
+		}
+
+		$items.css({ left: (-position) + "px" });
+	}
+
+	function scrollRight(evt){
+		evt.preventDefault();
+		evt.stopPropagation();
+		evt.stopImmediatePropagation();
+
+		if (position < maxPosition) {
+			position = Math.min(maxPosition,position + 250);
+		}
+
+		$items.css({ left: (-position) + "px" });
+	}
+
+	function personClicked(event) {
+		event.preventDefault();
+	
+		var ID = $(event.target).attr('rel').replace(/^.*(\d+)$/, '$1');
+		Details.loadPerson(ID);
+	}
+
+	function init() {
+		$content = $("[rel=js-carousel] > [rel=js-content]");
+		$items = $("[rel=js-carousel] > [rel=js-content] > [rel=js-items]");
+		$left = $("[rel=js-carousel] > [rel=js-controls] > [rel=js-left]");
+		$right = $("[rel=js-carousel] > [rel=js-controls] > [rel=js-right]");
+		$items.on('click', '> [rel^="js-item-"]', personClicked);
+		
+		contentWidth = $content.width();
+		itemsWidth = $items.width();
+		position = 0;
+		maxPosition = (itemsWidth - contentWidth);
+
+		$left.on('click', scrollLeft);
+		$right.on('click', scrollRight);
+	}
+
+	var $content, $items, $left, $right,
+		contentWidth, itemsWidth, position, maxPosition
+	;
 
 	return {
 		init: init
