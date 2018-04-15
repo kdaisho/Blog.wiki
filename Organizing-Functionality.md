@@ -28,11 +28,10 @@ $(document).ready(function(){
 
 ````
 
-### Task 3
+### Task
 Refactor "header.js", "carousel.js", and "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
 
-#### header.js
-#### before
+#### header.js: before
 ````js
 var $modal = $("[rel=js-modal]");
 
@@ -50,7 +49,7 @@ $("[rel=js-header]").on("click","> [rel^=js]",function(evt){
 });
 ````
 
-#### after
+#### header.js: after
 ````js
 var Header = (function() {
 
