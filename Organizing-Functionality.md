@@ -79,3 +79,18 @@ var Header = (function() {
 
 })();
 ````
+
+#### app.js
+````js
+$(document).ready(function() {
+    Header.init();
+});
+````
+
+#### index.html
+````html
+...
+<script src="js/header.js"></script>
+<script src="js/app.js"></script>
+...
+````
