@@ -1,18 +1,19 @@
-Konichiwa, writing ajax call with native JavaScript is a pain. For that reason I sometimes use jQuery.
-There was an update using jQuery `then` method. The other day it came to my attention.
+Konichiwa,
 
+writing ajax call with native JavaScript is a pain. For that reason I tend to use jQuery.
+But it seems there was an update using jQuery `then` method. The other day it came to my attention.
+
+#### Old school
 ````js
-//Old school ajax call
 $.ajax(url, {
-	dataType: "text",
-	success: function(contents) {
-		$modal.html(contents).show();
-	}
+    dataType: "text",
+    success: function(contents) {
+	$modal.html(contents).show();
+    }
 });
 ````
-
+#### New school: with `then` method
 ````js
-//Using `then` method
 $.ajax(url,{ dataType: "text" })
 .then(function(contents){
 	$modal.html(contents).show();
