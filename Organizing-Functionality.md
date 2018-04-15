@@ -179,6 +179,8 @@ var Carousel = (function() {
 		contentWidth, itemsWidth, position, maxPosition
 	;
 
+        //Publish init,
+        //other than that, nothing is accessible so that you can keep global name space clean
 	return {
 		init: init
 	};
@@ -230,7 +232,9 @@ var Details = (function() {
 	}
 
 	var $content;
-
+        
+        //Publish only two functions below,
+        //other than those, nothing is accessible so that you can keep global name space clean
 	return {
 		init: init,
 		loadPerson: loadPerson
