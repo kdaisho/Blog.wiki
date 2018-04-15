@@ -6,3 +6,4 @@
 * [Vimeo api](https://github.com/kdaisho/Blog/wiki/Vimeo-embedding-as-background-but-works-on-mobile)
 * [How to set style with ! important flag](https://github.com/kdaisho/Blog/wiki/How-to-set-style-with-important-flag)
 * [How to manually run JS using Chrome dev tool](https://github.com/kdaisho/Blog/wiki/How-to-manually-run-JS-using-Chrome-dev-tool)
+* [Organizing functionality] (https://github.com/kdaisho/Blog/wiki/Organizing-Functionality)
