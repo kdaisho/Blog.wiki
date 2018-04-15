@@ -1,8 +1,10 @@
 They say being able to organize functions is one of necessary skillsets for JS dev who has two to three years of experience. Agreed.
 
-[repo: Module_Pattern_Example](https://github.com/kdaisho/Module_Pattern_Example)
+*Task 1, 2 and 4 are omitted;
+[See repo: Module_Pattern_Example](https://github.com/kdaisho/Module_Pattern_Example)
 
-### Task
+### Task 3
+
 Refactor "header.js", "carousel.js", and "details.js" to use the "module pattern". Each file should expose one module name (Header, Carousel, and Details, respectively).
 ### 1. header.js
 #### before
