@@ -8,3 +8,4 @@
 * [How to manually run JS using Chrome dev tool](https://github.com/kdaisho/Blog/wiki/How-to-manually-run-JS-using-Chrome-dev-tool)
 * [Organizing functionality](https://github.com/kdaisho/Blog/wiki/Organizing-Functionality)
 * [Ajax new and old](https://github.com/kdaisho/Blog/wiki/Ajax-call-new-and-old)
+* [Writing a function returns minimum value](https://github.com/kdaisho/Blog/wiki/Writing-a-function-returns-minimum-value)
