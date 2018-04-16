@@ -1,6 +1,6 @@
 ## Latest Posts
 ### [Writing a function returns minimum value](https://github.com/kdaisho/Blog/wiki/Writing-a-function-returns-minimum-value)
-While reading Eloquent JavaScript, I was challenged an exercise.
+While reading Eloquent JavaScript, I was challenged this exercise.
 >Create a function which takes as many parameters as it can and returns minimum value among them...
 
 ### [Organizing functionality](https://github.com/kdaisho/Blog/wiki/Organizing-Functionality)
