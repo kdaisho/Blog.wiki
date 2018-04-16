@@ -1,4 +1,4 @@
-While reading [Eloquent JavaScript](https://www.amazon.ca/Eloquent-JavaScript-2nd-Ed-Introduction-ebook/dp/B00QL616UU/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1523844776&sr=8-1), I was challenged an exercise.
+While reading [Eloquent JavaScript](https://www.amazon.ca/Eloquent-JavaScript-2nd-Ed-Introduction-ebook/dp/B00QL616UU/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1523844776&sr=8-1), I was challenged this exercise.
 
 > Create a function which takes as many parameters as it can and returns minimum value among them.
 
