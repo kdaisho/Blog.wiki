@@ -73,4 +73,4 @@ myMathMin(2, 3, 1, -10);
 // -10
 // This is the best
 ````
-I finally noticed that I didn't need to compare first and second arguments at all! All I needed was to create a challenger out of any argument (I chose first argument for simplicity) then put it in a competition against the rest which is for loop. This is how the job done 💯
+I finally noticed that I didn't need to compare first and second arguments at all! All I needed was to create a challenger out of any argument (I chose first argument for simplicity) then put it in a competition against the rest which is `for` loop. This is how the job gets done 💯
