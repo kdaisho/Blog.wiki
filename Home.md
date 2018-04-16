@@ -3,7 +3,7 @@
 While reading Eloquent JavaScript, I was challenged an exercise.
 >Create a function which takes as many parameters as it can and returns minimum value among them...
 
-### [Organizing Functionality](https://github.com/kdaisho/Blog/wiki/Organizing-Functionality)
+### [Organizing functionality](https://github.com/kdaisho/Blog/wiki/Organizing-Functionality)
 They say being able to organize functions is one of necessary skillsets for JS dev who has two to three years of experience. Agreed..
 
 ### [Performance is the most important UX consideration](https://github.com/kdaisho/Blog/wiki/Performance-is-the-most-important-UX-consideration)
