@@ -1,10 +1,12 @@
 While reading [Eloquent JavaScript](https://www.amazon.ca/Eloquent-JavaScript-2nd-Ed-Introduction-ebook/dp/B00QL616UU/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1523844776&sr=8-1), I was challenged an exercise.
 
-Create a function which takes as many parameters as it can and returns minimum value among them. It is like writing `Math.min()` from scratch. Sounded easy at first..
+> Create a function which takes as many parameters as it can and returns minimum value among them.
 
-It was a lot harder than I had thought.
+It is like writing `Math.min()` from scratch. It sounded super easy when I read it.
 
-### My first attempt
+It turned out that was a lot harder than I had originally thought... Here's what I did.
+
+### first attempt
 ````js
 function superMin() {
     var winner;
@@ -24,12 +26,31 @@ function superMin() {
     return winner;
 }
 
-myMathmin(2, 3, 1, -10);
+myMathMin(2, 3, 1, -10);
 // -10
 ````
-Function above looks terrible for seasoned JS dev, but it gets the job done at least..
+Block of code above looks terrible for anyone, but it gets the job done at least..
 
 ### Second attempt
 ````js
+function myMathMin() {
+    var winner;
+    var i = 0;
+    var j = 1;
+    if (arguments[i] < arguments[j])
+        winner = arguments[i];
+    else
+        winner = arguments[j];
+    
+    for (var i = 0, j = 1; i < arguments.length; i++, j++) {
+        if (winner > arguments[j])
+            winner = arguments[j];
+    }
+    
+    return winner;
+}
 
+myMathMin(2, 3, 1, -10);
+// -10
 ````
+It 
