@@ -36,5 +36,5 @@ function range(first, last, skip) {
 
 It gets the job done.
 
-But as you can see, code base is somewhat repeating within if statement. I've tried to organize but no success. Leaving as an assignment for myself.
+But as you can see, code base is somewhat repeating within if statement. I've tried to organize with no success. Leaving as an assignment for myself.
 
