@@ -33,4 +33,5 @@ function range(first, last, skip) {
     return result;
 }
 ````
+As you can see, code base is somewhat repeating within if statement. I've tried to organize but no success. Leaving as an assignment for myself.
 
