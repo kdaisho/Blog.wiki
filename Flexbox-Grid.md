@@ -1,0 +1,1 @@
+I've been using flexbox on from time to time without deep understanding. I've always been giving fixed width (e.g. 250px) to flex items but I found out recently that is not really good idea because it could potentially give huge whitespaces between flex items and viewport.
