@@ -5,7 +5,7 @@ Here's a list of major Flexbox properties.
 * flex-direction: row | row-reverse | column | column-reverse
 * flex-wrap: wrap | nowrap | wrap-reverse
 * flex-flow (shorthand for flex-direction and flex-wrap. e.g. flex-flow: row wrap;)
-* justify-content: flex-start | flex-end | center | space-between | space-around | apace-evenly
+* justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly (new)
 * align-items: flex-start | flex-end | center | baseline | stretch
 * align-content (cross axis - adjust to largest item): flex-start | flex-end | center | stretch | space-between | space-around
 
