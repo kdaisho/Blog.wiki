@@ -1,8 +1,8 @@
 Today I learned that I've been using Flexbox without fully understand how it works. What's wrong was to give fixed width (e.g. 250px) to flex items. This is not really good idea because it could potentially give huge whitespaces between flex items and viewport on certain screen width.
 
-Flexbox is good. It makes a lot easier for us to solve many problems especially when positioning matters. But unfortunately Flexbox is not for grid layout. Creating grid layout using Flexbox may sound hack.
+Flexbox is good. It makes a lot easier for us to solve many problems especially when positioning matters. But unfortunately Flexbox is not for grid layout. Creating grid layout using Flexbox still may sound hack.
 
-Today I learnt how to achieve a solid grid layout using Flexbox so I'm going to leave a note here.
+Having said, there're always ways to achieve a solid grid layout using Flexbox.
 
 ## HTML
 ````html
@@ -191,3 +191,12 @@ div img {
     order: 4;
   }
 }
+````
+### Mobile
+![flexbox mobile](https://user-images.githubusercontent.com/10104683/41385614-bb07d3d4-6f4a-11e8-9e80-3536872bf83b.png)
+
+### Tablet
+![flexbox tablet](https://user-images.githubusercontent.com/10104683/41385616-bd65dbbc-6f4a-11e8-8a6f-f41a56e43455.png)
+
+### Desktop
+![flexbox desktop](https://user-images.githubusercontent.com/10104683/41385617-bf679cd4-6f4a-11e8-9f11-7688759d27e6.png)
