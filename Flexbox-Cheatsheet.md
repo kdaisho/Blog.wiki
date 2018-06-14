@@ -1,4 +1,4 @@
-Here's a list of major Flexbox properties.
+Here's a cheatsheet for Flexbox properties.
 
 ## Parent (Flex Container)
 * display: flex | inline-flex
