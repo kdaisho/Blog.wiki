@@ -11,9 +11,9 @@ Here's a list of major Flexbox properties.
 
 
 ## Children (Flex Items)
-* order: <integer>
-* flex-grow: <number>
-* flex-shrink: <number>
-* flex-basis: <length> | auto
+* order: &lt;integer&gt;
+* flex-grow: &lt;number&gt;
+* flex-shrink: &lt;number&gt;
+* flex-basis: &lt;length&gt; | auto
 * flex (shorthand for grow, shrink and basis. default: 0 1 auto)
 * align-self (overrides alignment set on parent)
