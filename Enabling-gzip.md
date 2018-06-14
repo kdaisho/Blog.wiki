@@ -1,5 +1,8 @@
+## Edit nginx.conf
+Enabling gzip is far easier than I thought. I just needed to comment out some of lines in
 `sudo nano /etc/nginx/nginx.conf`
-Edit file below
+
+Before editing
 ````
 ##
 # `gzip` Settings
@@ -15,7 +18,7 @@ gzip_disable "msie6";
 # gzip_http_version 1.1;
 # gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript;
 ````
-Like this
+After editing
 ````
 ##
 # `gzip` Settings
