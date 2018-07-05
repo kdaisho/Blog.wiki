@@ -28,8 +28,6 @@ $("[rel=js-header]").on("click","> [rel^=js]",function(evt){
 ````js
 var Header = (function() {
 
-	var modal;
-
 	function clickHeaderLink(event) {
 		event.preventDefault();
 		event.stopPropagation();
@@ -47,6 +45,8 @@ var Header = (function() {
 		$modal = $("[rel=js-modal]");
 		$("[rel=js-header]").on("click","> [rel^=js]", clickHeaderLink);
 	}
+
+        var $modal;
 
 	return {
 		init: init
