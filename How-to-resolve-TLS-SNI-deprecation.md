@@ -1,11 +1,11 @@
-One day I received this email from Let's Encrypt team.
+2019 Jan, I received this email from Let's Encrypt team.
 
 > Hello, Action may be required to prevent your Let's Encrypt certificate renewals from breaking.
 > If you already received a similar e-mail, this one contains updated information.
 
 > Your Let's Encrypt client used ACME TLS-SNI-01 domain validation to issue a certificate in the past 60 days. Below is a list of names and IP addresses validated (max of one per account):
 
->  www.quebec3.com (107.191.41.213) on 2019-01-04
+>  www.quebec3.com (107.***.**.***) on 2019-01-04
 
 > TLS-SNI-01 validation is reaching end-of-life. It will stop working temporarily on February 13th, 2019, and permanently on March 13th, 2019. Any certificates issued before then will continue to work for 90 days
 after their issuance date.
@@ -25,9 +25,9 @@ after their issuance date.
 
 > Thank you, ``Let's Encrypt Staff
 
-I honestly a bit freaked out because I knew I have a little knowledge about certificate and server staff. I introduced https to a few of my websites all by myself, but I just followed instructions that I found online.
+I honestly a bit freaked out because I knew I have little knowledge about certificate and server staff. I introduced https to a few of my websites all by myself, but I just followed instructions that I've found online.
 
-So here's what I did to solve that problem.
+Anyway, I have to solve this problem myself and here's what I did.
 
 I checked out the FAQ thread ([How to resolve TLS-SNI deprecation](https://community.letsencrypt.org/t/how-to-resolve-tls-sni-deprecation/83166)) then I was navigated to this site for more information that suits my case [certbot](https://certbot.eff.org/lets-encrypt/ubuntuxenial-nginx).
 
