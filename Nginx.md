@@ -3,3 +3,4 @@ Tips and learns for Nginx
 * [Let's Try Let's Encrypt](https://github.com/kdaisho/Blog/wiki/Let's-Try-Let's-Encrypt)
 * [Enabling gzip](https://github.com/kdaisho/Blog/wiki/Enabling-gzip)
 * [Leveraging caching](https://github.com/kdaisho/Blog/wiki/Leveraging-caching)
+* [Updating Ubuntu server via ssh](https://github.com/kdaisho/Blog/wiki/Updating-packages-for-Ubuntu-server)
