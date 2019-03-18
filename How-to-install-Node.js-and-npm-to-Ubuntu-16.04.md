@@ -1,6 +1,8 @@
 Today I installed Node.js and npm to my nginx server by following this article [How to install Node.js](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-16-04)
 
-The article shows you a couple of ways to follow. I firstly tried the simplest method using `apt-get` but it installed v4 which is way too old to use in 2019. So I tried the second method.
+The article shows you a couple of ways to follow. I firstly tried the simplest method using `apt-get` but it installed `v4.2.6` which is way too outdated to use in 2019.
+
+So I tried the second method in the article.
 
 ## Install using PPA
 `cd ~`
