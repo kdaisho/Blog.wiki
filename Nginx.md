@@ -6,4 +6,4 @@ Tips and learns for Nginx
 * [Updating Ubuntu server via ssh](https://github.com/kdaisho/Blog/wiki/Updating-packages-for-Ubuntu-server)
 * [How to resolve TLS-SNI deprecation](https://github.com/kdaisho/Blog/wiki/How-to-resolve-TLS-SNI-deprecation)
 * [How to install Node.js and npm to Ubuntu 16.04](https://github.com/kdaisho/Blog/wiki/How-to-install-Node.js-and-npm-to-Ubuntu-16.04)
-* [How to create backup for databases](https://github.com/kdaisho/Blog/wiki/How-to-create-backup-files-from-Mysql-database)
+* [How to create backup files from Mysql databases](https://github.com/kdaisho/Blog/wiki/How-to-create-backup-files-from-Mysql-database)
