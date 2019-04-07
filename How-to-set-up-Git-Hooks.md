@@ -12,10 +12,10 @@ Navigate into it.
 
 ### Create post-receive file
 Create it under `hooks/`
-````sudo nano post-receive````
+````sudo vim post-receive````
 
 ### Edit post-receive file
-Open it with nano then add this line.
+Open it with vim then add this line.
 ````#!/bin/sh git --work-tree=/var/www/daishodesign.com/html --git-dir=/var/repo/site-daishodesign.git checkout -f````
 
 ### Create symbolic link
