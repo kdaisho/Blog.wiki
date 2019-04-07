@@ -8,7 +8,7 @@ Creating directories and change directory in one line. `sudo mkdir -p /var/www/d
 `sudo chown -R $USER:$USER /var/www/daishodesign.com/html`
 #### 4. Create server block file
 Navigate to `/etc/nginx/sites-available/` then create server block file with name of `daishodesign.com`<br>
-\*If you have done the same thing before, just copy existing server block file of other site (Say `example.com` if there is) to make your life easier. Type `cp example.com daishodesign.com` then edit it as shown below.
+\*If you have done the same thing before, just copy existing server block file of other site (Say `example.com` if there is) to make This step faster. Type `cp example.com daishodesign.com` then edit it as shown below.
 ````
 server {
     listen 80;
@@ -35,6 +35,6 @@ Restart Nginx with `sudo systemctl restart nginx`
 #### 6. Go back to your local machine
 Open new tab in your teminal. It's time to work on your local machine. Make sure there's `$` sign at the beginning of your command line which shows you are on local machine. On the other hand, if you see `#` sign, you are on remote server so don't do anything crazy.
 #### 7. Modify local host file
-Check if the site is up and running Open hosts file by `sudo nano /etc/hosts` then add a line `xxx.xxx.xx.xxx daishodesign.com www.daishodesign.com` \*Replace `xxx.xxx.xx.xxx` with your server's IP.
+Check if the site is up and running. Open hosts file by `sudo nano /etc/hosts` then add a line `xxx.xxx.xx.xxx daishodesign.com www.daishodesign.com` \*Replace `xxx.xxx.xx.xxx` with your server's IP.
 #### 8. Test
-Type `http://www.daishodesing.com` in URL. 'Hello world' should be there. If not, go back and check each step carefully.
+Type `http://www.daishodesign.com` in URL. 'Hello world' should be there. If not, go back and check each step carefully.
