@@ -27,12 +27,12 @@ Give execution permissions to `post-receive` file
 ````sudo chmod +x post-receive````
 
 ### Add production remote to local git
-**Go back to local** and navigate to the root directory of your site to add a production remote
+**Go back to local** and navigate to the root directory of your application. Then add a git remote for production
 ````git remote add production ssh://root@daishodesign.com/var/repo/site-daishodesign.git````
 
 That's it.
 
-You can push your commits with
+Now you can push a commit with
 ````git push origin master````
 to your Github repo and you can also push all your changes to production with
 ````git push production master````
