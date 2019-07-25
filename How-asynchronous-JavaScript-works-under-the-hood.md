@@ -60,8 +60,9 @@ console.log('Me first!');
 
 ### Answer for exercise 2 
 - blockFor300ms (3ms - 303ms)
-- 'Me first!' (304ms)
-- 'Hello' (305ms)
+- 'Me first!' (303ms) from 'console.log`
+- 'Hi' (304ms) from `display`
+- 'Hello' (305ms) from `printHello`
 
 ### Explanation for exercise 2
 Like you've seen with exercise 1, `setTimeout` is pushed to `Callback Queue` after 1ms and it waits there until all global functions executed. But here's another "facade function" this time; it's `fetch`. `fetch` is another web browser feature which uses `XMLHttpRequest (xhr)`.
