@@ -58,3 +58,10 @@ console.log('Me first!');
 ### What happens under the hood
 ![async with xhr analogy](https://user-images.githubusercontent.com/10104683/61839601-37543300-ae5c-11e9-92cb-57d720a521c2.png)
 
+### Answer for exercise 1 
+- blockFor1Sec (1ms - 1001ms)
+- 'Me first!' (1002ms)
+- 'Hello' (1003ms)
+
+### Explanation for exercise 1
+When `setTimout` (Web browser feature) is used, the function in callback parameter position, in this case `printHello`, is pushed to `Callback Queue` and it won't be pushed to `Call Stack` until all global functions executed. So in this case, `blockFor1Sec()` and `console.log('Me first!')` are executed before `printHello` even setTimeout's timer was expired long ago. 
