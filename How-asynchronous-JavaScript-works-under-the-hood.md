@@ -2,6 +2,7 @@ Hi,
 Today, I watched an amazing tutorial video about JavaScript asynchronous feature and learned how it works under the hood. 
 
 ### Exercise 1
+Write the order of 3 function executions
 ````javascript
 function printHello () {
     console.log('Hello');
@@ -17,5 +18,10 @@ blockFor1Sec();
 
 console.log('Me first!');
 ````
+### What happens under the hood
+![async analogy](https://user-images.githubusercontent.com/10104683/61837852-9f068000-ae54-11e9-948b-71f673c956b2.png)
 
-
+### Answer for exercise 1 
+- blockFor1Sec (1ms - 1001ms)
+- 'Me first!' (1002ms)
+- 'Hello' (1003ms)
