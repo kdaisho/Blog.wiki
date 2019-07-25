@@ -57,3 +57,4 @@ console.log('Me first!');
 
 ### What happens under the hood
 ![async with xhr analogy](https://user-images.githubusercontent.com/10104683/61839601-37543300-ae5c-11e9-92cb-57d720a521c2.png)
+
