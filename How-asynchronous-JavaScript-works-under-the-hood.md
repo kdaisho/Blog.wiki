@@ -25,3 +25,6 @@ console.log('Me first!');
 - blockFor1Sec (1ms - 1001ms)
 - 'Me first!' (1002ms)
 - 'Hello' (1003ms)
+
+### Explanation for exercise 1
+When `setTimout` (Web browser feature) is used, the function in callback parameter position, in this case `printHello`, is pushed to `Callback Queue` and it won't be pushed to `Call Stack` until all global functions executed. So in this case, `blockFor1Sec()` and `console.log('Me first!')` are executed before `printHello` even setTimeout's timer was expired long ago. 
