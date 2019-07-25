@@ -1,5 +1,5 @@
 Hi,
-Today, I watched an amazing tutorial video about JavaScript asynchronous feature and learned how it works under the hood. 
+Today, I watched an amazing tutorial video about JavaScript asynchronous features and learned how it works under the hood.
 
 ### Exercise 1
 What is the order of 3 function executions?
