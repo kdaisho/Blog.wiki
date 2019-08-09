@@ -1,1 +1,2 @@
-Okay, let's review where we've been so far,
+Okay, let's review where we've been so far, we started with > A pure function needs to take some inputs and return an output, so where we started, the very, very beginning. That was good but not good enough.
+And then we said, well no, actually it needs to have a relationship between the inputs and the outputs, which was better but still not good enough. And then we said, well no, actually they need to be direct inputs and direct outputs, which was good but not good enough.
