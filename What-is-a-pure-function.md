@@ -1,0 +1,1 @@
+Okay, let's review where we've been so far,
