@@ -1,3 +1,4 @@
+* [Partial Application vs Currying](https://github.com/kdaisho/Blog/wiki/Partial-Application-vs-Currying)
 * [What is a pure function?](https://github.com/kdaisho/Blog/wiki/What-is-a-pure-function%3F) 
 * [Countdown Timer](https://github.com/kdaisho/Blog/wiki/Client-side-Countdown-Timer)
 * [scrollIntoView animation is available on Chrome](https://github.com/kdaisho/Blog/wiki/scrollIntoView()-smooth-animation-is-finally-available-on-Chrome)
