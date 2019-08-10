@@ -9,13 +9,15 @@ The answer is, both of them specialize, they do it differently.
 * Currying takes no input now, each input one at a time
 
 ```javascript
-const ajax = curry(3, function ajax(url, data, cb) {
-    //some work here
-});
-
-//strict currying
-ajax(CUSTOMER_API)({id: 42})(renderCustmer);
-
-//loose currying
-ajax(CUSTOMER_API, {id: 42})(renderCustmer);
+1 const ajax = curry(3, function ajax(url, data, cb) {
+2     //some work here
+3 });
+4 
+5 //strict currying
+6 ajax(CUSTOMER_API)({id: 42})(renderCustmer);
+7 
+8 //loose currying
+9 ajax(CUSTOMER_API, {id: 42})(renderCustmer);
 ```
+Currying has been like we see on line six, which is that each time I call the function I provide only one input.
+Because that's how we did it when we manually curried, that's  how it works in Haskell, you provide one input at a time.  
