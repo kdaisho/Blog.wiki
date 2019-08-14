@@ -1,3 +1,4 @@
+* [Creating my mock data](https://github.com/kdaisho/Blog/wiki/Creating-my-mock-data)
 * [Partial Application vs Currying](https://github.com/kdaisho/Blog/wiki/Partial-Application-vs-Currying)
 * [What is a pure function?](https://github.com/kdaisho/Blog/wiki/What-is-a-pure-function%3F) 
 * [Countdown Timer](https://github.com/kdaisho/Blog/wiki/Client-side-Countdown-Timer)
