@@ -1,7 +1,7 @@
 Hi,
 I've never been assigned a task to generate Excel files from scratch but somehow I've just got one and did it.
 
-Here's general idea of how I did it.
+Here's the general idea of how I did it.
 
 ```javascript
 function generateExcel (fn, array) {
