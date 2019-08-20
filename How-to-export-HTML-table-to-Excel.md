@@ -1,5 +1,5 @@
 Hi,
-I've never assigned a task to generate an Excel file from scratch but one day I got one.
+I've never been assigned a task to generate Excel files from scratch but somehow I've just got one and did it.
 
 Here's general idea of how I did it.
 
