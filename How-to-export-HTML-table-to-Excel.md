@@ -32,6 +32,6 @@ function createStringTable (src) {
 	return table;
 }
 
-generateExcel (createStringTable, data);
+generateExcel(createStringTable, data);
 ```
 It produces an excel file with outdated format:xls (current version is xlsx) so when you try to open it, you'll get an warning but you can use is as regular excel file.
