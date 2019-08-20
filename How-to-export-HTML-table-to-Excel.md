@@ -9,7 +9,7 @@ function generateExcel (fn, array) {
 	const iframe = document.getElementsByTagName('iframe');
 	const table = fn(array);
 	
-	if ($window.navigator.userAgent.indexOf("MSIE ") > 0 || !!navigator.userAgent.match(/Trident.*rv\:11\./)) {
+	if (window.navigator.userAgent.indexOf("MSIE ") > 0 || !!navigator.userAgent.match(/Trident.*rv\:11\./)) {
 		//for IE
 		iframe.open("txt/html", "replace").write(table);
 		iframe.close();
