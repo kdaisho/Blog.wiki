@@ -34,4 +34,4 @@ function createStringTable (src) {
 
 generateExcel(createStringTable, data);
 ```
-It produces an excel file with outdated format:xls (current version is xlsx) so when you try to open it, you'll get an warning but you can use is as regular excel file.
+Disclaimer: this block of code produces an excel file with outdated format:xls (current version is xlsx) so when you try to open the excel file you just created, you'll get warning but it has no problem for general use cases.
