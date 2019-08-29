@@ -1,3 +1,4 @@
+* [This is how we flatten data: flatten.js](https://github.com/kdaisho/Blog/wiki/This-is-how-we-flatten-data:-flatten.js)
 * [How to export HTML table to Excel](https://github.com/kdaisho/Blog/wiki/How-to-export-HTML-table-to-Excel)
 * [Creating my mock data](https://github.com/kdaisho/Blog/wiki/Creating-my-mock-data)
 * [Partial Application vs Currying](https://github.com/kdaisho/Blog/wiki/Partial-Application-vs-Currying)
