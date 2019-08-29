@@ -95,3 +95,6 @@ flatten(data);
 //     }
 // ]
 ```
+
+I works regardless of how many layers the data has.
+However, it keeps data only from the last array if there are more than one array in an object. This is my assignment.
