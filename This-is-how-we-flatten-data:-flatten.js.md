@@ -76,13 +76,13 @@ flatten(data);
 //output
 // [
 //     {
-//         a1: 'platoon leader',
-//         a2: 'platoon sergeant',
-//         b1: 'section B leader',
-//         b2: 'section B member 1',
-//         b3: 'section B member 2',
-//         c1: 'section C leader',
-//         c2: 'section C member'
+//         a1: 'platoon 1 leader',
+//         a2: 'platoon 1 sergeant',
+//         b1: 'section 1B leader',
+//         b2: 'section 1B member 1',
+//         b3: 'section 1B member 2',
+//         c1: 'section 1C leader',
+//         c2: 'section 1C member'
 //     },
 //     {
 //         a1: 'platoon 2 leader',
