@@ -1,4 +1,4 @@
-One day somewhere in Canada, imagine you got a visualization task with humongous size of dataset out of nowhere, you probably have to sit tight wish your luck then try very hard to wrap your head around it. I know because I did it.
+One day somewhere in Canada, imagine you got a visualization task with humongous size of dataset out of nowhere, you probably have to sit tight, wish your luck then try very hard to wrap your head around it. I know it because I did it.
 
 Speaking of my case it was disaster at least at the beginning. I've spent some time just looking at screen, counting how many properties in total within an array of object with a few hundreds of them. After 5-minute of thinking, I started writing JavaScript. This is a bad start.
 
