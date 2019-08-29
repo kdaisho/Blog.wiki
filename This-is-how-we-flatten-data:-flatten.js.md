@@ -6,6 +6,6 @@ After a few hours, I ended up having a few functions. Not like the principal I a
 
 I walked out the office, thinking to go for a jog that night.
 
-My head was full with programming code even during a jog. I was tracing each value many times in order to imagine clearly the flow of data in a function I built in my head. By the time I finished running, I've got a vague idea of how my function should be built. I have to rewrite everything. I was totally excited. 
+My head was full with programming code even during a jog. I traced each value from beginning to end in a function I built in my head. I did it so many times simply due to difficulty; number of data layers are beyond imagination. But by the time I finished running, I've got a slight idea of how my function should be built. This result indicates I have to rewrite everything. but I was totally excited. 
  
 When I woke up, I came up with an new idea
