@@ -1,3 +1,5 @@
-One day somewhere in Canada, IF you got a visualization task with humongous size of data out of nowhere like I did, you have to sit tight, try hard to wrap your head around it.
+One day somewhere in Canada, imagine you got a visualization task with humongous size of dataset out of nowhere, you probably have to sit tight wish your luck then try very hard to wrap your head around it. I know because I did it.
 
-I've spent some time with it then I ended up having a few functions. Each of them does a very specific task so they are not reusable at all. I hated them, even hated myself and circumstances that produced those trash.
+Speaking of my case it was disaster at least at the beginning. I've spent some time just looking at screen, counting how many properties in total within an array of object with a few hundreds of them. After 5-minute of thinking, I started writing JavaScript. This is a bad start.
+
+After a few hours, I ended up having a few functions. Not like the principal I always keep in my mind; don't repeat yourself, what each function does was too specific to be reused in other use-cases. They are one-time-use-only functions. I hated them, even hated myself and circumstances that forced me to produce those trash.
