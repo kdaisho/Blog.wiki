@@ -2,7 +2,7 @@ One day somewhere in Canada, imagine you got a visualization task with humongous
 
 Speaking of my case it was disaster at least at the beginning. I've spent some time just looking at screen, counting how many properties there were within an array of objects with a few hundreds of them. After 5-minute thinking, I started writing JavaScript. This is a bad start.
 
-After a few hours, I ended up having a few functions. Not like the principal I always had in my mind; don't repeat yourself, what each function does was way too specific that makes almost impossible to be reused in other use-cases. They are one-time-use-only functions. I hated them, even hated myself and circumstances that forced me to produce those trash.
+After a few hours, I ended up having a few functions. Not like the principal I always had in my mind; don't repeat yourself, what each function does was way too specific that makes almost impossible for the functions to be reused in other use-cases. They are one-time-use-only functions. I hated them, even hated myself and circumstances that forced me to produce those trash.
 
 I walked out the office, thinking to go for a jog that night.
 
