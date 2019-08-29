@@ -12,40 +12,40 @@ I woke up a little early following day then I wrote this.
 
 ```javascript
 const data = [
-	{
-		a1: 'platoon leader',
-        a2: 'platoon sergeant',
-		aArray: [
-			{
-				b1: 'section B leader',
-        b2: 'section B member 1',
-        b3: 'section B member 2',
-				bArray: [
-					{
-						c1: 'section C leader',
-						c2: 'section C member'
-					}
-				]
-			}
+    {
+	a1: 'platoon 1 leader',
+        a2: 'platoon 1 sergeant',
+	a_sections: [
+            {
+		b1: 'section 1B leader',
+                b2: 'section 1B member 1',
+                b3: 'section 1B member 2',
+		b_sections: [
+	            {
+			c1: 'section 1C leader',
+			c2: 'section 1C member'
+		    },
 		]
-	},
-  {
-		a1: 'platoon 2 leader',
+            }
+	]
+    },
+    {
+	a1: 'platoon 2 leader',
         a2: 'platoon 2 sergeant',
-		aArray: [
-			{
-				b1: 'section 2B leader',
-        b2: 'section 2B member 1',
-        b3: 'section 2B member 2',
-				bArray: [
-					{
-						c1: 'section 2C leader',
-						c2: 'section 2C member'
-					}
-				]
-			}
+	a_sections: [
+            {
+		b1: 'section 2B leader',
+                b2: 'section 2B member 1',
+                b3: 'section 2B member 2',
+		b_sections: [
+	            {
+			c1: 'section 2C leader',
+			c2: 'section 2C member'
+		    },
 		]
-	}
+            }
+	]
+    },
 ];
 
 function flatten (src) {
