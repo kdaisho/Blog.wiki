@@ -8,4 +8,90 @@ I walked out the office, thinking to go for a jog that night.
 
 My mind was full of programming even during a run. I traced each value from beginning to end in a function I built in my head. I did it so many times simply due to difficulty; number of data layers are beyond imagination. Though, by the time I finished running, I've got a slight idea of how my functions were supposed to be built. This means I have to rewrite everything. but I was totally excited. 
  
-When I woke up, I came up with an new idea
+I woke up a little early following day then I wrote this.
+
+```javascript
+const data = [
+	{
+		a1: 'platoon leader',
+        a2: 'platoon sergeant',
+		aArray: [
+			{
+				b1: 'section B leader',
+        b2: 'section B member 1',
+        b3: 'section B member 2',
+				bArray: [
+					{
+						c1: 'section C leader',
+						c2: 'section C member'
+					}
+				]
+			}
+		]
+	},
+  {
+		a1: 'platoon 2 leader',
+        a2: 'platoon 2 sergeant',
+		aArray: [
+			{
+				b1: 'section 2B leader',
+        b2: 'section 2B member 1',
+        b3: 'section 2B member 2',
+				bArray: [
+					{
+						c1: 'section 2C leader',
+						c2: 'section 2C member'
+					}
+				]
+			}
+		]
+	}
+];
+
+function flatten (src) {
+	let last = '';
+	const array = [];
+	const accum = {};
+	function recursion (src, accum) {
+		let includes = false;
+		src.forEach(function (obj) {
+			for (let prop in obj) {
+				if (Array.isArray(obj[prop])) {
+					includes = true;
+					last = obj[prop];
+				}
+				else {
+					accum[prop] = obj[prop];
+				}
+			}
+			includes ? recursion(last, accum) : array.push({...accum});
+		});
+		return array;
+	}
+	return recursion(src, accum);
+}
+
+flatten(data);
+
+//output
+// [
+//     {
+//         a1: 'platoon leader',
+//         a2: 'platoon sergeant',
+//         b1: 'section B leader',
+//         b2: 'section B member 1',
+//         b3: 'section B member 2',
+//         c1: 'section C leader',
+//         c2: 'section C member'
+//     },
+//     {
+//         a1: 'platoon 2 leader',
+//         a2: 'platoon 2 sergeant',
+//         b1: 'section 2B leader',
+//         b2: 'section 2B member 1',
+//         b3: 'section 2B member 2',
+//         c1: 'section 2C leader',
+//         c2: 'section 2C member'
+//     }
+// ]
+```
