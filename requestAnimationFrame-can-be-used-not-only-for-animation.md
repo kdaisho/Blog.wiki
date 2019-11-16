@@ -1,4 +1,4 @@
-While I was working on drag & drop sort, I discovered `requestAnimationFrame` can replace `setTimeout` function in particular situation.
+While I was working on [drag & drop sort](https://github.com/kdaisho/drag-and-drop), I discovered `requestAnimationFrame` can replace `setTimeout` function in particular situation.
 
 When you want a function to be called at the last stack, you probably end up using `setTimeout` with delay `0`. , This does perfect job for this purpose.
 
