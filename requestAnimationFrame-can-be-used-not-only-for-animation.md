@@ -7,9 +7,19 @@ But sometimes, especially when DOM is involved, there could be the cases that a 
 dd.touchEnd = function () {
     this.removeAttribute("style");  //this fails sometimes
     setTimeout(() => {
-        this.removeAttribute("style"); //fallback
+        this.removeAttribute("style"); //so this is fallback
     }, 100);
 };
 ````
 
-This approach is a bit problematic as well because there are 2 calls for the same function for doing one thing.
+This approach works fine but still a bit problematic as well because there are identical 2 calls to make one effect. Not only confusing but also against DRY. On top of that before fallback kicks in, user can see the unwanted DOM state due to 100 milliseconds delay. You can reduce delay to mitigate this but the fewer the more chance of failing.
+
+`requestAnimationFrame` can solve this.
+````javascript
+dd.touchEnd = function () {
+    this.removeAttribute("style");  //this fails sometimes
+    requestAnimationFrame(() => {
+        this.removeAttribute("style"); //so this is fallback
+    });
+};
+````
