@@ -12,15 +12,15 @@ dd.touchEnd = function () {
 };
 ````
 
-This approach works fine but still a bit problematic as well because there are identical 2 calls to make one effect. Not only confusing but also against DRY. You can keep only one call with `setTimeout` but most of the cases, like with 90% of chance, first call can do its job and that is ideal because you don't want user to see DOM state before the function kicks in. When first call fails user can see the unwanted DOM state for 100 millisecond due to `setTimeout` delay. Of course you can reduce it to make it unnoticeable but the fewer delay the more chance for fail.
+This approach works fine but still a bit problematic as well because there are identical 2 calls to make one effect. Not only confusing but also against DRY.
+You can delete first call then keep one with `setTimeout` but most of the cases, like with 90% of chance, first call can do its job and that is ideal because user won't see DOM state before function kicks in. When first call fails user can see the unwanted DOM state for 100 millisecond due to `setTimeout` delay. Of course you can reduce delay to make it unnoticeable but the fewer delay the more chance for fail.
 
 `requestAnimationFrame` can solve this.
 ````javascript
 dd.touchEnd = function () {
     requestAnimationFrame(() => {
-        this.removeAttribute("style"); //this loops until effect has been made
+        this.removeAttribute("style"); //this kicks in immediately then loops until effect is made
     });
 };
 ````
-
 It looks like `requestAnimationFrame` is dedicated for animations but what it actually does in the case above is it repeats until the function call makes effect. Repeat won't be made when there's no more effect. It seems perfect for me to solve that kind of corner cases.
