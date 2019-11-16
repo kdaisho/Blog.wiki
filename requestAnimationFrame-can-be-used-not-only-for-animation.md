@@ -12,7 +12,7 @@ dd.touchEnd = function () {
 };
 ````
 
-This approach works fine but still a bit problematic as well because there are identical 2 calls to make one effect. Not only confusing but also against DRY. On top of that before fallback kicks in, user can see the unwanted DOM state due to 100 milliseconds delay. You can reduce delay to mitigate this but the fewer the more chance of failing.
+This approach works fine but still a bit problematic as well because there are identical 2 calls to make one effect. Not only confusing but also against DRY. You can keep only one call with `setTimeout` but most of the cases, like with 90% of chance, first call can do its job and that is ideal because you don't want user to see DOM state before the function kicks in. When first call fails user can see the unwanted DOM state for 100 millisecond due to `setTimeout` delay. Of course you can reduce it to make it unnoticeable but the fewer delay the more chance for fail.
 
 `requestAnimationFrame` can solve this.
 ````javascript
