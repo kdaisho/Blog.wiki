@@ -17,9 +17,10 @@ This approach works fine but still a bit problematic as well because there are i
 `requestAnimationFrame` can solve this.
 ````javascript
 dd.touchEnd = function () {
-    this.removeAttribute("style");  //this fails sometimes
     requestAnimationFrame(() => {
-        this.removeAttribute("style"); //so this is fallback
+        this.removeAttribute("style"); //this loops until effect has been made
     });
 };
 ````
+
+It looks like `requestAnimationFrame` is dedicated for animations but what it actually does in the case above is it repeats until the function call makes effect. Repeat won't be made when there's no more effect. It seems perfect for me to solve that kind of corner cases.
