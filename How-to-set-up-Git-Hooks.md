@@ -2,7 +2,7 @@ This is a note about what I've done for setting up Git Hooks. The website is `da
 [How to create a server block](https://github.com/kdaisho/Blog/wiki/How-to-create-a-server-block)
 
 ### Create a directory
-Create `site-daishodesign.git` under `/var/repo/`
+Create a folder `site-daishodesign.git` under `/var/repo/`
 
 ### Initiate Git
 Initiate Git with bare flag
