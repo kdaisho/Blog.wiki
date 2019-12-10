@@ -28,7 +28,7 @@ Give execution permissions to `post-receive` file
 
 ### Add production remote to local git
 **Go back to local** and navigate to the root directory of your application. Then add a git remote for production
-````git remote add production ssh://root@daishodesign.com/var/repo/site-daishodesign.git````
+````git remote add production ssh://root@<YOUR_SERVER_IP_ADDRESS>/var/repo/site-daishodesign.git````
 
 That's it.
 
