@@ -15,9 +15,3 @@ When we hear people discuss about UX, they often mean it's video embedding, para
 ### [Stay lazy whenever we can](https://github.com/kdaisho/Blog/wiki/Let's-be-lazy-whenever-we-can)
 Konnichiwa,
 In the military they say whenever you can, walk rather than run. Stay rather than walk. Lay down on the ground rather than standing. Take a nap rather than...
-
-### UNIX Command Cheatsheet
-##### List Active Localhost Port
-`sudo lsof -i -P -n | grep LISTEN`
-##### Kill a Process Running on Particular Port
-Port 8080 for example: `kill -9 $(sudo lsof -t -i:8080)`
