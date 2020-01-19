@@ -2,11 +2,13 @@
 
 * [Home :house:](https://www.github.com/kdaisho/Blog/wiki)
 * [CSS](https://github.com/kdaisho/Blog/wiki/CSS)
+* [Git](https://github.com/kdaisho/Blog/wiki/Git)
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
-* [Git](https://github.com/kdaisho/Blog/wiki/Git)
-* [Nginx](https://github.com/kdaisho/Blog/wiki/Nginx)
-* [UX](https://github.com/kdaisho/Blog/wiki/UX)
+* [Linux](https://github.com/kdaisho/Blog/wiki/Linux)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
+* [Nginx](https://github.com/kdaisho/Blog/wiki/Nginx)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
+* [UX](https://github.com/kdaisho/Blog/wiki/UX)
+
 
