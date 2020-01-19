@@ -1,5 +1,4 @@
-### List Active Localhost Port
+#### List Active Localhost Port
 `sudo lsof -i -P -n | grep LISTEN`
-### Kill a Process Running on Particular Port
-Port 8080 for example:
+####  Kill a Process Running on Particular Port (e.g. 8080)
 `kill -9 $(sudo lsof -t -i:8080)`
