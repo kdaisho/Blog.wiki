@@ -1,3 +1,4 @@
+* [How to create Promise](https://github.com/kdaisho/Blog/wiki/How-to-create-Promise)
 * [requestAnimationFrame can be used not only for animation](https://github.com/kdaisho/Blog/wiki/requestAnimationFrame-can-be-used-not-only-for-animation)
 * [This is how we flatten data: flatten.js](https://github.com/kdaisho/Blog/wiki/This-is-how-we-flatten-data:-flatten.js)
 * [How to export HTML table to Excel](https://github.com/kdaisho/Blog/wiki/How-to-export-HTML-table-to-Excel)
