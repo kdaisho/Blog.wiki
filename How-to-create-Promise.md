@@ -1,4 +1,4 @@
-Today, I realized I've been using Promise without knowing how to create it. This is how I create Promise and how I consume it in Node. In this example, I'm skipping to bring path module but it should always be there whenever you use file system module. 
+Today, I realized I've been using Promise without knowing how to create it. So this is how I create Promise and how I consume it in Node. I'm using this block of code below with `archiving-app` repository. In this example, I'm skipping to bring path module but it should always be there whenever you use file system module. 
 
 ```javascript
 const fs = require("fs");
