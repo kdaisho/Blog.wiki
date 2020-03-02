@@ -1,4 +1,8 @@
 ## Latest Posts
+
+### [How to create Promise](https://github.com/kdaisho/Blog/wiki/How-to-create-Promise)
+Today, I realized I've been using Promise without knowing how to create it. So this is how I create Promise and how I consume it in Node...
+
 ### [requestAnimationFrame can be used not only for animation](https://github.com/kdaisho/Blog/wiki/requestAnimationFrame-can-be-used-not-only-for-animation)
 While I was working on drag & drop sort, I discovered requestAnimationFrame can replace setTimeout function in particular situation...
 
