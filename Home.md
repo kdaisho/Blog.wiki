@@ -1,4 +1,6 @@
 ## Latest Posts
+### [How to implement my own reduce function](https://github.com/kdaisho/Blog/wiki/How-to-implement-my-own-reduce-function)
+Reduce as the most versatile function in programming...
 
 ### [How to create a function that executes only once](https://github.com/kdaisho/Blog/wiki/How-to-create-a-function-that-executes-only-once)
 Today, I learned how to create a function that runs only once without using global variables, thanks to Will Sentence...
