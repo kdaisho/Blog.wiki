@@ -1,3 +1,4 @@
+* [How to implement my own reduce function](https://github.com/kdaisho/Blog/wiki/How-to-implement-my-own-reduce-function)
 * [How to create a function that executes only once](https://github.com/kdaisho/Blog/wiki/How-to-create-a-function-that-executes-only-once)
 * [How to create Promise](https://github.com/kdaisho/Blog/wiki/How-to-create-Promise)
 * [requestAnimationFrame can be used not only for animation](https://github.com/kdaisho/Blog/wiki/requestAnimationFrame-can-be-used-not-only-for-animation)
