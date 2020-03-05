@@ -1,5 +1,8 @@
 ## Latest Posts
 
+### [How to create a function that executes only once](https://github.com/kdaisho/Blog/wiki/How-to-create-a-function-that-executes-only-once)
+Today, I learned how to create a function that runs only once without using global variables, thanks to Will Sentence...
+
 ### [How to create Promise](https://github.com/kdaisho/Blog/wiki/How-to-create-Promise)
 Today, I realized I've been using Promise without knowing how to create it. So this is how I create Promise and how I consume it in Node...
 
