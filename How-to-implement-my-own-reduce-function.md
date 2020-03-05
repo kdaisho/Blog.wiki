@@ -4,7 +4,7 @@ const multiplyBy2 = x => x * 2;
 const add3 = x => x + 3;
 const divideBy5 = x => x / 5;
 
-const reduce (array, howToCombine, accum) => {
+const reduce = (array, howToCombine, accum) => {
     for (let i = 0; i < array.length; i++) {
         accum = howToCombine(accum, array[i]);
     }
