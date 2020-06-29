@@ -33,10 +33,6 @@ reverse(testString);
 ```
 ## Create a function that takes a string and returns a new string with duplicates removed.
 
-### Example anser
-```javascript
-```
-
 ### My answer
 ```javascript
 const str = "This is is a test test string";
