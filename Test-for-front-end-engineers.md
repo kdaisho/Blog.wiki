@@ -1,17 +1,6 @@
 I'm starting with a warm-up exercise.
 
 ## Create a function to reverse a string
-### Example answer
-```javascript
-// reverse('Hello'); // olleH
-const testString = "Hello";
-
-function reverse(str) {
-    return str.split("").reverse().join("");
-}
-
-reverse(testString);
-```
 
 ### My answer
 ```javascript
@@ -30,3 +19,16 @@ function reverse(str) {
 
 reverse(testString);
 ```
+
+### Example answer
+```javascript
+// reverse('Hello'); // olleH
+const testString = "Hello";
+
+function reverse(str) {
+    return str.split("").reverse().join("");
+}
+
+reverse(testString);
+```
+
