@@ -31,4 +31,24 @@ function reverse(str) {
 
 reverse(testString);
 ```
+## Create a function that takes a string and returns a new string with duplicates removed.
+
+### Example anser
+```javascript
+```
+
+### My answer
+```javascript
+const str = "This is is a test test string";
+
+function removeDuplicates(str) {
+    const arr = str.split(" ");
+
+    return arr.filter(item => {
+        for (let i = 0; i < arr.length; i++) {
+            if (item === arr[i]) {}
+        }
+    });
+}
+```
 
