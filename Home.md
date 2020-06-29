@@ -1,5 +1,6 @@
 ## Latest Posts
 ### [Test for front-end engineers](https://github.com/kdaisho/Blog/wiki/Test-for-front-end-engineers)
+I'm starting with a warm-up exercise...
 ### [How to implement my own reduce function](https://github.com/kdaisho/Blog/wiki/How-to-implement-my-own-reduce-function)
 Reduce as the most versatile function in programming...
 
