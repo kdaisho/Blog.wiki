@@ -66,4 +66,44 @@ function removeDuplicates(str) {
 
 console.log(removeDuplicates(str));
 ```
+## Without using .flat(), create a function to flatten an array
 
+### My answer
+```javascript
+const arr = [1, 2, [3, 4, [5, 6, 7], 8], 9, 10];
+const newarray = [];
+
+function flatten(arr) {
+  for (let i = 0; i < arr.length; i++) {
+    if (!Array.isArray(arr[i])) {
+      newarray.push(arr[i]);
+    }
+    else {
+      flatten(arr[i]);
+    }
+  }
+  return newarray;
+}
+
+console.log(flatten(arr));
+```
+
+### Example answer
+```javascript
+const arr = [1, 2, [3, 4, [5, 6, 7], 8], 9, 10];
+const newarray = [];
+
+function flatten(arr) {
+  return arr.reduce((acc, item) => {
+    if (Array.isArray(item)) {
+      acc = [...acc, ...flatten(item)];
+    }
+    else {
+      acc.push(item);
+    }
+    return acc;
+  }, []);
+}
+
+console.log(flatten(arr));
+```
