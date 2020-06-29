@@ -1,3 +1,4 @@
+* [Test for front-end engineers](https://github.com/kdaisho/Blog/wiki/Test-for-front-end-engineers)
 * [Let node make backup for yourself](https://github.com/kdaisho/Blog/wiki/Creating-backup-script)
 * [Hey! This is Partial Application](https://github.com/kdaisho/Blog/wiki/Hey!-This-is-Partial-Application)
 * [How to implement my own reduce function](https://github.com/kdaisho/Blog/wiki/How-to-implement-my-own-reduce-function)
