@@ -46,9 +46,28 @@ function removeDuplicates(str) {
 
     return arr.filter(item => {
         for (let i = 0; i < arr.length; i++) {
-            if (item === arr[i]) {}
+            if (item === arr[i]) {
+                return = item === arr[i] ? false : true;
+            }
         }
-    });
+    }).join(" ");
 }
+
+removeDuplicates(str);
+```
+### Example answer
+```javascript
+const str = "This is is a test test string";
+
+function removeDuplicates(str) {
+  const arr = str.split(" ");
+
+  const set = new Set(arr);
+  const newString = [...set].join(" ");
+
+  return newString;
+}
+
+console.log(removeDuplicates(str));
 ```
 
