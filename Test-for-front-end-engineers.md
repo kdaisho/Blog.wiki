@@ -2,7 +2,7 @@ I'm starting with a warm-up exercise.
 
 ## Create a function to reverse a string
 
-### My answer
+### My solution
 ```javascript
 // reverse('Hello'); // olleH
 const testString = "Hello";
@@ -20,7 +20,7 @@ function reverse(str) {
 reverse(testString);
 ```
 
-### Example answer
+### Example solution
 ```javascript
 // reverse('Hello'); // olleH
 const testString = "Hello";
@@ -33,7 +33,7 @@ reverse(testString);
 ```
 ## Create a function that takes a string and returns a new string with duplicates removed.
 
-### My answer
+### My solution
 ```javascript
 const str = "This is is a test test string";
 
@@ -58,7 +58,7 @@ function removeDuplicates(val) {
 
 console.log(removeDuplicates(str));
 ```
-### Example answer
+### Example solution
 ```javascript
 const str = "This is is a test test string";
 
@@ -75,7 +75,7 @@ console.log(removeDuplicates(str));
 ```
 ## Without using .flat(), create a function to flatten an array
 
-### My answer
+### My solution
 ```javascript
 const arr = [1, 2, [3, 4, [5, 6, 7], 8], 9, 10];
 const newarray = [];
@@ -95,7 +95,7 @@ function flatten(arr) {
 console.log(flatten(arr));
 ```
 
-### Example answer
+### Example solution
 ```javascript
 const arr = [1, 2, [3, 4, [5, 6, 7], 8], 9, 10];
 const newarray = [];
@@ -112,5 +112,85 @@ function flatten(arr) {
   }, []);
 }
 
-console.log(flatten(arr));
+console.log(flatten());
+```
+
+## Implement debounce
+
+### Example solution
+```javascript
+const debounceFn = debounce(cb, 500);
+
+function debounce(fn, time) {
+	let setTimeoutId;
+
+	return function() {
+		if (setTimeoutId) {
+			clearTimeout(setTimeoutId);
+		}
+
+		setTimeoutId = setTimeout(() => {
+			fn();
+			setTimeoutId = null;
+		}, time);
+	}
+}
+
+function cb() {
+	console.log("fired");
+}
+
+debounceFn();
+debounceFn();
+debounceFn(); // Only this function logs "fired"
+```
+
+## Create a function to move an elememt. The function arguments are distance, duration and the element to move (window.requestAnimationFrame())
+
+## My solution
+```javascript
+function moveElement(duration, distance, element) {
+	const pixelPerMil = distance / duration * 10;
+	let total = 0;
+	let lock = false;
+	window.requestAnimationFrame(move);
+
+	function move() {
+		if (!lock) {
+			total += pixelPerMil;
+			element.style.transform = `translateX(${ total }px)`;
+			window.requestAnimationFrame(move);
+		}
+	}
+
+	setTimeout(() => {
+		lock = truel
+	}, duration);
+}
+
+moveElement(1000, 500, document.getElementById("input"));
+```
+
+## Example solution
+```javascript
+function moveElement(duration, distance, element) {
+	const start = performance.now();
+
+	function move(currentTime) {
+		// The callback method is passed a single argument (currentTime in this example), a DOMHighResTimeStamp, which indicates the current time (based on the number of milliseconds since time origin).
+
+		const elapsed = currentTime - start;
+		const progress = elapsed / duration;
+		const amountToMove = progress * distance;
+
+		element.style.transform = `translateX(${ amountToMove }px)`;
+		if (amountToMove <= distance) {
+			requestAnimationFrame(move);
+		}
+	}
+
+	requestAnimationFrame(move);
+}
+
+moveElement(1000, 500, document.getElementById("input"));
 ```
