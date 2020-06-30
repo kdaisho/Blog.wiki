@@ -37,19 +37,26 @@ reverse(testString);
 ```javascript
 const str = "This is is a test test string";
 
-function removeDuplicates(str) {
-    const arr = str.split(" ");
+function removeDuplicates(val) {
+	let isString = false;
+	if (typeof val === "string") {
+		val = val.split(" ");
+		isString = true;
+	}
 
-    return arr.filter(item => {
-        for (let i = 0; i < arr.length; i++) {
-            if (item === arr[i]) {
-                return = item === arr[i] ? false : true;
-            }
-        }
-    }).join(" ");
+	const breadcrumbs = {};
+	const result = [];
+
+	for (let i = 0; i < val.length; i++) {
+		if (!breadcrumbs[val[i]]) {
+			result.push(val[i]);
+			breadcrumbs[val[i]] = true;
+		}
+	}
+	return isString ? result.join(" ") : result;
 }
 
-removeDuplicates(str);
+console.log(removeDuplicates(str));
 ```
 ### Example answer
 ```javascript
