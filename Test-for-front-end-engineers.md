@@ -195,7 +195,7 @@ function moveElement(duration, distance, element) {
 moveElement(1000, 500, document.getElementById("input"));
 ```
 
-## Create a sleep function that takes one parameter (time) and will wait "time" ms
+## (Promise) Create a sleep function that takes one parameter (time) and will wait "time" ms
 
 ### Example solution
 ```javascript
