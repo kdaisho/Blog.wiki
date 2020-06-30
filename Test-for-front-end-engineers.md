@@ -194,3 +194,28 @@ function moveElement(duration, distance, element) {
 
 moveElement(1000, 500, document.getElementById("input"));
 ```
+
+## Create a sleep function that takes one parameter (time) and will wait "time" ms
+
+### Example solution
+```javascript
+async function run() {
+	await sleep(500);
+	console.log("Hello");
+	await sleep(500);
+	console.log("world!");
+}
+
+function sleep(time) {
+	return new Promise((resolve, reject) => {
+		setTimeout(() => {
+			resolve();
+		}, time);
+	});
+}
+
+run();  // (500ms)
+		// Hello
+		// (500ms)
+		// world!
+```
