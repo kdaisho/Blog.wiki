@@ -1,3 +1,4 @@
+* [How to get binary gap count](https://github.com/kdaisho/Blog/wiki/How-to-get-binary-gap-count)
 * [Test for front-end engineers](https://github.com/kdaisho/Blog/wiki/Test-for-front-end-engineers)
 * [Let node make backup for yourself](https://github.com/kdaisho/Blog/wiki/Creating-backup-script)
 * [Hey! This is Partial Application](https://github.com/kdaisho/Blog/wiki/Hey!-This-is-Partial-Application)
@@ -9,7 +10,7 @@
 * [How to export HTML table to Excel](https://github.com/kdaisho/Blog/wiki/How-to-export-HTML-table-to-Excel)
 * [Creating my mock data](https://github.com/kdaisho/Blog/wiki/Creating-my-mock-data)
 * [Partial Application vs Currying](https://github.com/kdaisho/Blog/wiki/Partial-Application-vs-Currying)
-* [What is a pure function?](https://github.com/kdaisho/Blog/wiki/What-is-a-pure-function%3F) 
+* [What is a pure function?](https://github.com/kdaisho/Blog/wiki/What-is-a-pure-function%3F)
 * [Countdown Timer](https://github.com/kdaisho/Blog/wiki/Client-side-Countdown-Timer)
 * [scrollIntoView animation is available on Chrome](https://github.com/kdaisho/Blog/wiki/scrollIntoView()-smooth-animation-is-finally-available-on-Chrome)
 * [Cutting down jQuery trees](https://github.com/kdaisho/Blog/wiki/Cutting-down-jQuery-trees)
