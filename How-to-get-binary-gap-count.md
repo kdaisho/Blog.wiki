@@ -1,4 +1,3 @@
-# How to get binary gap count
 Find longest sequence of zeros in binary representation of an integer..
 
 ## What is binary gap?
