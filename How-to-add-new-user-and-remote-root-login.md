@@ -33,6 +33,7 @@ Today I'm going to walk through how to add new user then remove root user login.
 - First make sure `authorized_keys` file is read and writable by new users. This may not need depending on your computer settings.
 (I did this as root user) `chmod 644 ~/.ssh/authorized_keys`
 - Disable root permission by modifying ssh daemon config. The daemon is a program that's always running in the background.
+- `sudo vim /etc/ssh/sshd_config`
 - Set `PermitRootLogin yes` to `PermitRootLogin no`
 - Restart SSH daemon `sudo service sshd restart`
 
