@@ -1,4 +1,5 @@
 Tips and learns for Nginx and linux server
+* [PM2](https://github.com/kdaisho/Blog/wiki/PM2)
 * [Pro tips](https://github.com/kdaisho/Blog/wiki/Pro-tips)
 * [How to add new user and remote root login](https://github.com/kdaisho/Blog/wiki/How-to-add-new-user-and-remote-root-login)
 * [How to create a server block](https://github.com/kdaisho/Blog/wiki/How-to-create-a-server-block)
