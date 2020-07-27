@@ -1,4 +1,6 @@
-Leaving root user login available isn't good practice when it comes to server setup. Today I'm going to walk through how to add new user then remove root user login.
+Leaving root user login available isn't good practice when it comes to server setup.
+Root is one of most common name so they're always going to try to break it.
+Today I'm going to walk through how to add new user then remove root user login.
 
 - First, login to your server using root
 - Then update your server `apt update` then `apt upgrade` (upgrade might take a few minutes)
@@ -23,4 +25,11 @@ Leaving root user login available isn't good practice when it comes to server se
 - Create authrized_keys file and paste PUBLIC key (generated in your local machine)
 - If you have multiple public keys, just paste them in the same file on new line
  
-- 
+### Try to login as new user
+- Exit: `exit` (probably need twice because first `exit` exits you from new user then you need to exit from root user)
+- Login `ssh daisho@167.**.***.***` This should let you login without password prompt. But if you are required password. remove password from daisho login: ``sudo passwd -d `whoami` ``
+
+## Disabling the root user
+- First make sure `authorized_keys` file is read and writable by new users. This may not need depending on your computer settings.
+(I did this as root user) `chmod 644 ~/.ssh/authorized_keys`
+- Disable root permission by modifying ssh daemon config. The daemon is a program that's always running in the background.
