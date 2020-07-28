@@ -27,7 +27,6 @@ ssl_certificate /etc/letsencrypt/live/javascr...
 
 ### Check the application
 - Open Chrome devtools, open Network tab and check Protocol column. If you don't find it, right click then select it from Header Options.
-- If you see HTTP/2 in the Protocol column, it's done. Your app gets better performance due to multiplexing.
+- If you see `h2` in the Protocol column, your setup is working. Your app gets better performance due to multiplexing.
 
-That's it.
 That's it.
