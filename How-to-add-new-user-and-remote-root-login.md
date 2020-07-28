@@ -39,3 +39,7 @@ Today I'm going to walk through how to add new user then remove root user login.
 
 ## Test
 - If you did everything correctly, attempt to login with this `ssh root@167.**.***.***` returns `Permission denied`.
+
+## Last but not the least
+- Don't forget to change owner from root to new user.
+`sudo chown -R $USER:$USER /var/www` and `sudo chwon -R $USER:$USER /var/repo`
