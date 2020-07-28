@@ -16,7 +16,9 @@ Create it under `hooks/`
 
 ### Edit post-receive file
 Open it with vim then add this line.
-````#!/bin/sh git --work-tree=/var/www/daishodesign.com/html --git-dir=/var/repo/site-daishodesign.git checkout -f````
+````#!/bin/sh````
+
+````git --work-tree=/var/www/daishodesign.com/html --git-dir=/var/repo/site-daishodesign.git checkout -f````
 
 ### Create symbolic link
 Create symlink from server block file to a directory `sites-enabled`
