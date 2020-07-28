@@ -15,7 +15,7 @@ Create it under `hooks/`
 ````sudo vim post-receive````
 
 ### Edit post-receive file
-Open it with vim then add this line.
+Open it with vim then add this block of code.
 ```
 #!/bin/sh
 git --work-tree=/var/www/daishodesign.com/html --git-dir=/var/repo/site-daishodesign.git checkout -f
