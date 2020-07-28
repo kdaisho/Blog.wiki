@@ -40,5 +40,5 @@ It's super fast compared to sending all files using a FTP software. Not only it'
 
 
 ### 2020-0727
-If you add a new user, you have to change ownership of your directories and files. (Leave $USER as it is. It echoes out current user name)
+If you add a new user, you have to change ownership of your directories and files from root to new user. (Leave $USER as it is. It echoes out current user name)
 `sudo chown -R $USER:$USER /var/www` and `suod chown -R $USER:$USER /var/repo`
