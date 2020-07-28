@@ -37,3 +37,8 @@ Now you can push a commit with
 to your Github repo and you can also push all your changes to production with
 ````git push production master````
 It's super fast compared to sending all files using a FTP software. Not only it's faster but also safer because you can't miss files that you changed.
+
+
+### 2020-0727
+If you add a new user, you have to change ownership of your directories and files. (Leave $USER as it is. It echoes out current user name)
+`sudo chown -R $USER:$USER /var/www` and `suod chown -R $USER:$USER /var/repo`
