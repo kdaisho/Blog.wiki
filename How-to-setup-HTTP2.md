@@ -1,7 +1,7 @@
 This article shows you how to upgrade your application from HTTP/1 to HTTP/2
 
 ### Prerequisite
-- Your app's domain has to be set up with `https` protocol as http2 only works with that protocol.
+- Your app's domain has already to be set up with `https` protocol as http2 only works with that protocol.
 
 ### Edit server block file
 - Open the server block file of your application. We'll use `javascriptbest.com` in this example.
