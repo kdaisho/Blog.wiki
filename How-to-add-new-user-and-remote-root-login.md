@@ -43,3 +43,4 @@ Today I'm going to walk through how to add new user then remove root user login.
 ## Last but not the least
 - Don't forget to change owner from root to new user.
 `sudo chown -R $USER:$USER /var/www` and `sudo chwon -R $USER:$USER /var/repo`
+Because I totally forget this, my Git Hooks stopped working and took me half a day to fix everything :(
