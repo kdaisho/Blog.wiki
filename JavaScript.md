@@ -1,5 +1,5 @@
 
-* [Simple explanation of %22this%22 and %22Function.prototype.call%22 in JavaScript](https://github.com/kdaisho/Blog/wiki/Simple-explanation-of-%22this%22-and-%22Function.prototype.call%22-in-JavaScript)
+* [Simple explanation of "this" and "Function.prototype.call" in JavaScript](https://github.com/kdaisho/Blog/wiki/Simple-explanation-of-%22this%22-and-%22Function.prototype.call%22-in-JavaScript)
 * [How to implement binary search](https://github.com/kdaisho/Blog/wiki/How-to-implement-binary-search)
 * [How to get binary gap count](https://github.com/kdaisho/Blog/wiki/How-to-get-binary-gap-count)
 * [Test for front-end engineers](https://github.com/kdaisho/Blog/wiki/Test-for-front-end-engineers)
