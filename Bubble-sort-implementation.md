@@ -13,6 +13,8 @@ const bubbleSort = nums => {
       }
     }
   }
+
+  return nums
 }
 
 ```
