@@ -1,3 +1,4 @@
+* [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
 * [Quick sort implementation](https://github.com/kdaisho/Blog/wiki/Quick-sort-implementation)
 * [Bubble sort implementation](https://github.com/kdaisho/Blog/wiki/Bubble-sort-implementation)
 * [Merge sort implementation](https://github.com/kdaisho/Blog/wiki/Merge-sort-implementation)
