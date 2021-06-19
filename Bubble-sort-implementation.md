@@ -5,11 +5,11 @@ With a nested for-loop
 const bubbleSort = nums => {
   for (let i = 0; i < nums.length; i++) {
     for (let j = 0; j < nums.length - 1; j++) {
-      if (num[j] > num[j+1]) {
+      if (nums[j] > nums[j+1]) {
         // Swaps left and right
-        const temp = num[j]
-        num[j] = num[j+1]
-        num[j+1] = temp
+        const temp = nums[j]
+        nums[j] = nums[j+1]
+        nums[j+1] = temp
       }
     }
   }
