@@ -1,4 +1,5 @@
 * [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
+* [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse)
 * [Quick sort implementation](https://github.com/kdaisho/Blog/wiki/Quick-sort-implementation)
 * [Bubble sort implementation](https://github.com/kdaisho/Blog/wiki/Bubble-sort-implementation)
 * [Merge sort implementation](https://github.com/kdaisho/Blog/wiki/Merge-sort-implementation)
