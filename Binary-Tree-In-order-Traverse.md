@@ -13,6 +13,7 @@ const inorderTraverse = (node, array) => {
   array = inorderTraverse(node.left, array)
   array.push(node.value)
   array = inorderTraverse(node.right, array)
+
   return array
 };
 
