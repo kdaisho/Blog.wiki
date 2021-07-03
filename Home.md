@@ -1,5 +1,6 @@
 ## Latest Posts
-### [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse
+### [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse)
+Implement a function that returns a sorted array from given binary tree...
 ### [Test for front-end engineers](https://github.com/kdaisho/Blog/wiki/Test-for-front-end-engineers)
 I'm starting with a warm-up exercise...
 ### [How to implement my own reduce function](https://github.com/kdaisho/Blog/wiki/How-to-implement-my-own-reduce-function)
