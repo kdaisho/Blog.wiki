@@ -1,6 +1,6 @@
 
 
-Implement a function that returns a sorted array from a binary tree.
+Implement a function that returns a sorted array from this binary tree.
 
 ![binary tree](https://user-images.githubusercontent.com/10104683/124369117-738e9180-dc36-11eb-8493-4938136160ad.png)
 
