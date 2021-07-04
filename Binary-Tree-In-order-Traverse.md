@@ -7,7 +7,7 @@ Implement a function that returns a sorted array from this binary tree.
 ```javascript
 const inorderTraverse = (node, array) => {
   if (!node) {
-    // base condition 
+    // base case 
     return array
   }
   array = inorderTraverse(node.left, array)
