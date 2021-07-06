@@ -1,3 +1,5 @@
+## My Prettier Settings
+### [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
 ## Latest Posts
 ### [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse)
 Implement a function that returns a sorted array from given binary tree...
