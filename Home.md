@@ -1,5 +1,6 @@
 ## My Prettier Settings
 ### [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
+Find the most common job title among a social network
 ## Latest Posts
 ### [[Graphs] Find Most Common Title from a Social Network](https://github.com/kdaisho/Blog/wiki/%5BGraphs%5D-Find-Most-Common-Title-from-a-Social-Network)
 ### [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse)
