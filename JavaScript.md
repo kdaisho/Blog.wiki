@@ -1,5 +1,5 @@
 * [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
-* [[Graphs] Find Most Common Title from A Social Network](https://github.com/kdaisho/Blog/wiki/%5BGraphs%5D-Find-Most-Common-Title-from-The-Social-Network)
+* [[Graphs] Find Most Common Title from a Social Network](https://github.com/kdaisho/Blog/wiki/%5BGraphs%5D-Find-Most-Common-Title-from-a-Social-Network)
 * [[Binary Tree] Breadth First Traverse](https://github.com/kdaisho/Blog/wiki/Breadth-First-Traverse)
 * [Binary Tree In-order Traverse](https://github.com/kdaisho/Blog/wiki/Binary-Tree-In-order-Traverse)
 * [Quick sort implementation](https://github.com/kdaisho/Blog/wiki/Quick-sort-implementation)
