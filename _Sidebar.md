@@ -10,5 +10,6 @@
 * [Nginx](https://github.com/kdaisho/Blog/wiki/Nginx)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
+* [VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keyboard-shortcuts-from-VS-Code)
 
 
