@@ -76,11 +76,13 @@ When people just like this methodology of using reducers, because they've used R
 
 But the reason that I think it's useful is we have a lot of state that's modified in relatively uniform fashions. And we can see all of them at a glance here. This is all of the way that our state changes in a single glance.
 
-The source of almost every bug is just state changing in the wrong way, right? And in this particular view, we can see at a glance all of the change that this particular component can go through and at a single glance. And we can comprehend it as a whole. That's valuable. That makes it very readable.
+The source of almost every bug is just state changing in the wrong way, right? And in this particular view, we can see at a glance all of the change that this particular component can go through. And we can comprehend it as a whole. That's valuable. That makes it very readable.
 
 The other thing that we can pull this reducer out into a unit test. And we can unit test that if we give it this state and action, that it comes back with the state that we expect. Which means that we get to change or we get to test how our state will change, and that is very valuable. So then we can write unit tests around that and prevent bugs from state changing incorrectly. Which is the source of most bugs. And if you can test the source of most bugs, we can have more confidence in our application.
 
-This line can be replaced
+---
+
+P.S. This line can be replaced
 
 ```js
 return Object.assign({}, state, { r: limitRGB(state.r + step) })
