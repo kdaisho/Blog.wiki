@@ -94,4 +94,4 @@ with ES6 syntax.
 return { ...state, ...{ r: limitRGB(state.r + step) } }
 ```
 
-Important thing here is reducer should NOT mutate the state. It has to return a new object.
+Important thing here is reducer should NOT mutate the state. It has to return a new state/object.
