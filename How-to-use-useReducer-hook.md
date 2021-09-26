@@ -2,30 +2,31 @@ I've learnt this in [frontendmasters](https://frontendmasters.com/courses/interm
 
 `useReducer`? This sounds like Redux, right? And that's because it actually is very similar to Redux. So let'take a look at how we end up implementing that here.
 
-In specific cases, I will pull on useReducer instead of useState. They fundamentally achieve the same things in relatively different ways.
+In specific cases, we will pull on useReducer instead of useState. They fundamentally achieve the same things in relatively different ways.
 
-For the purpose of this demonstration, I write all in one file here.
+For the purpose of this demonstration, we write all functions in one file.
 
 ```jsx
 import { useReducer } from 'react'
 
 // fancy logic to make sure the number is between 0 and 255
 const limitRGB = num => (num < 0 ? 0 : num > 255 ? 255 : num)
+const step = 50
 
 const reducer = (state, action) => {
   switch (action.type) {
     case 'INCREMENT_R':
       return Object.assign({}, state, { r: limitRGB(state.r + step) })
-    case 'INCREMENT_R':
-      return Object.assign({}, state, { r: limitRGB(state.r + step) })
+    case 'DECREMENT_R':
+      return Object.assign({}, state, { r: limitRGB(state.r - step) })
     case 'INCREMENT_G':
-      return Object.assign({}, state, { r: limitRGB(state.g + step) })
-    case 'INCREMENT_G':
-      return Object.assign({}, state, { r: limitRGB(state.g + step) })
+      return Object.assign({}, state, { g: limitRGB(state.g + step) })
+    case 'DECREMENT_G':
+      return Object.assign({}, state, { g: limitRGB(state.g - step) })
     case 'INCREMENT_B':
-      return Object.assign({}, state, { r: limitRGB(state.b + step) })
-    case 'INCREMENT_B':
-      return Object.assign({}, state, { r: limitRGB(state.b + step) })
+      return Object.assign({}, state, { b: limitRGB(state.b + step) })
+    case 'DECREMENT_B':
+      return Object.assign({}, state, { b: limitRGB(state.b - step) })
     default:
       return state
   }
@@ -40,21 +41,23 @@ const ReducerComponent = () => {
       <div>
         <span>R</span>
         <button onClick={() => dispatch({ type: 'INCREMENT_R' })}>+</button>
-        <button onClick={() => dispatch({ type: 'INCREMENT_R' })}>-</button>
+        <button onClick={() => dispatch({ type: 'DECREMENT_R' })}>-</button>
       </div>
       <div>
         <span>G</span>
         <button onClick={() => dispatch({ type: 'INCREMENT_G' })}>+</button>
-        <button onClick={() => dispatch({ type: 'INCREMENT_G' })}>-</button>
+        <button onClick={() => dispatch({ type: 'DECREMENT_G' })}>-</button>
       </div>
       <div>
         <span>B</span>
         <button onClick={() => dispatch({ type: 'INCREMENT_B' })}>+</button>
-        <button onClick={() => dispatch({ type: 'INCREMENT_B' })}>-</button>
+        <button onClick={() => dispatch({ type: 'DECREMENT_B' })}>-</button>
       </div>
     </div>
   )
 }
+
+export default ReducerComponent
 ```
 
 Why would we choose this over useState?
