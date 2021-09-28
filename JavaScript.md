@@ -1,3 +1,4 @@
+- [Thunk-and-Closure](https://github.com/kdaisho/Blog/wiki/Thunk-and-Closure)
 - [How-to-use-useReducer-hook](https://github.com/kdaisho/Blog/wiki/How-to-use-useReducer-hook)
 - [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
 - [[Graphs] Find Most Common Title from a Social Network](https://github.com/kdaisho/Blog/wiki/%5BGraphs%5D-Find-Most-Common-Title-from-a-Social-Network)
