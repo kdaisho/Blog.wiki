@@ -1,3 +1,4 @@
+- [React TypeScript Error: You may need an additional loader to handle the result of these loaders](https://github.com/kdaisho/Blog/wiki/React-TypeScript-Error:-You-may-need-an-additional-loader-to-handle-the-result-of-these-loaders)
 - [Thunk-and-Closure](https://github.com/kdaisho/Blog/wiki/Thunk-and-Closure)
 - [How-to-use-useReducer-hook](https://github.com/kdaisho/Blog/wiki/How-to-use-useReducer-hook)
 - [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
