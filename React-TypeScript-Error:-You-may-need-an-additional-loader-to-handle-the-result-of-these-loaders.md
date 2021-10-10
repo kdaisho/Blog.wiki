@@ -1,4 +1,4 @@
-I was facing this error when I tried to convert React app using TypeScript.
+I was facing this error when I tried to convert React app to TypeScript.
 
 ```
 ERROR in ./src/client/components/header/Header.tsx 45:12
