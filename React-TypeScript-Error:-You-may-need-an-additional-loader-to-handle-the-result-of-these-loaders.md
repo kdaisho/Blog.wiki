@@ -20,6 +20,23 @@ to this
 "jsx": "react"
 ```
 
+Then also I needed to add `ts-loader` to `webpack.config.js`. (Don't forget to install it. `npm i -D ts-loader`)
+```js
+{
+  test: /\.tsx?$/,
+  exclude: "/node_modules/",
+  use: {
+    loader: "ts-loader",
+  },
+},
+```
+Then also the extension for `jsx` needed to be added.
+```js
+resolve: {
+  extensions: ["*", ".js", ".jsx", ".tsx"],
+},
+```
+
 Then the error disappeared, and I started seeing the rendered page.
 
 Source:https://stackoverflow.com/questions/56845547/tsloader-babel-polyfill-you-may-need-an-additional-loader-to-handle-the-resu
