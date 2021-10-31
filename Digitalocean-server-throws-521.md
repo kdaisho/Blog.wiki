@@ -1,5 +1,5 @@
 # Error 521 Digitalocean server for my portfolio
-## Droplet: ubuntu-s-1vcpu-1gb-nyc3-01
+Droplet: ubuntu-s-1vcpu-1gb-nyc3-01
 
 When I added a new ssh key to `./ssh/authorized_keys` for my macbook pro late 2013 to enable ssh login, instead of password login (Oct 31, 2021).
 
