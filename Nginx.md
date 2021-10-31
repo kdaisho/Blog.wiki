@@ -1,4 +1,5 @@
 Tips and learns for Nginx and linux server
+* [Digitalocean server throws 521](https://github.com/kdaisho/Blog/wiki/Digitalocean-server-throw-521)
 * [How to setup HTTP2](https://github.com/kdaisho/Blog/wiki/How-to-setup-HTTP2)
 * [Read this post if nginx -t prints this error](https://github.com/kdaisho/Blog/wiki/Read-this-post-if-nginx--t-prints-this-error)
 * [PM2](https://github.com/kdaisho/Blog/wiki/PM2)
