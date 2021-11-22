@@ -9,3 +9,5 @@ We will remove the shortcut that opens a new (external) terminal window with `ct
 6. Prepend `-` (dash) to the value of the command `"command": "-workbench.action.terminal.openNativeConsole"`. This disables the shortcut
 
 Done.
+
+[How to remove keyboard shortcuts from VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keyboard-shortcuts-from-VS-Code)
