@@ -1,1 +1,1 @@
-[How to remove keyboard shortcuts from VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keyboard-shortcuts-from-VS-Code)
+[How to remove keyboard shortcuts from VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keybindings-from-VSCode)
