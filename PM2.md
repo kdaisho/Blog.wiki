@@ -9,4 +9,4 @@ The command for running a node app would be something like this.
 
  `pm2 start --name <any_name_is_ok> <path_to_starter_script> --watch`
 
-- So run `pm2 start --name daishodesign src/server/server.js --watch`
+For example `pm2 start --name daishodesign src/server/server.js --watch`
