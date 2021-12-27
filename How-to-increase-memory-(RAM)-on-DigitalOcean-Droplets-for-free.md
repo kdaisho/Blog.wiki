@@ -65,4 +65,8 @@ Filename    Type     Size       Used     Priority
 /swapfile   none    swap    sw    0   0
 ```
 
+After doing all the above, `npm install` start to be completed successfully.
+
+Gatsby's build process completes a lot faster now 🤗
+
 Reference: [increasing-memory-ram-on-digitalocean-droplets](https://www.codementor.io/@mecp/increasing-memory-ram-on-digitalocean-droplets-9um2mphxv)
