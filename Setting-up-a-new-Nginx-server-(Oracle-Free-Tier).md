@@ -68,16 +68,18 @@ sudo ufw reject http
 ## Troubleshoot: stuck with SSL (443) set up
 
 After everything is set up. Only 443 port is not available. I get 522 then it escalated to 523 as I
-attempted so many times.I can reach out port 80 which is not secure. Without SSL, reCaptcha doesn't
+attempted so many times. I can reach out to port 80 which is not secure. Without SSL, reCaptcha doesn't
 work. Sending message keeps failing even there's reCaptcha status (icon) seemed active. I managed to
-get it work after a few hours of try & errors. With working 443 port, sending message has been
+get it to work after a few hours of trying & errors. With working 443 port, sending the message has been
 successfully accepted. It's true that reCaptcha requires SSL.
 
 For setting up the certbot, I followed the guide on the official website, but I discard everything
-later on, as I suspected this was the root cause of all issues with SSL. Then I switched to follow
+later on, as I suspected this was the root cause of all issues with SSL. Then I switched to following
 this guide from
 [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04)
 Hindsight: the initial setup might have been correct though.
+
+But, be careful. Enabling cert modifies your nginx conf file (e.g. `/etc/nginx/sites-available/daishodesign.com`) wrongly. Certbot inserts `listen 80;` in the second block of the server, but this is just wrong. Read the working file shown below and do just like it does. This is the trickiest part of all issues I had.
 
 ### Possible solutions
 
