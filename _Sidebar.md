@@ -9,6 +9,7 @@
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
 * [Server](https://github.com/kdaisho/Blog/wiki/Server)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
+* [TypeScript](https://github.com/kdaisho/Blog/wiki/TypeScript)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
 * [VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keyboard-shortcuts-from-VS-Code)
 
