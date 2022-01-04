@@ -77,6 +77,15 @@ listToDict(
 This works! `listToDist` function takes a different type of list, then converted it to a dictionary and returned it.
 However, there are almost no type checks. It provides a JavaScript-level type-safe which makes no sense of using TypeScript.
 
+So you can even return `homeId` which doesn't exist in the given list. Since there's practically no type check, you'll never be caught for this.
+
+```ts
+listToDict(
+  [{ name: "Mike" }, { name: "Mark" }],
+  (item) => item.homeId // it's wrong but ts compiler won't care 
+)
+```
+
 ## Generics: flexibly without giving up all of our type information
 
 ```ts
@@ -124,4 +133,4 @@ listToDict(
 //   }
 // }
 ```
-We can create a generic function with type safely by using Generics! 🥳
+By using Generics, we can create a generic function with type safely! Yatta 🥳
