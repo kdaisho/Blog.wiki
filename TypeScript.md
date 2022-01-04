@@ -1,1 +1,1 @@
-- [Generics Explained]()
+- [Generics Explained](https://github.com/kdaisho/Blog/wiki/Generics-Explained)
