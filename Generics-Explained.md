@@ -16,10 +16,12 @@ function listToDict(
   idGen: (arg: PhoneInfo) => string
 ): { [k: string]: PhoneInfo } {
   const dict: { [k: string]: PhoneInfo } = {}
+
   list.forEach(element => {
     const dictKey = idGen(element)
     dict[dictKey] = element
   })
+
   return dict
 }
 
@@ -43,7 +45,17 @@ listToDict(list, item => item.customerId)
 //   }
 // }
 ```
-Nicely done. It successfully converted the list to a dictionary. But here's a problem. We want to use `listToDict` function for other types of lists. At this point, the function is tied with the interface (PhoneInfo) and because of that `listToDict` can be used for `PhoneInfo` type list only. That sucks😩
+Nicely done. It successfully converted the list to a dictionary. But here's a problem. We want to use `listToDict` function for other types of lists. At this point, the function creates a tight coupling with the interface (PhoneInfo) and because of that `listToDict` cannot be used other than `PhoneInfo` type list. That sucks😩
+
+```ts
+const list2 = [
+  { serialNumber: 11, make: 'GE' },
+  { serialNumber: 23, make: 'Bombardier' }
+]
+listToDict(list2, item => item.customerId)
+// Error (2345)
+// Type '{ serialNumber: number; make: string; }' is missing the following properties from type 'PhoneInfo': customerId, areaCode, num
+```
 
 ## Use any
 Ok so let's loosen the type so that we can use the function for any lists.
@@ -54,10 +66,12 @@ function listToDict(
   idGen: (arg: any) => string
 ): { [k: string]: any } {
   const dict: { [k: string]: any } = {}
+
   list.forEach((element) => {
     const dictKey = idGen(element)
     dict[dictKey] = element
   })
+
   return dict
 }
 
@@ -65,7 +79,7 @@ listToDict(
   [{ name: "Mike" }, { name: "Mark" }],
   (item) => item.name
 )
-//{
+// {
 //   "Mike": {
 //     "name": "Mike"
 //   },
@@ -75,18 +89,18 @@ listToDict(
 // }
 ```
 This works! `listToDist` function takes a different type of list, then converted it to a dictionary and returned it.
-However, there are almost no type checks. It provides a JavaScript-level type-safe which makes no sense of using TypeScript.
+However, there are almost no type checks. It provides a JavaScript-level type safety which makes no sense of using TypeScript.
 
 So you can even return `homeId` which doesn't exist in the given list. Since there's practically no type check, you'll never be caught for this.
 
 ```ts
 listToDict(
   [{ name: "Mike" }, { name: "Mark" }],
-  (item) => item.homeId // it's wrong but ts compiler won't care 
+  (item) => item.homeId // it's wrong but the compiler won't care 
 )
 ```
 
-## Generics: flexibly without giving up all of our type information
+## Generics: gain flexibility without giving up all of our type information
 
 ```ts
 function listToDict<T>(
@@ -94,10 +108,12 @@ function listToDict<T>(
   idGen: (arg: T) => string
 ): { [k: string]: T } {
   const dict: { [k: string]: T } = {}
+
   list.forEach(element => {
     const dictKey = idGen(element)
     dict[dictKey] = element
   })
+
   return dict
 }
 
@@ -106,7 +122,8 @@ listToDict(
   [{ serialNumber: 11, make: 'GE' }, { serialNumber: 23, make: 'Bombardier' }],
   item => item.make
 )
-//{
+// works!
+// {
 //   "GE": {
 //     "serialNumber": 11,
 //     "make": "GE"
@@ -117,11 +134,12 @@ listToDict(
 //   }
 // }
 
-// usage 2
+// usage 2: different list
 listToDict(
   [{ camp: 'Chitose', infantry: '11 mechanized regiment' }, { camp: 'Hirosaki', infantry: '39 regiment' }],
   item => item.camp
 )
+// this works too!
 // {
 //   "Chitose": {
 //     "camp": "Chitose",
@@ -132,5 +150,14 @@ listToDict(
 //     "infantry": "39 regiment"
 //   }
 // }
+```
+Good. Now we can use the function for any time of list while being covered by the type check. Let's get caught to see if the compiler does the job.
+
+```ts
+// caught by the type check
+listToDict(
+  [{ serialNumber: 11, make: 'GE' }, { serialNumber: 23, make: 'Bombardier' }],
+  item => item.fakeName // Good! The compiler is pissed 😠
+)
 ```
 By using Generics, we can create a generic function with type safely! Yatta 🥳
