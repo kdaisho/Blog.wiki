@@ -75,8 +75,31 @@ Result: 832040
 wasm is about 2x faster.
 
 Case: n = 40
-Result:
+Result: 102334155
 
+```rust
+// wasm (Rust)
+0.4855
+```
+```js
+// JS
+0.9456000000238418
+```
+Still, wasm is about 2x faster.
+
+Case: n = 50
+Result: 3996334433
+
+```rust
+// wasm (Rust)
+60.89530000001192
+```
+```js
+// JS
+
+```
+
+The calculation got CPU-intensive after 43. It took one minute for wasm.
 
 Case: n = 52
 Result: 2886509027
