@@ -1,1 +1,1 @@
-* [How fast WASM can be?](https://github.com/kdaisho/Blog/wiki/How-fast-wasm-can-be%3F)
+* [How fast Wasm can be?](https://github.com/kdaisho/Blog/wiki/How-fast-wasm-can-be%3F)
