@@ -114,7 +114,7 @@ Result: 20365011074
 // JS
 366.3071999999881
 ```
-JS took 366 seconds which is 6 minutes! It took 94 seconds, even for Wasm.
+JS took 366 seconds which is 6 minutes! It took 94 seconds even for Wasm.
 **Wasm is 4x faster.**
 
 I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
