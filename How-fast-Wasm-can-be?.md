@@ -61,7 +61,7 @@ Result: 6765
 ```
 The results started showing the difference. JS took 0.00170 seconds, whereas Wasm took 0.00019.
 
-**Wasm is 9x faster.**
+**Wasm is 8.5x faster.**
 
 ## Case: n = 30
 Result: 832040
