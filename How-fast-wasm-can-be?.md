@@ -1,8 +1,8 @@
 Recently I started learning Rust finally. I love this language so much.
 
-And I recently did a little experiment on WebAssembly code that Rust produces to see how efficient it can be as opposed to JavaScript.
+And I recently did a little experiment with WebAssembly code that Rust can produce. I want to know how efficient it can be as opposed to JavaScript.
 
-I used a function that calculates the Fibonacci sequence to do CPU-intensive operations drastically.
+I created a function that calculates the Fibonacci sequence to do CPU-intensive operations drastically.
 
 Here's the function.
 
