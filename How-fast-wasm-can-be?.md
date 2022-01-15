@@ -2,7 +2,7 @@ Recently I started learning Rust finally. I love this language so much.
 
 And I recently did a little experiment on WebAssembly code that Rust produces to see how efficient it can be as opposed to JavaScript.
 
-I used a function that calculates the Fibonacci sequence as it can drastically do CPU-intensive operations.
+I used a function that calculates the Fibonacci sequence to do CPU-intensive operations drastically.
 
 Here's the function.
 
@@ -24,7 +24,7 @@ pub fn fibonacci(n: u32) -> u32 {
   return fibonacci(n - 1) + fibonacci(n - 2);
 }
 ```
-I built a pkg using `wasm-pack` library, then import it into JS file using webpack.
+I built a pkg using the `wasm-pack` library, then imported it into JS file using webpack.
 
 ```js
 const t0 = performance.now()
@@ -42,7 +42,7 @@ Result: 55
 ```
 ```js
 // JS
-0 // technically it shouldn't be 0, but the console doesn't print decimal numbers.
+0 // technically, it shouldn't be 0, but the console doesn't print decimal numbers.
 ```
 Both fast. There are practically no differences between them.
 
@@ -57,9 +57,9 @@ Result: 6765
 // JS
 0.0017000000476837158
 ```
-The results started showing the difference. JS took 0.00170 sec whereas wasm took 0.00019.
+The results started showing the difference. JS took 0.00170 seconds, whereas wasm took 0.00019.
 
-wasm is 9x faster than JS.
+Wasm is 9x faster than JS.
 
 ## Case: n = 30
 Result: 832040
@@ -72,7 +72,7 @@ Result: 832040
 // JS
 0.013400000035762787
 ```
-wasm is about 2x faster.
+Wasm is about 2x faster.
 
 Case: n = 40
 Result: 102334155
@@ -88,33 +88,33 @@ Result: 102334155
 Still, wasm is about 2x faster.
 
 Case: n = 50
-Result: 3996334433
+Result: 12586269025
 
 ```rust
 // wasm (Rust)
-60.89530000001192
+56.65560000002384
 ```
 ```js
 // JS
-
+208.27239999997616
 ```
 
-The calculation got CPU-intensive after 43. It took one minute for wasm.
+The calculation suddenly became CPU-intensive after around 43. wasm took 56 seconds. JS took 208 seconds. Wasm is 3.7x faster.
 
-Case: n = 52
-Result: 2886509027
+Case: n = 51
+Result: 20365011074
 
 ```js
 // wasm (Rust)
-Fibonacci sequence: 2886509027
-time (sec): 159.61110000002384
+94.788
 ```
 ```js
 // JS
-Fibonacci sequence: 32951280099
-time (sec): 226.35719999998807
+366.3071999999881
 ```
-There is about 66 seconds gap. Wasm is a lot faster.
+JS took 366 seconds which is 6 minutes! It took 94 seconds, even for wasm. I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
+
+Wasm is a lot faster. What surprised me is that calculating the Fibonacci sequence recursively is a nasty job for computers.
 
 
 
