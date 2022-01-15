@@ -17,7 +17,7 @@ function fibonacciJs(n) {
 ```
 ```rust
 // Rust
-pub fn fibonacci(n: u32) -> u32 {
+pub fn fibonacci(n: i64) -> i64 {
   if n < 2 {
     return n;
   }
@@ -28,7 +28,7 @@ I built a pkg using the `wasm-pack` library, then imported it into JS file using
 
 ```js
 const t0 = performance.now()
-const f1 = wasm.fibonacci(10)
+const f1 = wasm.fibonacci(BigInt(10)).toString() // By using BigInt and toString method, wasm can be posed a penalty
 const t1 = performance.now()
 console.log(f1, (t1 - t0) / 1000) // seconds
 ```
