@@ -1,1 +1,1 @@
-* [Every time I push to Github, I need to type passphrase for ssh key](https://github.com/kdaisho/Blog/wiki/Every-time-I-push-to-Github,-I-need-to-type-passphrase-for-ssh-key)
+* [How fast WASM can be?](https://github.com/kdaisho/Blog/wiki/How-fast-wasm-can-be%3F)
