@@ -59,7 +59,7 @@ Result: 6765
 ```
 The results started showing the difference. JS took 0.00170 seconds, whereas wasm took 0.00019.
 
-Wasm is 9x faster than JS.
+**Wasm is 9x faster.**
 
 ## Case: n = 30
 Result: 832040
@@ -85,7 +85,7 @@ Result: 102334155
 // JS
 0.9456000000238418
 ```
-Still, wasm is about 2x faster.
+**Still, wasm is about 2x faster.**
 
 ## Case: n = 50
 Result: 12586269025
@@ -99,7 +99,7 @@ Result: 12586269025
 208.27239999997616
 ```
 
-The calculation suddenly became CPU-intensive after around 43. wasm took 56 seconds. JS took 208 seconds. Wasm is 3.7x faster.
+The calculation suddenly became CPU-intensive after around 43. wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.7x faster.**
 
 ## Case: n = 51
 Result: 20365011074
