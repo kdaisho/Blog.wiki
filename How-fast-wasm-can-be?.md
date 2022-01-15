@@ -74,7 +74,7 @@ Result: 832040
 ```
 Wasm is about 2x faster.
 
-Case: n = 40
+## Case: n = 40
 Result: 102334155
 
 ```rust
@@ -87,7 +87,7 @@ Result: 102334155
 ```
 Still, wasm is about 2x faster.
 
-Case: n = 50
+## Case: n = 50
 Result: 12586269025
 
 ```rust
@@ -101,7 +101,7 @@ Result: 12586269025
 
 The calculation suddenly became CPU-intensive after around 43. wasm took 56 seconds. JS took 208 seconds. Wasm is 3.7x faster.
 
-Case: n = 51
+## Case: n = 51
 Result: 20365011074
 
 ```js
