@@ -24,11 +24,13 @@ pub fn fibonacci(n: i64) -> i64 {
   return fibonacci(n - 1) + fibonacci(n - 2);
 }
 ```
-I built a pkg using the `wasm-pack` library, then imported it into JS file using webpack.
+I built a pkg using the `wasm-pack` library, then imported it into JS, bundled with Webpack.
 
 ```js
+import * as wasm from '../../../../pkg'
+
 const t0 = performance.now()
-const f1 = wasm.fibonacci(BigInt(10)).toString() // By using BigInt and toString method, wasm can be posed a penalty
+const f1 = wasm.fibonacci(BigInt(10)).toString() // By using BigInt and toString method, wasm can be posed a bit of penalty.
 const t1 = performance.now()
 console.log(f1, (t1 - t0) / 1000) // seconds
 ```
