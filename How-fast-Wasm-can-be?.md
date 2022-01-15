@@ -4,7 +4,7 @@ I recently did a little experiment with WebAssembly that Rust can produce. I wan
 
 So I created a function that calculates the Fibonacci sequence to measure the performance. It's a recursive function so must be CPU-intensive.
 
-Here's the function.
+Here's each function.
 
 ```js
 // JS
