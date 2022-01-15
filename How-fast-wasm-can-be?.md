@@ -37,7 +37,7 @@ console.log(f1, (t1 - t0) / 1000) // seconds
 Result: 55
 
 ```js
-// wasm (Rust)
+// Wasm (Rust)
 0.00019999998807907106
 ```
 ```js
@@ -50,14 +50,14 @@ Both fast. There are practically no differences between them.
 Result: 6765
 
 ```js
-// wasm (Rust)
+// Wasm (Rust)
 0.00019999998807907106
 ```
 ```js
 // JS
 0.0017000000476837158
 ```
-The results started showing the difference. JS took 0.00170 seconds, whereas wasm took 0.00019.
+The results started showing the difference. JS took 0.00170 seconds, whereas Wasm took 0.00019.
 
 **Wasm is 9x faster.**
 
@@ -65,7 +65,7 @@ The results started showing the difference. JS took 0.00170 seconds, whereas was
 Result: 832040
 
 ```rust
-// wasm (Rust)
+// Wasm (Rust)
 0.006199999988079071
 ```
 ```js
@@ -78,20 +78,20 @@ Wasm is about 2x faster.
 Result: 102334155
 
 ```rust
-// wasm (Rust)
+// Wasm (Rust)
 0.4855
 ```
 ```js
 // JS
 0.9456000000238418
 ```
-**Still, wasm is about 2x faster.**
+**Still, Wasm is about 2x faster.**
 
 ## Case: n = 50
 Result: 12586269025
 
 ```rust
-// wasm (Rust)
+// Wasm (Rust)
 56.65560000002384
 ```
 ```js
@@ -99,25 +99,27 @@ Result: 12586269025
 208.27239999997616
 ```
 
-The calculation suddenly became CPU-intensive after around 43. wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.7x faster.**
+The calculation suddenly became intensive after around 43. Wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.7x faster.**
 
 ## Case: n = 51
 Result: 20365011074
 
 ```js
-// wasm (Rust)
+// Wasm (Rust)
 94.788
 ```
 ```js
 // JS
 366.3071999999881
 ```
-JS took 366 seconds which is 6 minutes! It took 94 seconds, even for wasm.
+JS took 366 seconds which is 6 minutes! It took 94 seconds, even for Wasm.
 **Wasm is 4x faster.**
 
 I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
 
-As I expected, Wasm is a lot faster than JS. However, what surprised me most was that calculating the Fibonacci sequence recursively is a nasty job for computers. Interestingly, I ran these CPU-heavy calculations continuously, my MacBook M1 Pro (2021) stays cool during the test. I've never heard the noise at all since I bought it. Amazing.
+As I expected, Wasm is a lot faster than JS.
+
+What surprised me most was that calculating the Fibonacci sequence recursively is a nasty job for computers. Interestingly, I ran these CPU-heavy calculations continuously, my MacBook M1 Pro (2021) stays cool during the entire test. Actually, I've never heard the fan noise at all since I bought it. Impressive.
 
 
 
