@@ -72,7 +72,7 @@ Result: 832040
 // JS
 0.013400000035762787
 ```
-Wasm is about 2x faster.
+**Wasm is 2x faster.**
 
 ## Case: n = 40
 Result: 102334155
