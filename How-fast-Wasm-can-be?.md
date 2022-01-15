@@ -101,7 +101,9 @@ Result: 12586269025
 208.27239999997616
 ```
 
-The calculation suddenly became intensive after around 43. Wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.67x faster.**
+The calculation suddenly became intensive after around 43. Wasm took 56 seconds. JS took 208 seconds.
+
+**Wasm is 3.67x faster.**
 
 ## Case: n = 51
 Result: 20365011074
@@ -115,6 +117,7 @@ Result: 20365011074
 366.3071999999881
 ```
 JS took 366 seconds which is 6 minutes! It took 94 seconds even for Wasm.
+
 **Wasm is 3.86x faster.**
 
 I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
