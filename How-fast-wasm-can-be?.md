@@ -119,7 +119,7 @@ I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
 
 As I expected, Wasm is a lot faster than JS.
 
-What surprised me most was that calculating the Fibonacci sequence recursively is a nasty job for computers. Interestingly, I ran these CPU-heavy calculations continuously, my MacBook M1 Pro (2021) stays cool during the entire test. Actually, I've never heard the fan noise at all since I bought it. Impressive.
+What surprised me most was that calculating the Fibonacci sequence recursively is a nasty job for computers. But interestingly, I ran these CPU-heavy calculations continuously, my MacBook M1 Pro (2021) stays cool during the entire test. Actually, I've never heard the fan noise at all since I bought it. Impressive.
 
 
 
