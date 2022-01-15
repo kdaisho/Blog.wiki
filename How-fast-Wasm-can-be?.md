@@ -74,7 +74,7 @@ Result: 832040
 // JS
 0.013400000035762787
 ```
-**Wasm is 2x faster.**
+**Wasm is 2.16x faster.**
 
 ## Case: n = 40
 Result: 102334155
@@ -87,7 +87,7 @@ Result: 102334155
 // JS
 0.9456000000238418
 ```
-**Still, Wasm is about 2x faster.**
+**Still, Wasm is about 1.94x faster.**
 
 ## Case: n = 50
 Result: 12586269025
@@ -101,7 +101,7 @@ Result: 12586269025
 208.27239999997616
 ```
 
-The calculation suddenly became intensive after around 43. Wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.7x faster.**
+The calculation suddenly became intensive after around 43. Wasm took 56 seconds. JS took 208 seconds. **Wasm is 3.67x faster.**
 
 ## Case: n = 51
 Result: 20365011074
@@ -115,7 +115,7 @@ Result: 20365011074
 366.3071999999881
 ```
 JS took 366 seconds which is 6 minutes! It took 94 seconds even for Wasm.
-**Wasm is 4x faster.**
+**Wasm is 3.86x faster.**
 
 I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
 
