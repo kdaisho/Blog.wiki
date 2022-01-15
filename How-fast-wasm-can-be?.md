@@ -112,10 +112,14 @@ Result: 20365011074
 // JS
 366.3071999999881
 ```
-JS took 366 seconds which is 6 minutes! It took 94 seconds, even for wasm. I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
+JS took 366 seconds which is 6 minutes! It took 94 seconds, even for wasm.
+**Wasm is 4x faster.**
 
-Wasm is a lot faster. What surprised me is that calculating the Fibonacci sequence recursively is a nasty job for computers.
+I think continuing more than 51 would be unrealistic. So I'm wrapping up here.
+
+As I expected, Wasm is a lot faster than JS. However, what surprised me most was that calculating the Fibonacci sequence recursively is a nasty job for computers. Interestingly, I ran these CPU-heavy calculations continuously, my MacBook M1 Pro (2021) stays cool during the test. I've never heard the noise at all since I bought it. Amazing.
 
 
 
 
+😎
