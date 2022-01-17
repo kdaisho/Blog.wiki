@@ -1,4 +1,5 @@
 Tips and learns for Nginx and linux server
+* [Redirect to HTTPS is not working only for specific URL](https://github.com/kdaisho/Blog/wiki/Redirect-to-HTTPS-is-not-working-only-for-specific-URL)
 * [Setting up a new Nginx server (Oracle Free Tier)](https://github.com/kdaisho/Blog/wiki/Setting-up-a-new-Nginx-server-(Oracle-Free-Tier))
 * [How to increase memory (RAM) on DigitalOcean Droplets for free](https://github.com/kdaisho/Blog/wiki/How-to-increase-memory-(RAM)-on-DigitalOcean-Droplets-for-free)
 * [I'm still required to enter a passphrase even after setting ssh key](https://github.com/kdaisho/Blog/wiki/I'm-still-required-to-enter-a-passphrase-even-after-setting-ssh-key)
