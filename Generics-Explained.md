@@ -160,4 +160,4 @@ listToDict(
   item => item.fakeName // Good! The compiler is pissed 😠
 )
 ```
-By using Generics, we can create a generic function with type safely! Yatta 🥳
+By using Generics, we can create a generic function with type safety! Yatta 🥳
