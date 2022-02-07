@@ -21,7 +21,7 @@ read()
         console.error(error);
     });
 
-//Creating Promise.all
+// creating Promise.all
 const readAll = () => {
     const promises = [read(), read(), read()];
     return Promise.all(promises);
