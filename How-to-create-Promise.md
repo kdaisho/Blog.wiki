@@ -3,7 +3,7 @@ Today, I realized I've been using Promise without knowing how to create it. So t
 ```javascript
 const fs = require("fs");
 
-//Creating Promise
+// creating Promise
 const read = () => {
     return new Promise((resolve, reject) => {
         fs.readFile("./package.json", (error, data) => {
@@ -12,7 +12,7 @@ const read = () => {
     });
 };
 
-//Consuming Promise
+// using Promise
 read()
     .then(data => {
         console.log(data);
@@ -27,7 +27,7 @@ const readAll = () => {
     return Promise.all(promises);
 };
 
-//Consuming Promise.all
+// using Promise.all
 readAll()
     .then(data => {
         console.log(data);
