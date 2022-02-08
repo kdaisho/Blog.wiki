@@ -11,5 +11,5 @@ Errors are usually raised by the environment in which the application is running
 Exceptions are caused by the code of the application itself.
 
 **Developers throw Exceptions**
-* The use of try-catch blocks can handle exceptions and recover the application from them
+* The use of try-catch blocks can handle exceptions and recover the application from them (recoverable)
 
