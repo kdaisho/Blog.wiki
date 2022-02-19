@@ -1,3 +1,4 @@
+- [Implement debounce](https://github.com/kdaisho/Blog/wiki/Implement-debounce)
 - [What's the difference between Errors and Exceptions?](https://github.com/kdaisho/Blog/wiki/What's-the-difference-between-Errors-and-Exceptions%3F)
 - [React TypeScript Error: You may need an additional loader to handle the result of these loaders](https://github.com/kdaisho/Blog/wiki/React-TypeScript-Error:-You-may-need-an-additional-loader-to-handle-the-result-of-these-loaders)
 - [Thunk-and-Closure](https://github.com/kdaisho/Blog/wiki/Thunk-and-Closure)
