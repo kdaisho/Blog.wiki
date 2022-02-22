@@ -20,7 +20,7 @@ body {
     width: 30%;
     margin: 2em auto;
     display: grid;
-    grid-gap: 1em .5em;
+    gap: 1em .5em;
     grid-template-areas:
         "my-header my-header my-header"
         "my-nav my-article my-aside"
