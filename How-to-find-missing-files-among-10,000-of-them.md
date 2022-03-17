@@ -29,8 +29,8 @@ const fileNumbersWithoutExtension = filenames.reduce((acc, cur) => {
 }, []);
 
 const sorted = fileNumbersWithoutExtension.sort((a, b) => a - b); // sorts ascending order
-const result = findMissing(sorted)
-console.log(JSON.stringify(result, null, 2))
+const missing = findMissing(sorted)
+console.log(JSON.stringify(missing, null, 2)) // [678, 989, 2321, 2897, 4090, 6112, 9899]
 // depending on how many items you handle, but when the number is huge
 // your terminal won't print everything; JSON.stringify helps
 
