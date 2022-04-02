@@ -22,3 +22,7 @@ shift * 2
 ```
 ctl + G
 ```
+* Run
+```
+shift + F10 (Fn enabled)
+```
