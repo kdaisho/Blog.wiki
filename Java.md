@@ -1,1 +1,1 @@
-- [IntelliJ handy shortcuts](https://github.com/kdaisho/Blog/wiki/Implement-sleep)
+- [IntelliJ handy shortcuts](https://github.com/kdaisho/Blog/wiki/IntelliJ-handy-shortcuts)
