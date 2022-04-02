@@ -1,11 +1,21 @@
+* Copy a line
+```
+cmd + D
+```
+
+* Delete a line
+```
+cmd + Y
+```
+
 * Format
 ```
- option + cmd + L
+option + cmd + L
 ```
 
 * Autocomplete
 ```
- shift + cmd + enter
+shift + cmd + enter
 ```
 
 * Search shortcuts
