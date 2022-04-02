@@ -1,0 +1,1 @@
+- [IntelliJ handy shortcuts](https://github.com/kdaisho/Blog/wiki/Implement-sleep)
