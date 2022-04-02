@@ -1,0 +1,24 @@
+* Format
+```
+ option + cmd + L
+```
+
+* Autocomplete
+```
+ shift + cmd + enter
+```
+
+* Search shortcuts
+```
+shift + cmd + A
+```
+
+* Search anything
+```
+shift * 2
+```
+
+* Select multiple occurrences
+```
+ctl + G
+```
