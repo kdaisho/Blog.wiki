@@ -1,2 +1,2 @@
-- [Generics Explained](https://github.com/kdaisho/Blog/wiki/Generics-Explained)
-- [Function Overload](https://github.com/kdaisho/Blog/wiki/Function-overload)
+- [Generics explained](https://github.com/kdaisho/Blog/wiki/Generics-explained)
+- [Function overload](https://github.com/kdaisho/Blog/wiki/Function-overload)
