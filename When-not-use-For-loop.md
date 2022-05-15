@@ -101,4 +101,4 @@ Don't sacrifice the readability over minor performance gain. Remember, most of t
 
 Tune your code only when the performance becomes a bottleneck or when you know the part of the application is performance-critical.
 
-But if it's not the case, prioritize readability. It should always come first. We write for humans.
+If it's not the case, prioritize readability. It should always come first as we write for humans.
