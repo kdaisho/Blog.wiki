@@ -1,4 +1,4 @@
-- [For of vs For loop](https://github.com/kdaisho/Blog/wiki/For-of-vs-For-loop)
+- [When not use For loop](https://github.com/kdaisho/Blog/wiki/When-not-use-For-loop)
 - [Understand how inefficient for browsers to create DOM node](https://github.com/kdaisho/Blog/wiki/Understand-how-inefficient-for-browsers-to-create-DOM-node)
 - [How to find missing files among 10,000 of them](https://github.com/kdaisho/Blog/wiki/How-to-find-missing-files-among-10,000-of-them)
 - [Implement sleep](https://github.com/kdaisho/Blog/wiki/Implement-sleep)
