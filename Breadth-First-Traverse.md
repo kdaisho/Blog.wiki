@@ -6,9 +6,7 @@ Write a function that traverses breadth-first then returns an array
    / \           /  \
   D   E         F    G
  /     \       /      \
-G       H     I        J
-       /
-      K
+H       I     J        K
 ```
 Expected output: [A,B,C,D,E,F,G,H,I,J,K]
 
