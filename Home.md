@@ -1,3 +1,5 @@
+## .gitignroe Template
+### [.gitignroe](https://github.com/kdaisho/Blog/wiki/.gitignore-template)
 ## My Prettier Settings
 ### [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
 ## Latest Posts
