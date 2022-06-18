@@ -1,3 +1,4 @@
+* [.gitignore Template](https://github.com/kdaisho/Blog/wiki/.gitignore-template)
 * [Every time I push to Github, I need to type passphrase for ssh key](https://github.com/kdaisho/Blog/wiki/Every-time-I-push-to-Github,-I-need-to-type-passphrase-for-ssh-key)
 * [If you see fatal: refusing to merge unrelated histories when you try to pull](https://github.com/kdaisho/Blog/wiki/If-you-see--fatal:-refusing-to-merge-unrelated-histories--when-you-try-to-pull)
 * [When .gitignore not working](https://github.com/kdaisho/Blog/wiki/When-gitignore-not-working)
