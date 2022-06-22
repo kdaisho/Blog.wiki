@@ -4,6 +4,8 @@ But maybe this is when HOC really shines: RBAC (Role-Based-Access-Control)
 
 It helps us keep fewer conditions (if) out of our code.
 
+## HOC with two steps
+
 Preparation: create HOC and a component
 ```js
 export const withRole = roles => Component => props => {
@@ -20,15 +22,15 @@ export const Button = ({ onClick, text }) => (
   <button onClick={onClick}>text</button>
 )
 ```
-Consuming HOCs in another component
+Consuming HOCs in another component. Assuming the user is a manager.
 ```js
 const RestrictedButton = withRole(['admin', 'manager'])(Button)
 const RegularButton = withRole(['editor'])(Button)
 
 return (
   <div>
-    <RestrictedButton text='Approve' onClick={...} /> // not rendered
-    <RegularButton text='Request approval' onClick={...} /> // rendered
+    <RestrictedButton text='Approve' onClick={...} /> // rendered
+    <RegularButton text='Request approval' onClick={...} /> // not rendered
   </div>
 )
 ```
