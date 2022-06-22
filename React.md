@@ -1,0 +1,1 @@
+- [When HOC shines](https://github.com/kdaisho/Blog/wiki/when-hoc-shines)
