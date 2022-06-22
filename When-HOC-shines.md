@@ -6,7 +6,7 @@ It helps us keep fewer conditions (if) out of our code.
 
 ## HOC with two steps
 
-Preparation: create HOC and a component
+1. Preparation: create HOC and a component
 ```js
 export const withRole = roles => Component => props => {
   const userRole = useSelector(getUserRole) // fetches user role from redux store for example
@@ -22,7 +22,7 @@ export const Button = ({ onClick, text }) => (
   <button onClick={onClick}>text</button>
 )
 ```
-Consuming HOCs in another component. Assuming the user is a manager.
+2. Consuming HOCs in another component. Assuming the user is a manager.
 ```js
 const RestrictedButton = withRole(['admin', 'manager'])(Button)
 const RegularButton = withRole(['editor'])(Button)
