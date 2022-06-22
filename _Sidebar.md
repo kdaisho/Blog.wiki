@@ -9,6 +9,7 @@
 * [Linux](https://github.com/kdaisho/Blog/wiki/Linux)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
 * [Server](https://github.com/kdaisho/Blog/wiki/Server)
+* [React](https://github.com/kdaisho/Blog/wiki/React)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
 * [Rust](https://github.com/kdaisho/Blog/wiki/Rust)
 * [TypeScript](https://github.com/kdaisho/Blog/wiki/TypeScript)
