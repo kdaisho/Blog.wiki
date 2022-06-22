@@ -34,3 +34,17 @@ return (
   </div>
 )
 ```
+-------------------------
+We can reuse HOC with any components.
+```js
+const RestrictedContent = withRole(['adult'])(SomeContent)
+const RegularContent = withRole(['adult', 'child'])(SomeContent)
+
+// assuming the user is child
+return (
+  <div>
+    <RestrictedContent text='Violent text' /> // not rendered
+    <RegularContent text='Boring text' /> // rendered
+  </div>
+)
+```
