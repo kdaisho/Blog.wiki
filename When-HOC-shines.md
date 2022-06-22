@@ -1,0 +1,34 @@
+I had been skeptical about how useful HOC can be in React.
+
+But maybe this is when HOC really shines: RBAC (Role-Based-Access-Control)
+
+It helps us keep fewer conditions (if) out of our code.
+
+Preparation: create HOC and a component
+```js
+export const withRole = roles => Component => props => {
+  const userRole = useSelector(getUserRole) // fetches user role from redux store for example
+  // or maybe we can do this `const { userRole } = props`
+
+  if (roles.includes(userRole)) {
+    return <Component {...props} />
+  }
+  return null
+}
+
+export const Button = ({ onClick, text }) => (
+  <button onClick={onClick}>text</button>
+)
+```
+Consuming HOCs in another component
+```js
+const RestrictedButton = withRole(['admin', 'manager'])(Button)
+const RegularButton = withRole(['editor'])(Button)
+
+return (
+  <div>
+    <RestrictedButton text='Approve' onClick={...} /> // not rendered
+    <RegularButton text='Request approval' onClick={...} /> // rendered
+  </div>
+)
+```
