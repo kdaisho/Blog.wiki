@@ -99,6 +99,6 @@ Don't blindly apply `for` loop just because you can.
 
 Don't sacrifice the readability over minor performance gain. Remember, most of the bugs we suffer lie among us. They come from wrong assumptions and misunderstandings of the code.
 
-Tune your code only when the performance becomes a bottleneck or when you know the part of the application is performance-critical.
+Tune your code only when the performance becomes a bottleneck or when you know the part of the application is performance-critical. We solve a problem when there's a problem.
 
-If it's not the case, prioritize readability. It should always come first as we write for humans.
+Except for said cases, prioritize readability. We write code for humans.
