@@ -91,7 +91,7 @@ Compare: [FOR] is faster by 1.26637583715467 times
 
 Even though I have to run `Object.keys` for each iteration, the `for` loop is faster than `for of/in` loop by 1.4 times on average.
 
-But look at the code. Is that readable? Speed gain (1.4x) is worth the mess? Of course Not!
+But look at the code. Is that readable? Speed gain (1.4x) is worth the mess? Maybe not!
 
 ## TL;DR
 
