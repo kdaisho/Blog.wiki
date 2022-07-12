@@ -1,3 +1,8 @@
+* Move lines
+```
+shift + option + (up/down arrow)
+```
+
 * Copy a line
 ```
 cmd + D
