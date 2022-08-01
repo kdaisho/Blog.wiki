@@ -1,3 +1,8 @@
+* Jump to previous/next reference (When you jumped with `Ctr + Click`)
+```
+option + cmd + (left/right arrow)
+```
+
 * Move lines
 ```
 shift + option + (up/down arrow)
