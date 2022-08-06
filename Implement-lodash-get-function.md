@@ -1,6 +1,7 @@
-Lodash `get`
+Lodash `get` (`_.get(object, path, [defaultValue])`)
+https://lodash.com/docs#get
 
-`_.get(object, path, [defaultValue])`
+Lodash `get` function should take `path` argument as **string** or **array**.
 
 ```js
 function myGet(obj, path, defaultValue) {
@@ -25,6 +26,11 @@ const myObj = {
   }
 }
 
-// Usage
+// Usage (with string path)
 myGet(myObj, 'a.b.c', 'nope') // 'hello'
+myGet(myObj, 'a.b', 'nope') // { c: 'hello' }
+myGet(myObj, 'a.b.x', 'nope') // 'nope'
+
+// Usage (with array path)
+myGet(myObj, ['a','b','c'], 'nope') // 'hello'
 ```
