@@ -1,7 +1,11 @@
-Lodash `get` (`_.get(object, path, [defaultValue])`)
+We're going to implement lodash `get` function.
 https://lodash.com/docs#get
 
-Lodash `get` function should take `path` argument as **string** or **array**.
+The function should take `path` argument as **string** or **array**.
+(`_.get(object, path, [defaultValue])`)
+
+It returns default value when an invalid path is given, otherwise it returns the value from the given object.
+
 
 ```js
 function myGet(obj, path, defaultValue) {
