@@ -9,7 +9,6 @@
 - [What's the difference between Errors and Exceptions?](https://github.com/kdaisho/Blog/wiki/What's-the-difference-between-Errors-and-Exceptions%3F)
 - [React TypeScript Error: You may need an additional loader to handle the result of these loaders](https://github.com/kdaisho/Blog/wiki/React-TypeScript-Error:-You-may-need-an-additional-loader-to-handle-the-result-of-these-loaders)
 - [Thunk-and-Closure](https://github.com/kdaisho/Blog/wiki/Thunk-and-Closure)
-- [How-to-use-useReducer-hook](https://github.com/kdaisho/Blog/wiki/How-to-use-useReducer-hook)
 - [Prettierrc](https://github.com/kdaisho/Blog/wiki/Prettierrc)
 - [[Graphs] Find Most Common Title from a Social Network](https://github.com/kdaisho/Blog/wiki/%5BGraphs%5D-Find-Most-Common-Title-from-a-Social-Network)
 - [[Binary Tree] Breadth First Traverse](https://github.com/kdaisho/Blog/wiki/Breadth-First-Traverse)
