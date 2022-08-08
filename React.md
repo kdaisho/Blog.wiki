@@ -1,1 +1,2 @@
 - [When HOC shines](https://github.com/kdaisho/Blog/wiki/when-hoc-shines)
+- [How to use useReducer hook](https://github.com/kdaisho/Blog/wiki/How-to-use-useReducer-hook)
