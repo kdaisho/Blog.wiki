@@ -1,2 +1,3 @@
+- [How to mock multiple useSelectors (react-redux) in Jest](https://github.com/kdaisho/Blog/wiki/How-to-mock-multiple-useSelectors-(react-redux)-in-Jest)
 - [When HOC shines](https://github.com/kdaisho/Blog/wiki/when-hoc-shines)
 - [How to use useReducer hook](https://github.com/kdaisho/Blog/wiki/How-to-use-useReducer-hook)
