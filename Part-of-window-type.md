@@ -15,3 +15,4 @@ const win:PartOfWindow = window
 win.document
 // ^ tsc error
 ```
+Above can be done with `Pick<Type, Keys>`
