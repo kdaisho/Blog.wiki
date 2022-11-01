@@ -6,7 +6,7 @@ type Fruit = {
 }
  
 // mapped type
-type MyRecord = { [FruitKey in "apple" | "cherry"]: Fruit }
+type MyRecord = { [FruitKey in "apple" | "cherry"]: Fruit } // or simply { [k in "apple" | "cherry"]: Fruit }
  
 function printFruitCatalog(fruitCatalog: MyRecord) {
   fruitCatalog.cherry
