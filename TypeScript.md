@@ -1,3 +1,4 @@
+- [Part of window type](https://github.com/kdaisho/Blog/wiki/Part-of-window-type)
 - [Mapped types](https://github.com/kdaisho/Blog/wiki/Mapped-types)
 - [Indexed access type](https://github.com/kdaisho/Blog/wiki/Indexed-access-type)
 - [The infer keyword](https://github.com/kdaisho/Blog/wiki/The-infer-keyword)
