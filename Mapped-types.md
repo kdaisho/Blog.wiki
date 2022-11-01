@@ -5,7 +5,7 @@ type Fruit = {
   mass: number
 }
  
-// mapped type
+// mapped type (very specifically operates)
 type MyRecord = { [FruitKey in "apple" | "cherry"]: Fruit } // or simply { [k in "apple" | "cherry"]: Fruit }
  
 function printFruitCatalog(fruitCatalog: MyRecord) {
@@ -16,4 +16,7 @@ function printFruitCatalog(fruitCatalog: MyRecord) {
   const pineapple = fruitCatalog.pineapple
                                  // ^ TSC Error: Property 'pineapple' does not exist on type 'MyRecord'.
 }
+
+// mapped type (generic)
+type MyGenericRecord<KeyType, ValueType> = { [Key in KeyType]: ValueType }
 ```
