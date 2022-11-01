@@ -1,3 +1,4 @@
+- [Mapped types](https://github.com/kdaisho/Blog/wiki/Mapped-types)
 - [Indexed access type](https://github.com/kdaisho/Blog/wiki/Indexed-access-type)
 - [The infer keyword](https://github.com/kdaisho/Blog/wiki/The-infer-keyword)
 - [Generics explained](https://github.com/kdaisho/Blog/wiki/Generics-explained)
