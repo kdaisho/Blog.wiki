@@ -1,2 +1,3 @@
+- [The infer keyword](https://github.com/kdaisho/Blog/wiki/The-infer-keyword)
 - [Generics explained](https://github.com/kdaisho/Blog/wiki/Generics-explained)
 - [Function overload](https://github.com/kdaisho/Blog/wiki/Function-overload)
