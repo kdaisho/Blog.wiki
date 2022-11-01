@@ -9,11 +9,11 @@ type Fruit = {
 type MyRecord = { [FruitKey in "apple" | "cherry"]: Fruit } // or simply { [k in "apple" | "cherry"]: Fruit }
  
 function printFruitCatalog(fruitCatalog: MyRecord) {
-  fruitCatalog.cherry
-  fruitCatalog.apple
-  // ^ (property) apple: Fruit
+  const cherry = fruitCatalog.cherry
+  const apple = fruitCatalog.apple
+        // ^ const apple: Fruit
 
-  fruitCatalog.pineapple
-             // ^ Property 'pineapple' does not exist on type 'MyRecord'.
+  const pineapple = fruitCatalog.pineapple
+                                 // ^ TSC Error: Property 'pineapple' does not exist on type 'MyRecord'.
 }
 ```
