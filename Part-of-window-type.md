@@ -1,14 +1,14 @@
 ```ts
 type PickProperties<
-  Keys extends keyof ValueType,
-  ValueType
+  ValueType,
+  Keys extends keyof ValueType
 > = {
   [Key in Keys]: ValueType[Key]
 }
 
 type PartOfWindow = PickProperties<
-  "setTimeout" | "setInterval",
-  Window
+  Window,
+  "setTimeout" | "setInterval"
 >
 
 const win:PartOfWindow = window
