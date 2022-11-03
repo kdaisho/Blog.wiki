@@ -1,6 +1,6 @@
-```
-// Reference: http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/
+Reference: http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/
 
+```
 $ git add .
 $ git status // to see what changes are going to be commited
 $ git commit -m 'Some descriptive commit message'
