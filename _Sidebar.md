@@ -14,6 +14,6 @@
 * [Rust](https://github.com/kdaisho/Blog/wiki/Rust)
 * [TypeScript](https://github.com/kdaisho/Blog/wiki/TypeScript)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
-* [VSCode](https://github.com/kdaisho/Blog/wiki/How-to-remove-keyboard-shortcuts-from-VS-Code)
+* [VSCode](https://github.com/kdaisho/Blog/wiki/VS-Code)
 
 
