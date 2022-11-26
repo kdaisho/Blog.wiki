@@ -26,6 +26,14 @@
     "before": ["K"],
     "commands": ["lineBreakInsert"],
     "silent": true
+  },
+  {
+    "before": ["j"],
+    "after": ["g", "j"]
+  },
+  {
+    "before": ["k"],
+    "after": ["g", "k"]
   }
 ]
 ```
