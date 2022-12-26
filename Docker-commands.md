@@ -3,7 +3,7 @@
 This will download the official Ubuntu container from Docker Hub and grab the version marked with the bionic tag.
 
 ```
-docker run -it --name docker-host --rm --privileged ubuntu:bionic
+docker run -it --name my-stuff --rm --privileged ubuntu:bionic
 ```
 
 **_--name_** = gives the container a name (in this example: docker-host) so that you can recognize your container easily on `docker ps`
