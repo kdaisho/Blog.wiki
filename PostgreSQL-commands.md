@@ -13,14 +13,22 @@ docker run -e POSTGRES_PASSWORD=<your_password> --name=<your_container_name> --r
 **_-d_** = detaches (runs in the background)\
 **_-p_** = exposes to port
 
-### Start PostgreSQL session and connect to it
+### Connect to PostgreSQL sessiondo
 
 ```
 docker exec -u postgres -it <your_container_name> psql
 ```
+**_-u_** = user\
+**_psql_** = a name of the command that we're running inside of the container, which is the Postgres client, `psql` is the client to run queries against the database
 
 ### List databases
 
 ```
 \l
+```
+
+### Exit from the session
+
+```
+\q
 ```
