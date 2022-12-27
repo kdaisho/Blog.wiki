@@ -142,3 +142,23 @@ ALTER TABLE ingredients DROP COLUMN image;
 ALTER TABLE ingredients
 ADD COLUMN image VARCHAR (255),
 ADD COLUMN type VARCHAR (50) NOT NULL;
+```
+
+### INSERT data
+
+```sql
+INSERT INTO ingredients (
+title, image, type
+) VALUES (
+'red pepper', 'red_pepper.jpg', 'vegetable'
+);
+```
+
+### How to leave comments (use `--`)
+
+```sql
+INSERT INTO ingredients (
+"title", "image", "type" -- Notice the " here 
+) VALUES (
+'red pepper', 'red_pepper.jpg', 'vegetable' -- and the ' here 
+);
