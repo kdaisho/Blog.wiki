@@ -184,6 +184,22 @@ INSERT INTO ingredients (
 title, image, type
 ) VALUES (
 'watermelon', 'banana.jpg', 'this won''t be updated man'
-) ON CONFLICT (title) DO UPDATE SET image='default.jpg';
+) ON CONFLICT (title) DO UPDATE SET image = 'default.jpg';
 ```
+
+### Update
+
+```sql
+UPDATE ingredients SET image = 'strawberry.jpg' WHERE title = 'watermelon';
+```
+
+### Specify return value
+
+```sql
+UPDATE ingredients SET image = 'watermelon.jpg' WHERE title = 'watermelon'
+RETURNING title, image, id, type;
+```
+or returning everything
+```sql
+RETURNING *
 ```
