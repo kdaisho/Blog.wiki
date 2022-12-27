@@ -162,6 +162,7 @@ INSERT INTO ingredients (
 ) VALUES (
 'red pepper', 'red_pepper.jpg', 'vegetable' -- and the ' here 
 );
+```
 
 ### Insert multiple data EXCEPT on conflict
 
