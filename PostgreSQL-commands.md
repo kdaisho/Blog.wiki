@@ -129,3 +129,16 @@ Indexes:
     "ingredients_pkey" PRIMARY KEY, btree (id)
     "ingredients_title_key" UNIQUE CONSTRAINT, btree (title)
 ```
+
+### Drop a column
+
+```sql
+ALTER TABLE ingredients DROP COLUMN image;
+```
+
+### ALTER multiple table at once
+
+```sql
+ALTER TABLE ingredients
+ADD COLUMN image VARCHAR (255),
+ADD COLUMN type VARCHAR (50) NOT NULL;
