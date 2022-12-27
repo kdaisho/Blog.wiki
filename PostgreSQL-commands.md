@@ -176,3 +176,14 @@ INSERT INTO ingredients (
   ( 'banana', 'banana.jpg', 'fruit' )
 ON CONFLICT DO NOTHING;
 ```
+
+### Update on conflict instead of doing nothing
+
+```sql
+INSERT INTO ingredients (
+title, image, type
+) VALUES (
+'watermelon', 'banana.jpg', 'this won''t be updated man'
+) ON CONFLICT (title) DO UPDATE SET image='default.jpg';
+```
+```
