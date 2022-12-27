@@ -209,3 +209,14 @@ RETURNING *
 ```sql
 SELECT title, type FROM ingredients LIMIT 10;
 ```
+I want all columns from the 11th item to the 20th item.
+```sql
+SELECT * FROM ingredients LIMIT 10 OFFSET 10;
+```
+```sql
+SELECT * FROM ingredients WHERE id > 23 LIMIT 10;
+```
+Select all where type is NOT fruit.
+```sql
+SELECT * FROM ingredients WHERE type<>'fruit';
+```
