@@ -83,10 +83,24 @@ INSERT INTO ingredients (title) VALUES ('bell pepper');
 ```sql
 SELECT * FROM ingredients;
 ```
-You'll get,
+You should see something like this,
 ```sql
  id |    title
 ----+-------------
   1 | bell pepper
 (1 row)
+```
+
+### Drop a table
+
+```sql
+DROP TABLE ingredients;
+```
+
+### Drop a database
+
+Leave current database (i.e., connect to a database other than recipeguru) then,
+
+```sql
+DROP DATABASE recipeguru;
 ```
