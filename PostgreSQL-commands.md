@@ -203,3 +203,9 @@ or returning everything
 ```sql
 RETURNING *
 ```
+
+### Select specific stuff
+
+```sql
+SELECT title, type FROM ingredients LIMIT 10;
+```
