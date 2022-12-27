@@ -53,12 +53,21 @@ i.e., to print the list of contents `\! ls`
 
 ### Create a database called `recipeguru`
 
-```
+```sql
 CREATE DATABASE recipeguru;
 ```
 
 ### Connect to a database
 
-```
+```sql
 \c recipeguru;
+```
+
+### Create a table
+
+```sql
+CREATE TABLE ingredients (
+  id INTEGER PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
+  title VARCHAR (255) UNIQUE NOT NULL
+);
 ```
