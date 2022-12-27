@@ -32,3 +32,33 @@ docker exec -u postgres -it <your_container_name> psql
 ```
 \q
 ```
+### Help
+
+```
+\?
+```
+
+### Run bash command
+
+```
+\!
+```
+i.e., to print the list of contents `\! ls`
+
+### Print tables, sequences and constraints
+
+```
+\d
+```
+
+### Create a database called `recipeguru`
+
+```
+CREATE DATABASE recipeguru;
+```
+
+### Connect to a database
+
+```
+\c recipeguru;
+```
