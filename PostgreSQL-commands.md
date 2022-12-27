@@ -71,3 +71,22 @@ CREATE TABLE ingredients (
   title VARCHAR (255) UNIQUE NOT NULL
 );
 ```
+
+### Insert a row
+
+```sql
+INSERT INTO ingredients (title) VALUES ('bell pepper');
+```
+
+### Print all from `ingredients` table
+
+```sql
+SELECT * FROM ingredients;
+```
+You'll get,
+```sql
+ id |    title
+----+-------------
+  1 | bell pepper
+(1 row)
+```
