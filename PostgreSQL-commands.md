@@ -104,3 +104,28 @@ Leave current database (i.e., connect to a database other than recipeguru) then,
 ```sql
 DROP DATABASE recipeguru;
 ```
+
+### Alter a table
+
+```sql
+ALTER TABLE ingredients ADD COLUMN image VARCHAR (255)
+```
+
+### Describe `ingredients` table
+
+```sql
+\d ingredients
+```
+It should prints,
+
+```sql
+                              Table "public.ingredients"
+ Column |          Type          | Collation | Nullable |           Default
+--------+------------------------+-----------+----------+------------------------------
+ id     | integer                |           | not null | generated always as identity
+ title  | character varying(255) |           | not null |
+ image  | character varying(255) |           |          |
+Indexes:
+    "ingredients_pkey" PRIMARY KEY, btree (id)
+    "ingredients_title_key" UNIQUE CONSTRAINT, btree (title)
+```
