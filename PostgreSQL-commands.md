@@ -166,6 +166,8 @@ INSERT INTO ingredients (
 
 ### Insert multiple data EXCEPT on conflict
 
+`ON CONFLICT DO NOTHING`: if you hit any of these rows that you want to let me insert, just drop it, and keep going.
+
 ```sql
 INSERT INTO ingredients (
   title, image, type
