@@ -228,3 +228,18 @@ Order by id in descending order
 ```sql
 SELECT * FROM ingredients ORDER BY id DESC LIMIT 10;
 ```
+
+### Search
+
+```sql
+SELECT * FROM ingredients WHERE title LIKE 'pota%';
+```
+Case insensitive search
+```sql
+SELECT * FROM ingredients WHERE title ILIKE 'PoTA%';
+```
+
+```sql
+SELECT * FROM ingredients WHERE CONCAT(title, type) ILIKE '%fruit%';
+```
+Search string is just a string so, for example `%rryfru%` matches `blueberry` (title) of type `fruit`.
