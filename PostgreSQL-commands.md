@@ -242,4 +242,27 @@ SELECT * FROM ingredients WHERE title ILIKE 'PoTA%';
 ```sql
 SELECT * FROM ingredients WHERE CONCAT(title, type) ILIKE '%fruit%';
 ```
-Search string is just a string so, for example `%rryfru%` matches `blueberry` (title) of type `fruit`.
+Note: search string is just a string, so for example, `%rryfru%` matches `blueberry` (title) of type `fruit`.
+
+```sql
+SELECT * FROM ingredients WHERE title ILIKE 'ch_rry';
+
+ id | title  |   image    | type
+----+--------+------------+-------
+ 12 | cherry | cherry.jpg | fruit
+(1 row)
+```
+
+
+### Miscellaneous
+
+Print current time
+
+```sql
+SELECT NOW();
+```
+
+Print lowercased string
+```sql
+SELECT LOWER('HI THERE'); # hi there
+```
