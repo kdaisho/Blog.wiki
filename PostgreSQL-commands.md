@@ -220,3 +220,11 @@ Select all where type is NOT fruit.
 ```sql
 SELECT * FROM ingredients WHERE type<>'fruit';
 ```
+Select all from id 10 to 20.
+```sql
+SELECT * FROM ingredients WHERE id >= 10 AND id <= 20 LIMIT 10;
+```
+Order by id in descending order
+```sql
+SELECT * FROM ingredients ORDER BY id DESC LIMIT 10;
+```
