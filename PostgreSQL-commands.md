@@ -268,3 +268,43 @@ Print lowercased string
 ```sql
 SELECT LOWER('HI THERE'); # hi there
 ```
+
+### Analyzing queries
+
+```sql
+EXPLAIN ANALYZE SELECT * FROM ingredients WHERE image='blueberry.jpg';
+
+-- output
+                                   QUERY PLAN
+---------------------------------------------------------------------------------------------------------
+ Seq Scan on ingredients  (cost=0.00..10.75 rows=1 width=1154) (actual time=0.059..0.066 rows=1 loops=1)
+   Filter: ((image)::text = 'blueberry.jpg'::text)
+   Rows Removed by Filter: 30
+ Planning Time: 0.317 ms
+ Execution Time: 0.217 ms
+(5 rows)
+```
+
+### Creating index
+Just so you know, index search will never always be the fastest option, as indexing comes with a cost. For the above example, planning time takes 0.317 ms and execution time takes 0.217 ms. Thus it takes 0.534 ms in total. That search is not indexed; it's a scan.
+
+Let's index the image table, then run a search.
+
+```sql
+CREATE INDEX idx_name ON ingredients(image);
+```
+```sql
+EXPLAIN ANALYZE SELECT * FROM ingredients WHERE image='blueberry.jpg';
+
+-- output
+                                               QUERY PLAN
+--------------------------------------------------------------------------------------------------------
+ Seq Scan on ingredients  (cost=0.00..1.39 rows=1 width=1154) (actual time=0.041..0.049 rows=1 loops=1)
+   Filter: ((image)::text = 'blueberry.jpg'::text)
+   Rows Removed by Filter: 30
+ Planning Time: 1.388 ms
+ Execution Time: 0.104 ms
+(5 rows)
+```
+
+After indexing the table, execution time was reduced to 0.104 ms (-113ms), but planning time took 1.388 ms (+1.071 ms); 1.492 ms in total.
