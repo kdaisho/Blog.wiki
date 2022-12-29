@@ -307,4 +307,13 @@ EXPLAIN ANALYZE SELECT * FROM ingredients WHERE image='blueberry.jpg';
 (5 rows)
 ```
 
-After indexing the table, execution time was reduced to 0.104 ms (-113ms), but planning time took 1.388 ms (+1.071 ms); 1.492 ms in total.
+After indexing the table, execution time was reduced to 0.104 ms (-113ms), but planning time took 1.388 ms (+1.071 ms), 1.492 ms in total. **Index search is three times slower** than a scan in this case.
+
+Note that a few thousand rows are not that much. Postgres can deal with billions of rows. That's why searching without index is still fast.
+
+### Drop index
+To see indexes, `\d <database_name>`. In this case, `\d ingredients`
+
+```sql
+DROP INDEX <index_name>
+```
