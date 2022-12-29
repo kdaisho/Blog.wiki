@@ -286,9 +286,9 @@ EXPLAIN ANALYZE SELECT * FROM ingredients WHERE image='blueberry.jpg';
 ```
 
 ### Creating index
-Just so you know, index search will never always be the fastest option, as indexing comes with a cost. For the above example, planning time takes 0.317 ms and execution time takes 0.217 ms. Thus it takes 0.534 ms in total. That search is not indexed; it's a scan.
+Just so you know, index search isn't always the fastest option, as indexing comes with a cost. For the above example, planning time takes 0.317 ms and execution time takes 0.217 ms. Thus it takes 0.534 ms in total. Postgres used a sequential scan in this case.
 
-Let's index the image table, then run a search.
+Let's set up for indexes, then run a search.
 
 ```sql
 CREATE INDEX idx_name ON ingredients(image);
@@ -307,9 +307,11 @@ EXPLAIN ANALYZE SELECT * FROM ingredients WHERE image='blueberry.jpg';
 (5 rows)
 ```
 
-After indexing the table, execution time was reduced to 0.104 ms (-113ms), but planning time took 1.388 ms (+1.071 ms), 1.492 ms in total. **Index search is three times slower** than a scan in this case.
+After indexing the table, execution time was reduced to 0.104 ms (-113ms), but planning time took 1.388 ms (+1.071 ms), 1.492 ms in total. **Index search is three times slower** than a sequential scan in this case. Frequently, the cost of setting up to use an index will exceed the cost of doing a sequential search.
 
 Note that a few thousand rows are not that much. Postgres can deal with billions of rows. That's why searching without index is still fast.
+
+If you're creating indexes, make sure you're using them. If you're not using them, then drop them.
 
 ### Drop index
 To see indexes, `\d <database_name>`. In this case, `\d ingredients`
