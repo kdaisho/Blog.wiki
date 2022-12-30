@@ -15,5 +15,19 @@ data.drop('car name', axis='columns')
 
 Get dummy data
 ```py
-
+data = pd.get_dummies(data, columns=['origin'])
+```
+from this
+```py
+     model year   origin
+0            70  america
+1            70     asia
+2            70  america
+```
+to this
+```py
+     model year  origin_america  origin_asia  origin_europe
+0            70               1            0              0  
+1            70               0            1              0  
+2            70               1            0              0
 ```
