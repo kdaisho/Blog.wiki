@@ -9,6 +9,7 @@
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
 * [Linux](https://github.com/kdaisho/Blog/wiki/Linux)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
+* [Machine Learning](https://github.com/kdaisho/Blog/wiki/pandas-methods)
 * [PostgreSQL](https://github.com/kdaisho/Blog/wiki/PostgreSQL)
 * [Server](https://github.com/kdaisho/Blog/wiki/Server)
 * [React](https://github.com/kdaisho/Blog/wiki/React)
