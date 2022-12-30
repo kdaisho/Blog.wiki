@@ -1,30 +1,32 @@
 ```py
 import pandas as pd
 ```
-Read a CSV file
+
+### Read a CSV file
 ```py
 pd.read_csv(file_path)
 ```
 
-Drop a colomn
+### Drop a colomn
 ```py
 data.drop('car name', axis='columns')
 ```
 `axis=1` == `axis='columns'` \
 `axis=0` == `axis='index'`
 
-Get dummy data
+### Create dummy variables
+We create 3 simple true or false columns with titles equivalent to "Is this car America?", "Is this car European?" and "Is this car Asian?". These will be used as independent variables without imposing any type of ordering between the three regions.
 ```py
 data = pd.get_dummies(data, columns=['origin'])
 ```
-from this
+Above function changes values of `origin` column from this,
 ```py
      model year   origin
 0            70  america
 1            70     asia
 2            70  america
 ```
-to this
+to this; simple `True` or `False` type value.
 ```py
      model year  origin_america  origin_asia  origin_europe
 0            70               1            0              0  
