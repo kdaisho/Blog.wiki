@@ -319,3 +319,19 @@ To see indexes, `\d <database_name>`. In this case, `\d ingredients`
 ```sql
 DROP INDEX <index_name>
 ```
+
+### Creating index along with table creation
+
+With `UNIQUE` constraint here, this will create an index for you. So when you start searching for addresses by completing with street, city and state, you'll be using an index.
+
+So that unique constraint can be useful for more than just keeping things unique in your tables. It can also be useful for lookups it also helps for insertion performance.
+
+```sql
+CREATE TABLE american_addresses (
+  id INTEGER PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
+  street_address int NOT NULL,
+  city VARCHAR(255) NOT NULL,
+  state VARCHAR(255) NOT NULL,
+  UNIQUE (street_address, city, state)
+);
+```
