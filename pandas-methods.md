@@ -7,9 +7,14 @@ import pandas as pd
 pd.read_csv(file_path)
 ```
 
-### Drop a colomn
+### Drop column(s)
 ```py
+# drop single column
 data.drop('car name', axis='columns')
+# same as data.drop('car name', axis=1), 1 == 'columns' 
+
+# drop multiple columns
+x = data.drop(columns = {'mpg','origin_europe'})
 ```
 `axis=1` == `axis='columns'` \
 `axis=0` == `axis='index'`
@@ -55,3 +60,32 @@ print(hpIsDigit.to_string())
 7          True
 ```
 So item of index 5 (`False`) is a non-digit value.
+
+### Print out non-digit values for `horsepower` column
+
+```py
+data[hpIsDigit['horsepower'] == False]
+
+      mpg  cylinders  displacement horsepower  weight  acceleration  \
+32   25.0          4          98.0          ?    2046          19.0   
+126  21.0          6         200.0          ?    2875          17.0   
+330  40.9          4          85.0          ?    1835          17.3   
+336  23.6          4         140.0          ?    2905          14.3   
+354  34.5          4         100.0          ?    2320          15.8   
+374  23.0          4         151.0          ?    3035          20.5   
+```
+
+### Replace missing value with NaN
+
+In this case, replacing `'?'` with `NaN`
+
+```py
+data = data.replace('?', np.nan)
+```
+
+### Filling the missing values with median value
+
+```py
+medianFiller = lambda x: x.fillna(x.median())
+data = data.apply(medianFiller, axis=0)
+```
