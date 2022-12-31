@@ -1,4 +1,7 @@
-- Markdown: Toggle `Write` and `Preview`
+### Markdown
+
+- Toggle `Write` and `Preview`
+
 ```
 Cmd + Shift + p
 ```
