@@ -1,1 +1,1 @@
-* [GitHub shortcut and tips](https://github.com/kdaisho/Blog/wiki/GitHub-shortcut-and-tips)
+* [GitHub shortcuts and tips](https://github.com/kdaisho/Blog/wiki/GitHub-shortcuts-and-tips)
