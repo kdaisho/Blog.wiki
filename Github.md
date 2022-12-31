@@ -1,0 +1,1 @@
+* [Github shortcut and tips](https://github.com/kdaisho/Blog/wiki/Github-shortcut-and-tips)
