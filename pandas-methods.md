@@ -33,3 +33,25 @@ to this; simple `True` or `False` type value.
 1            70               0            1              0  
 2            70               1            0              0
 ```
+
+### Find non-digit values
+
+```py
+hpIsDigit = pd.DataFrame(data.horsepower.str.isdigit())
+```
+Print out `hpIsDigit` (type DataFrame)
+
+```py
+print(hpIsDigit.to_string())
+
+     horsepower
+0          True
+1          True
+2          True
+3          True
+4          True
+5          False
+6          True
+7          True
+```
+So item of index 5 (`False`) is a non-digit value.
