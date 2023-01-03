@@ -60,6 +60,13 @@ docker container rm <container_id>
 docker container prune
 ```
 
+
+## Remove unused data
+
+```
+docker system prune
+```
+
 ## Remove a docker image
 
 ```
