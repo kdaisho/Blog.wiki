@@ -1,12 +1,21 @@
-### List Active Localhost Port
-`sudo lsof -i -P -n | grep LISTEN`
-###  Kill a Process Running on Particular Port (e.g. 8080)
+### List active ports
+`lsof -i -P -n | grep LISTEN`
+
+**_-i_** = internet files or sockets
+
+### Print processes on port 3000
+`lsof -i tcp:3000`
+
+**_-i_** = internet files or sockets
+
+###  Kill a process running on a particular port (e.g., 8080)
 `kill -9 $(sudo lsof -t -i:8080)`
 
 ### Grep
 `grep -ir "console" .`
 
-(-i = case insensitive, -r = search recursively)
+**_-i_** = case insensitive\
+**_-r_** = search recursively)\
 
 `zgrep FILE`
 
