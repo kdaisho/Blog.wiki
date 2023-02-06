@@ -1,5 +1,8 @@
 This is an instruction on creating a business email address with Cloudflare, and configure your personal Gmail account to use it.
 
+reference: https://www.youtube.com/watch?v=_JJ10QqVBWs&t=944s
+
+
 - domain registerer: Cloudflare
 
 1. Go to Cloudflare
