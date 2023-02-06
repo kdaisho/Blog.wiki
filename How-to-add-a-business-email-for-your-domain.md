@@ -9,6 +9,8 @@ This is an instruction on creating a business email address with Cloudflare, and
 5. Enter your email address (e.g., I entered `admin` so it'll be `admin@daishodesign.com`)
 6. Click Save
 
+![cloudflare](https://user-images.githubusercontent.com/10104683/216980116-41d248b0-caa0-476b-ad26-ac38af5da383.png)
+
 ### Gmail
 You'll receive a verification email. Click the link on the email to verify.
 
