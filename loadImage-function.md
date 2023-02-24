@@ -50,5 +50,7 @@ onMount(() => {
   loadImage('/icons/arrow.svg');
 })
 ```
+So by the time they are needed, they'll be instantly there since we've already loaded them.
+
 That's it. Try to see if it works for you.
 
