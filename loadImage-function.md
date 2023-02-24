@@ -40,5 +40,15 @@ const loadDetails = async (person) => {
   return details;
 }
 ```
+And also, if you have some static assets, you can use `loadImage` by simply passing an image file path. We don't need `await` here because we're just kicking those off in the background.
+
+(The example below is from SvelteKit)
+
+```js
+onMount(() => {
+  loadImage('/icons/logo.svg');
+  loadImage('/icons/arrow.svg');
+})
+```
 That's it. Try to see if it works for you.
 
