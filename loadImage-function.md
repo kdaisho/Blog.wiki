@@ -36,7 +36,7 @@ to this
 const loadDetails = async (person) => {
   const res = await fetch(`https://something/api/${person.id}.json`);
   const details = await res.json();
-  await loadImage(details.image);
+  await loadImage(details.image); // new!
   return details;
 }
 ```
