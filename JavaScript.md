@@ -1,3 +1,4 @@
+- [loadImage function](https://github.com/kdaisho/Blog/wiki/loadImage-function)
 - [How to print formData object](https://github.com/kdaisho/Blog/wiki/How-to-print-formData-object)
 - [How to print Error object](https://github.com/kdaisho/Blog/wiki/How-to-print-Error-object)
 - [Implement lodash get function](https://github.com/kdaisho/Blog/wiki/Implement-lodash-get-function)
