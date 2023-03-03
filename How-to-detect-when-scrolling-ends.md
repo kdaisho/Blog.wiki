@@ -9,7 +9,9 @@ But things got rough when I triggered the scrolling by clicking. The page starts
 
 So the solution is to cancel the instruction. I have to do it only when the scrolling takes place by clicking. I can give the position for the cursor where it stops because I click the menu item. I can get `offsetLeft` value of the menu item, so I simply pass it to the cursor so it knows the X coordinate of the destination. I want it to ignore all other menu items when I give it a location like this. But once it arrives, I want it immediately to start listening to the scrollY position to react page's `scrollY` value.
 
-To do that, I need to know when the scrolling ends. I can set timeout (`setTimout`) with whatever number roughly works. But I will never know how much time it actually needs. 1 sec, or 2 sec? Even 200 milliseconds? I don't cross my fingers. I make sure.
+To do that, I need to know when the scrolling ends. I can set timeout (`setTimout`) with whatever number roughly works. But I will never know how much time it actually needs. 1 sec, or 2 sec? Even 200 milliseconds? On Firefox, the scrolling is guaranteed to end in 500ms, but Chrome doesn't seem to care. I have no idea how it is on Safari.
+
+I don't cross my fingers. I make sure.
 
 ## The API - scrollend event
 There's API for this type of detection, but at this point of writing (Mar 2023), it is not fully or even partially supported. (supported only by Chrome Canary) https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollend_event
