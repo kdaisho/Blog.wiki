@@ -12,7 +12,7 @@ So the solution is to cancel the instruction. I have to do it only when the scro
 To do that, I need to know when the scrolling ends. I can set timeout (`setTimout`) with whatever number roughly works. But I will never know how much time it needs. 1 sec, or 2 sec? Even 200 milliseconds? I don't cross my fingers. I make sure.
 
 ## The API - scrollend event
-There's API for this type of detection, but at this point of writing (Mar 2023). It is not fully or even partially supported. (supported only by Chrome Canary) https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollend_event
+There's API for this type of detection, but at this point of writing (Mar 2023), it is not fully or even partially supported. (supported only by Chrome Canary) https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollend_event
 
 So this is a polyfill/workaround for now. Promise-based scrollIntoView.
 
