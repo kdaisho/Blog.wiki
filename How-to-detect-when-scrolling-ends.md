@@ -42,7 +42,7 @@ const scrollIntoViewPromise = (elem: HTMLElement) => {
 }
 ```
 
-I know there's a CSS property `scroll-behavior`. It works fine, just like `scrollIntoView`. We probably won't need JS to do this anymore, but it doesn't solve said problem. We still have no idea when the scrolling ends. We need JS to know it.
+N.B., I know there's a CSS property `scroll-behavior`. It works fine, just like `scrollIntoView`. We probably won't need JS to do this anymore, but it doesn't solve said problem. We still have no idea when the scrolling ends. We need JS to know it.
 
 ```css
 html {
