@@ -9,3 +9,10 @@ When you run `run.sh`, append an ampersand `&`.
 ```
 
 That's it.
+
+## Update
+The above code didn't work, but the below worked. Use `nohup`.
+
+```sh
+nohup ./run.sh &
+```
