@@ -1,4 +1,5 @@
 Tips and learns for Nginx and linux server
+* [How to run bash script in the background](https://github.com/kdaisho/Blog/wiki/How-to-run-bash-script-in-the-background)
 * [Redirect to HTTPS is not working only for specific URL](https://github.com/kdaisho/Blog/wiki/Redirect-to-HTTPS-is-not-working-only-for-specific-URL)
 * [Setting up a new Nginx server (Oracle Free Tier)](https://github.com/kdaisho/Blog/wiki/Setting-up-a-new-Nginx-server-(Oracle-Free-Tier))
 * [How to increase memory (RAM) on DigitalOcean Droplets for free](https://github.com/kdaisho/Blog/wiki/How-to-increase-memory-(RAM)-on-DigitalOcean-Droplets-for-free)
