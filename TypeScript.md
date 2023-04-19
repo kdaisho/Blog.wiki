@@ -1,3 +1,4 @@
+- [JSON type](https://github.com/kdaisho/Blog/wiki/JSON-type)
 - [Part of window type](https://github.com/kdaisho/Blog/wiki/Part-of-window-type)
 - [Mapped types](https://github.com/kdaisho/Blog/wiki/Mapped-types)
 - [Indexed access type](https://github.com/kdaisho/Blog/wiki/Indexed-access-type)
