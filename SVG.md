@@ -1,1 +1,1 @@
-- [How to keep aspect ratio](https://github.com/kdaisho/Blog/wiki/How-to-detect-when-scrolling-ends)
+- [How to keep aspect ratio](https://github.com/kdaisho/Blog/wiki/How-to-keep-aspect-ratio)
