@@ -17,6 +17,7 @@
 * [React](https://github.com/kdaisho/Blog/wiki/React)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
 * [Rust](https://github.com/kdaisho/Blog/wiki/Rust)
+* [SVG](https://github.com/kdaisho/Blog/wiki/Svg)
 * [TypeScript](https://github.com/kdaisho/Blog/wiki/TypeScript)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
 * [VSCode](https://github.com/kdaisho/Blog/wiki/VS-Code)
