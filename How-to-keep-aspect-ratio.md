@@ -1,4 +1,4 @@
-## Anatomy of SVG viewBox attribute
+Here's the anatomy of SVG viewBox attribute.
 
 ```
 viewBox="0 0 100 100"
@@ -11,7 +11,11 @@ This is how to keep the original aspect ratio while allowing component consumers
 ```svelte
 <script lang="ts">
     export let size = 137;
-    const aspectRatio = 137 / 22;
+    const aspectRatio = 137 / 22; // 6.2272727272727275
+    const height = size / aspectRatio
+    // height : size = 22 : 137
+    // height : size = 19.27 : 120
+    // ^ see? it's keeping the same aspect ratio regardless of `size` value
 </script>
 
 <svg
