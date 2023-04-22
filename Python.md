@@ -1,0 +1,1 @@
+* [How to exit Python virtual env](https://github.com/kdaisho/Blog/wiki/How-to-exit-Python-virtual-env)
