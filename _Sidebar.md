@@ -6,6 +6,7 @@
 * [Git](https://github.com/kdaisho/Blog/wiki/Git)
 * [GitHub](https://github.com/kdaisho/Blog/wiki/Github)
 * [Docker](https://github.com/kdaisho/Blog/wiki/Docker)
+* [HTML](https://github.com/kdaisho/Blog/wiki/HTML)
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
