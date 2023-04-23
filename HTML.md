@@ -1,1 +1,1 @@
-* [How to let password managers autocomplete input fields](https://github.com/kdaisho/Blog/wiki/How-to-let-password-managers-autocomplete-input-fields)
+* [How to help password managers autocomplete input fields](https://github.com/kdaisho/Blog/wiki/How-to-help-password-managers-autocomplete-input-fields)
