@@ -5,6 +5,7 @@
 * [Browser](https://github.com/kdaisho/Blog/wiki/Browser)
 * [Git](https://github.com/kdaisho/Blog/wiki/Git)
 * [GitHub](https://github.com/kdaisho/Blog/wiki/Github)
+* [Good Design](https://github.com/kdaisho/Blog/wiki/Good-Design)
 * [Docker](https://github.com/kdaisho/Blog/wiki/Docker)
 * [HTML](https://github.com/kdaisho/Blog/wiki/HTML)
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
