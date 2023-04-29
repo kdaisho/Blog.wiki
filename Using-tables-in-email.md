@@ -1,6 +1,6 @@
 ## Some guidelines:
 
-- Keep tables quiet using `role="presentation"` - otherwise screenreader reads from "table", "table body", "table row", "table data" before getting to content. 
+- Keep tables quiet using `role="presentation"` - otherwise screenreader reads from "table", "table body", "table row", "table cell" before getting to content. 
 - Ignore table headers, body, footer
 - Keep components in their own rows/tables
 - Overwrite defaults using HTML attributes
