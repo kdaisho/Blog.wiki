@@ -1,4 +1,4 @@
-## Some guidelines:
+## Some guidelines: last update 2019
 
 - Keep tables quiet using `role="presentation"` - otherwise screenreader reads from "table", "table body", "table row", "table cell" before getting to content. 
 - Ignore table headers, body, footer
