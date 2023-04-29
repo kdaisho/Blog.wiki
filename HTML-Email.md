@@ -1,1 +1,1 @@
-- [HTML email button generator - Buttons.cm](https://buttons.cm)
+- [Bulletproof email buttons - Buttons.cm](https://buttons.cm)
