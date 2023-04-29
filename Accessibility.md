@@ -1,1 +1,2 @@
 - [The ultimate toolkit for website accessibility testing](https://github.com/kdaisho/Blog/wiki/The-ultimate-toolkit-for-website-accessibility-testing)
+- [Using tables in email](https://github.com/kdaisho/Blog/wiki/Using-tables-in-email) - related: [HTML Email](https://github.com/kdaisho/Blog/wiki/HTML-Email)
