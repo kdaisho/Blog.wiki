@@ -9,6 +9,7 @@
 * [Good Design](https://github.com/kdaisho/Blog/wiki/Good-Design)
 * [Docker](https://github.com/kdaisho/Blog/wiki/Docker)
 * [HTML](https://github.com/kdaisho/Blog/wiki/HTML)
+* [HTML Email](https://github.com/kdaisho/Blog/wiki/HTML-Email)
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
