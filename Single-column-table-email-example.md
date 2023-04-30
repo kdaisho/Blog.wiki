@@ -1,5 +1,3 @@
-Note: image source should be absolute path e.g., `src="https://myimages/logo.jpg"` instead of `src="images/logo.jpg"`
-
 ```html
 <!DOCTYPE html>
 <html
