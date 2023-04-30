@@ -1,6 +1,7 @@
 - Testing emails - [Putsmail.com](https://putsmail.com)
 - Troubleshooting - [Caniemail](https://caniemail.com/) - Email version of caniuse.com
-- Troubleshooting - [Campaignmonitor.com](https://www.campaignmonitor.com/css/)
+- Troubleshooting - [Campaignmonitor.com](https://campaignmonitor.com/css/)
+- Troubleshooting - [Freshinbox.com](http://freshinbox.com/resources/css.php)
 - [Single column table email example](https://github.com/kdaisho/Blog/wiki/Single-column-table-email-example)
 - [Bulletproof email buttons - Buttons.cm](https://buttons.cm)
 - [Using tables in email](https://github.com/kdaisho/Blog/wiki/Using-tables-in-email)
