@@ -1,4 +1,4 @@
-- [HTML4 or HMLT5 in 2023?](https://github.com/kdaisho/Blog/wiki/HTML4.01-or-HMLT5-in-2023%3F)
+- [HTML4 or HMLT5 in 2023?](https://github.com/kdaisho/Blog/wiki/HTML4-or-HMLT5-in-2023%3F)
 - Testing emails - [Putsmail.com](https://putsmail.com)
 - Troubleshooting - [Caniemail](https://caniemail.com/) - Email version of caniuse.com
 - Troubleshooting - [Campaignmonitor.com](https://campaignmonitor.com/css/)
