@@ -1,11 +1,10 @@
-HTML5 is supported by major email clients in 2023, according to [caniemail.com](https://www.caniemail.com/search/?s=html5), except Outlook on Windows machines. We still need attributes for VML (Vector Markup Language) in 2023.
+According to caniemail.com, most major email clients now support HTML5 as of 2023, with the exception of Outlook on Windows machines. Therefore, I guess, we still need to use attributes for Vector Markup Language (VML) in 2023.
 
-Litmus developer was using HTML5 doctype in 2019, but I can't be 100% sure if it works well with Outlook on Windows.
+Back in 2019, a developer at Litmus was using the HTML5 doctype, but it's difficult to say with absolute certainty whether it works fine with Outlook on Windows.
 
-https://github.com/rodriguezcommaj/frontendmasters/tree/master/Code%20Examples
+You can check out the HTML email doctype he used on this GitHub repository: https://github.com/rodriguezcommaj/frontendmasters/tree/master/Code%20Examples.
 
-His HTML email doctype is as simple as this.
-
+It's as simple as this.
 ```html
 <!-- is this safe in 2023??? -->
 <!DOCTYPE html>
