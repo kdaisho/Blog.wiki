@@ -11,7 +11,16 @@ It's as simple as this.
 <html lang="en">
 ```
 
-And also this is about `xmlns:v` and `xmlns:o`
+Additionally, many HTML emails still contain the xmlns:v and xmlns:o attributes in their html tags today.
+
+```html
+<html
+    lang="en"
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:v="urn:schemas-microsoft-com:vml"
+    xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+```
 
 > The xmlns:v and xmlns:o attributes are used for legacy support of Microsoft Office specific elements in HTML emails. They are not required for most modern email clients and can be safely omitted in most cases.
 
