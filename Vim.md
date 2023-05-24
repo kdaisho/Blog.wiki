@@ -1,1 +1,1 @@
-- [some](https://some)
+- [How to dynamically apply syntax highlights on vim](https://github.com/kdaisho/Blog/wiki/How-to-dynamically-apply-syntax-highlights-on-vim)
