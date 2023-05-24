@@ -25,6 +25,7 @@
 * [SVG](https://github.com/kdaisho/Blog/wiki/Svg)
 * [TypeScript](https://github.com/kdaisho/Blog/wiki/TypeScript)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
+* [Vim](https://github.com/kdaisho/Blog/wiki/Vim)
 * [VSCode](https://github.com/kdaisho/Blog/wiki/VS-Code)
 
 
