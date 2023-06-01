@@ -1,4 +1,6 @@
-Tips and learns for Nginx and linux server
+Tips and learns for Nginx and Linux server
+
+* [How to set default ssh key to log in to a server](https://github.com/kdaisho/Blog/wiki/How-to-set-default-ssh-key-to-log-in-to-a-server)
 * [How to run bash script in the background](https://github.com/kdaisho/Blog/wiki/How-to-run-bash-script-in-the-background)
 * [Redirect to HTTPS is not working only for specific URL](https://github.com/kdaisho/Blog/wiki/Redirect-to-HTTPS-is-not-working-only-for-specific-URL)
 * [Setting up a new Nginx server (Oracle Free Tier)](https://github.com/kdaisho/Blog/wiki/Setting-up-a-new-Nginx-server-(Oracle-Free-Tier))
@@ -9,7 +11,7 @@ Tips and learns for Nginx and linux server
 * [Read this post if nginx -t prints this error](https://github.com/kdaisho/Blog/wiki/Read-this-post-if-nginx--t-prints-this-error)
 * [PM2](https://github.com/kdaisho/Blog/wiki/PM2)
 * [Pro tips](https://github.com/kdaisho/Blog/wiki/Pro-tips)
-* [How to add new user and remote root login](https://github.com/kdaisho/Blog/wiki/How-to-add-new-user-and-remote-root-login)
+* [How to add a new user and remote root login](https://github.com/kdaisho/Blog/wiki/How-to-add-new-user-and-remote-root-login)
 * [How to create a server block](https://github.com/kdaisho/Blog/wiki/How-to-create-a-server-block)
 * [Let's Try Let's Encrypt](https://github.com/kdaisho/Blog/wiki/Let's-Try-Let's-Encrypt)
 * [Enabling gzip](https://github.com/kdaisho/Blog/wiki/Enabling-gzip)
