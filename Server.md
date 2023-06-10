@@ -1,5 +1,6 @@
 Tips and learns for Nginx and Linux server
 
+* [How to examine your network](https://github.com/kdaisho/Blog/wiki/How-to-examine-your-network)
 * [How to set default ssh key to log in to a server](https://github.com/kdaisho/Blog/wiki/How-to-set-default-ssh-key-to-log-in-to-a-server)
 * [How to run bash script in the background](https://github.com/kdaisho/Blog/wiki/How-to-run-bash-script-in-the-background)
 * [Redirect to HTTPS is not working only for specific URL](https://github.com/kdaisho/Blog/wiki/Redirect-to-HTTPS-is-not-working-only-for-specific-URL)
