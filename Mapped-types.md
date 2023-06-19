@@ -20,3 +20,42 @@ function printFruitCatalog(fruitCatalog: MyRecord) {
 // mapped type (generic)
 type MyGenericRecord<KeyType, ValueType> = { [Key in KeyType]: ValueType }
 ```
+
+Another example;
+```ts
+type Hero = {
+    title: string
+}
+
+type Overview = {
+    intro: string,
+    description: string
+}
+ 
+type MyRecord = { [k in "hero"]: Hero } | { [k in "overview"]: Overview }
+ 
+
+function printComponent(comp: MyRecord) {
+    const result = comp
+    console.log('==>', result)
+}
+
+const hero = {
+    hero: {
+        title: 'Hedo'
+    }
+}
+
+const overview = {
+    overview: {
+        intro: 'Introduction',
+        description: 'Desc'
+    }
+}
+
+printComponent(hero)
+printComponent(overview)
+
+// mapped type (generic)
+type MyGenericRecord<KeyType, ValueType> = { [Key in KeyType]: ValueType }
+```
