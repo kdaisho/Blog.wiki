@@ -2,6 +2,7 @@
 * [Flexbox - Achieving grid layout using flexbox](https://github.com/kdaisho/Blog/wiki/Achieving-Grid-Layout-Using-Flexbox)
 * [Flexbox - Rule of thumb](https://github.com/kdaisho/Blog/wiki/Flexbox-Rule-of-Thumb)
 * [Flexbox - Cheatsheet](https://github.com/kdaisho/Blog/wiki/Flexbox-Cheatsheet)
+* [Flex shorthand](https://github.com/kdaisho/Blog/wiki/Flex-shorthand)
 * [How to fix element in the specific position](https://github.com/kdaisho/Blog/wiki/How-to-fix-element-in-the-specific-position)
 * [Grid - Named template areas](https://github.com/kdaisho/Blog/wiki/Grid---Named-Template-Areas)
 * [Web safe system font stack](https://github.com/kdaisho/Blog/wiki/Web-safe-system-font-stack)
