@@ -1,8 +1,7 @@
 `flex` shorthand syntax is just confusing. We probably should avoid it.
 
 ```css
-/* One value, unitless number: flex-grow
-flex-basis is then equal to 0. */
+/* One value, unitless number: flex-grow, flex-basis is then equal to 0. */
 flex: 2;
 
 /* One value, width/height: flex-basis */
