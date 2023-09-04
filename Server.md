@@ -1,5 +1,6 @@
 Tips and learns for Nginx and Linux server
 
+* [How to add a subdomain with Cloudflare on nginx](https://github.com/kdaisho/Blog/wiki/How-to-add-a-subdomain-with-Cloudflare-on-nginx)
 * [Nginx etc, var,](https://github.com/kdaisho/Blog/wiki/Nginx-etc-,-var-,)
 * [How to examine your network](https://github.com/kdaisho/Blog/wiki/How-to-examine-your-network)
 * [How to set default ssh key to log in to a server](https://github.com/kdaisho/Blog/wiki/How-to-set-default-ssh-key-to-log-in-to-a-server)
