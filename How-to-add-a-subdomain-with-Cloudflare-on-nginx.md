@@ -1,8 +1,10 @@
+_Sep 4, 2023_
+
 I created `fem` subdomain on `daishodesign.com`. (`https://fem.daishodesign.com`)
 
 Here are the steps I took.
 
-## (Cloudflare) Create a record with the domain registerer.
+## Create a record with the domain registerer (cloudflare)
 
 1. Log in to Cloudflare
 2. Select `daishodesign.com`
@@ -12,9 +14,9 @@ Here are the steps I took.
 6. Enter the IP address for `daishodesign` (192.18.153.207) to IPv4 address field
 7. Click Save
 
-_Creating A record might take some time to propagate, but it should be a few min in most of my cases._
+_Creating A record might take some time to propagate, but it should be a few minutes according to most of my cases._
 
-## (Nginx) Create a server block configuration
+## Create a server block configuration (nginx)
 
 1. Log in to the server
 2. Navigate to `/etc/nginx/sites-available`. There should be `daishodesign.com` file.
@@ -68,7 +70,7 @@ sudo nginx -t
 sudo systemctl restart nginx
 ```
 
-## (Nginx) Add an index.html to the directory
+## Add an index.html to the directory (nginx)
 
 1. Go to `/var/www/`
 2. Create a folder and name it `fem.daishodesign`
