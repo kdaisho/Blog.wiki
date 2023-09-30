@@ -13,6 +13,11 @@
 - `Shift` + `Cmd` + `\`: Toggle left sidebar
 - `Cmd` + `.`: Toggle both sidebars
 
+## Toggle color picker
+
+- `Ctr` + `c`
+
+
 ## Toggle ruler
 
 - `Shift` + `r`
