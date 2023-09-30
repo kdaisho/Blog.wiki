@@ -1,0 +1,1 @@
+- [Shortcuts](https://github.com/kdaisho/Blog/wiki/Figma-shortcuts)
