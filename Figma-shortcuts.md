@@ -1,4 +1,4 @@
-## Scale
+## Resize
 
 - `Shift` + `Drag Corner`: Resize object while keeping aspect ratio (top, left origin)
 - `Shift` + `Option` + `Drag Corner`: Resize object while keeping aspect ratio (center origin)
@@ -13,7 +13,21 @@
 - `Shift` + `Cmd` + `\`: Toggle left sidebar
 - `Cmd` + `.`: Toggle both sidebars
 
-## Measure distance between objects
+## Toggle ruler
+
+- `Shift` + `r
+
+## Group / Ungroup
+
+- `Cmd` + `g`: Group
+- `Cmd` + `Shift` + `g`: Ungroup
+
+## Create / Flatten a frame
+
+- `Cmd` + `Option` + `g`: Create a frame
+- `Cmd` + `e`: Flatten a frame
+
+## Measure the distance between objects
 
 1. Click to focus on a starting object
 2. Hover the other object while holding `Option` 
