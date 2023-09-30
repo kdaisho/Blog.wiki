@@ -4,6 +4,7 @@
 * [Accessibility](https://github.com/kdaisho/Blog/wiki/Accessibility)
 * [CSS](https://github.com/kdaisho/Blog/wiki/CSS)
 * [Browser](https://github.com/kdaisho/Blog/wiki/Browser)
+* [Figma](https://github.com/kdaisho/Blog/wiki/Figma)
 * [Git](https://github.com/kdaisho/Blog/wiki/Git)
 * [GitHub](https://github.com/kdaisho/Blog/wiki/Github)
 * [Good Design](https://github.com/kdaisho/Blog/wiki/Good-Design)
