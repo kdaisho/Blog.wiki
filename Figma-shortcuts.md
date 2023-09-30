@@ -15,7 +15,7 @@
 
 ## Toggle ruler
 
-- `Shift` + `r
+- `Shift` + `r`
 
 ## Group / Ungroup
 
