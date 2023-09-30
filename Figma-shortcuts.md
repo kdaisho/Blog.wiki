@@ -1,8 +1,13 @@
 ## Scale
 
-- Shift + Drag Corner (top, left origin): Resize object while keeping aspect ratio 
-- Shift + Option + Drag Corner (center origin): Resize object while keeping aspect ratio
+- `Shift` + `Drag Corner`: Resize object while keeping aspect ratio (top, left origin)
+- `Shift` + `Option` + `Drag Corner`: Resize object while keeping aspect ratio (center origin)
 
 ## Copy
 
-- Option + Drag
+- `Option` + `Drag`
+
+## Toggle sidebars
+
+- `Shift` + `Cmd` + `\`: Toggle left sidebar
+- `Cmd` + `.`: Toggle both sidebars
