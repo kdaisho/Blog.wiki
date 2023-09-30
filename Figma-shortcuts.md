@@ -35,4 +35,13 @@
 ## Measure the distance between objects
 
 1. Click to focus on a starting object
-2. Hover the other object while holding `Option` 
+2. Hover the other object while holding `Option`
+
+## Rename multiple layers
+
+1. Select layers
+2. `Cmd` + `r`
+
+## Toggle layout grid
+
+- `Ctrl` + `g`
