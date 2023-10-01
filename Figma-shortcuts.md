@@ -45,3 +45,8 @@
 ## Toggle layout grid
 
 - `Ctrl` + `g`
+
+## Add Auto-layout
+
+1. Click to focus on a layer (object)
+2. `Shift` + `a`
