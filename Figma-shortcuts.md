@@ -50,3 +50,7 @@
 
 1. Click to focus on a layer (object)
 2. `Shift` + `a`
+
+## Covert to a component
+
+`Cmd` + `Option` + `k`
