@@ -8,7 +8,7 @@ To resolve this issue, you can adjust the AVRCP settings on your Pixel phone by 
 2. Navigate to the 'System' section.
 3. Scroll down and select 'Developer options'.
 4. Look for the 'Bluetooth AVRCP Version' setting.
-5. Change it to '1.3.'
+5. Change it to '1.3'.
 6. Exit the 'Settings' app.
 7. Reboot your phone.
 
