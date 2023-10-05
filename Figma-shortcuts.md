@@ -46,10 +46,10 @@
 
 - `Ctrl` + `g`
 
-## Add Auto-layout
+## Toggle Auto-layout
 
-1. Click to focus on a layer (object)
-2. `Shift` + `a`
+- `Shift` + `a`: Add auto-layout
+- `Option` + `Shift` + `a`: Remove auto-layout
 
 ## Covert to a component
 
