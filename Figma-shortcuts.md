@@ -54,3 +54,9 @@
 ## Covert to a component
 
 `Cmd` + `Option` + `k`
+
+## Unwrap a frame
+
+1. Right-click on the frame in left sidebar
+2. Select `Ungroup` or `Cmd` + `Delete`
+
