@@ -17,11 +17,6 @@
 
 - `Ctr` + `c`
 
-
-## Toggle ruler
-
-- `Shift` + `r`
-
 ## Group / Ungroup
 
 - `Cmd` + `g`: Group
@@ -56,7 +51,7 @@
 1. Right-click on the frame in left sidebar
 2. Select `Ungroup` or `Cmd` + `Delete`
 
-## Toggle guide
+## Toggle guide/ruler
 
 `Shift` + `r`
 
