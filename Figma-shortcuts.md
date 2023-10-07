@@ -60,3 +60,8 @@
 1. Right-click on the frame in left sidebar
 2. Select `Ungroup` or `Cmd` + `Delete`
 
+## Toggle guide
+
+`Shift` + `r`
+
+
