@@ -42,11 +42,7 @@
 1. Select layers
 2. `Cmd` + `r`
 
-## Toggle layout grid
-
-- `Ctrl` + `g`
-
-## Toggle Auto-layout
+## Toggle auto layout
 
 - `Shift` + `a`: Add auto-layout
 - `Option` + `Shift` + `a`: Remove auto-layout
@@ -63,5 +59,9 @@
 ## Toggle guide
 
 `Shift` + `r`
+
+## Toggle layout grid
+
+`Ctrl` + `g`
 
 
