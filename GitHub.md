@@ -1,1 +1,2 @@
+* [How to run GitHub Actions in the background](https://github.com/kdaisho/Blog/wiki/How-to-run-GitHub-Action-in-the-background)
 * [GitHub shortcuts and tips](https://github.com/kdaisho/Blog/wiki/GitHub-shortcuts-and-tips)
