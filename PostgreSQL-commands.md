@@ -335,3 +335,9 @@ CREATE TABLE american_addresses (
   UNIQUE (street_address, city, state)
 );
 ```
+
+### Delete rows
+
+```sql
+DELETE FROM my_table WHERE my_id = 1;
+```
