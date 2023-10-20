@@ -1,3 +1,4 @@
+* [Install telnet and join the network in docker](https://github.com/kdaisho/Blog/wiki/Install-telnet-and-join-the-network-in-docker)
 * [How to enable Bluetooth control over my car audio](https://github.com/kdaisho/Blog/wiki/How-to-enable-Bluetooth-control-over-my-car-audio)
 * [How to fix misalignment with Pencil with Sidecar (Mac to iPad Pro)](https://github.com/kdaisho/Blog/wiki/How-to-fix-misalignment-with-Pencil-with-Sidecar-(Mac-to-iPad-Pro))
 * [How to add a business email for your domain](https://github.com/kdaisho/Blog/wiki/How-to-add-a-business-email-for-your-domain)
