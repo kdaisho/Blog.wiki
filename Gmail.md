@@ -1,1 +1,1 @@
-- [How to bulk delete promotional emails]()
+- [How to bulk delete promotional emails](https://github.com/kdaisho/Blog/wiki/How-to-bulk-delete-promotional-emails)
