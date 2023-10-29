@@ -1,3 +1,4 @@
+- [Common pitfalls when developing routing for single-page app](https://github.com/kdaisho/Blog/wiki/Common-pitfalls-when-developing-routing-for-single%E2%80%90page-app)
 - [Simple regex search pattern (Svelte)](https://github.com/kdaisho/Blog/wiki/Simple-regex-search-pattern-(Svelte))
 - [How to create a simple server](https://github.com/kdaisho/Blog/wiki/How-to-create-a-simple-server)
 - [How to conditionally add properties to an object](https://github.com/kdaisho/Blog/wiki/How-to-conditionally-add-properties-to-an-object)
