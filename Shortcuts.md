@@ -1,4 +1,4 @@
-Split editor
+Split editor (group)
 ```
 Cmd + k, Cmd + Shift + \
 ```
