@@ -1,3 +1,4 @@
+* [Embrace the craft of programming, avoid merely being a tool user](https://github.com/kdaisho/Blog/wiki/Embrace-the-craft-of-programming,-avoid-merely-being-a-tool-user)
 * [Naming ideas](https://github.com/kdaisho/Blog/wiki/Naming-ideas)
 * [Install telnet and join the network in docker](https://github.com/kdaisho/Blog/wiki/Install-telnet-and-join-the-network-in-docker)
 * [How to enable Bluetooth control over my car audio](https://github.com/kdaisho/Blog/wiki/How-to-enable-Bluetooth-control-over-my-car-audio)
