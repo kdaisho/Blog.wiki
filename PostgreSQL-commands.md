@@ -341,3 +341,9 @@ CREATE TABLE american_addresses (
 ```sql
 DELETE FROM my_table WHERE my_id = 1;
 ```
+
+### Create view
+
+```sql
+CREATE VIEW {view_name} AS SELECT * FROM "user";
+```
