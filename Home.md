@@ -5,3 +5,7 @@ _Web browsers are perhaps the most sophisticated pieces of software we use. They
 _This JavaScript runtime is so powerful, in fact, that today many developers ignore the hypermedia features of the browser, in favor of building their web applications entirely in JavaScript._
 
 [Hypermedia systems](https://hypermedia.systems)
+
+----
+
+code snippet: [gist](https://gist.github.com/kdaisho)
