@@ -21,7 +21,7 @@ So this is a polyfill/workaround for now. Promise-based scrollIntoView.
 ```ts
 const scrollIntoViewPromise = (elem: HTMLElement) => {
   return new Promise<void>(resolve => {
-    const margin = 2 // how many frames to wait before determining scroll-end
+    const tolerance = 2 // how many frames to wait before determining scroll-end
     let frames = 0
     let lastPositionY: number | null
 
