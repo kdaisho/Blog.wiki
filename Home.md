@@ -11,7 +11,7 @@ that __an uninformed majority will always lose a battle of information against a
 
 So that just shows when you have hidden information, you can completely manipulate a large group of people.
 
-Therefore, the passage of the UAP Disclosure Bill is vital, serving as a shield against manipulation and promoting equity in a society influenced by a minority with substantial wealth and influence.
+Therefore, the passage of the UAP Disclosure Bill is crucial, serving as a shield against manipulation and promoting equity in a society influenced by a minority with substantial wealth and influence.
 
 ## Give power to the standard
 
