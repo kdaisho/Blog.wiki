@@ -1,6 +1,6 @@
 ![the evil](https://user-images.githubusercontent.com/10104683/283301839-3368d642-9dc8-40ad-8b88-762e91f6ace8.jpg)
 
-## Werewolf
+## UAP Disclosure Act and Werewolf
 
 Villagers and two werewolves are the two teams in the game. The game is played in alternating night and day rounds. At night, the werewolves secretly choose a villager to kill. During the day, the villagers must agree on who to lynch as a werewolf. The game ends when either all the werewolves are killed or the number of werewolves is equal to the number of villagers.
 
@@ -11,6 +11,7 @@ that __an uninformed majority will always lose a battle of information against a
 
 So that just shows when you have hidden information, you can completely manipulate a large group of people.
 
+Therefore, the passage of the UAP Disclosure Bill is vital, serving as a shield against manipulation and promoting equity in a society influenced by a minority with substantial wealth and influence.
 
 ## Give power to the standard
 
