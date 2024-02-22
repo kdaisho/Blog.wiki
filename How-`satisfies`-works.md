@@ -1,14 +1,13 @@
 ```ts
-type WithId = {
+type ColorWithId = {
      id: string
-}
-
-interface ColorWithId extends WithId {
      color?: string
 }
 
 // Declaring myColor1 with ColorWithId interface
 const myColor1:ColorWithId = { id: 'a', color: 'red' }
+
+myColor1.id.substring(0, 1) // ok
 
 myColor1.color.substring(0, 1)
 //        ^ TypeError: 'myColor1.color' is possibly 'undefined'.
