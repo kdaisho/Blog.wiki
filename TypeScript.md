@@ -1,3 +1,4 @@
+- [What makes a good generic and what makes a bad one?](https://github.com/kdaisho/Blog/wiki/A-good-generic)
 - [How satisfies works](https://github.com/kdaisho/Blog/wiki/How-%60satisfies%60-works)
 - [JSON type](https://github.com/kdaisho/Blog/wiki/JSON-type)
 - [Part of window type](https://github.com/kdaisho/Blog/wiki/Part-of-window-type)
