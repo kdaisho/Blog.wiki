@@ -5,7 +5,7 @@ type ColorWithId = {
 }
 
 // Declaring myColor1, supplying ColorWithId type
-const myColor1:ColorWithId = { id: 'a', color: 'red' }
+const myColor1: ColorWithId = { id: 'a', color: 'red' }
 
 myColor.id.substring(0, 1) // ok
 
