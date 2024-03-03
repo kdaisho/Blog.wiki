@@ -1,3 +1,4 @@
+- [How infer keyword works](https://github.com/kdaisho/Blog/wiki/How-infer-keyword-works)
 - [Implement Exclude, Extract](https://github.com/kdaisho/Blog/wiki/Implement-Exclude,-Extract)
 - [What makes a good generic and what makes a bad one?](https://github.com/kdaisho/Blog/wiki/What-makes-a-good-generic-and-what-makes-a-bad-one%3F)
 - [How satisfies works](https://github.com/kdaisho/Blog/wiki/How-%60satisfies%60-works)
