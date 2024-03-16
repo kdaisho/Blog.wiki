@@ -47,3 +47,25 @@ const user2 = new User();
 user1.getThis(); // user1
 user2.getThis(); // user2
 ```
+
+## Strict mode
+The value of the `this` keyword is `undefined` by default. This behavior applies in modules.
+
+```js
+"use strict"
+
+function logThis() {
+  console.log(this)
+}
+
+const obj = {
+  logThis,
+  logThis2() {
+    logThis()
+  }
+}
+
+logThis() // undefined
+obj.logThis() // obj
+obj.logThis2() // undefined
+```
