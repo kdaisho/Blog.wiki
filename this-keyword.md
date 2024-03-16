@@ -41,8 +41,8 @@ class User {
   }
 }
 
-let user1 = new User();
-let user2 = new User();
+const user1 = new User();
+const user2 = new User();
 
 user1.getThis(); // user1
 user2.getThis(); // user2
