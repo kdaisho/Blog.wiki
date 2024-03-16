@@ -71,14 +71,25 @@ obj.logThis2() // undefined
 ```
 
 ## Event handlers
+### With regular functions
 The value of the `this` keyword is event handlers using a regular function is __the element that received the event__.
 
 ```js
 button.addEventListener("click", function() {
   console.log(this)
-}
+})
 
 button.click() // <button>...</button>
+```
+### With arrow functions
+The value of the `this` is determined by the lexical environment in which the arrow function is __defined__.
+
+```js
+button.addEventListener("click", () => {
+  console.log(this)
+})
+
+button.click() // window
 ```
 
 ### `.call()`
