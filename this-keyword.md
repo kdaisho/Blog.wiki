@@ -49,7 +49,7 @@ user2.getThis(); // user2
 ```
 
 ## Strict mode
-The value of the `this` keyword is `undefined` by default. This behavior applies in modules.
+The value of the `this` keyword is `undefined` by default. This behavior applies in modules. So if you're using ESM, `this` will be undefined.
 
 ```js
 "use strict"
