@@ -5,15 +5,15 @@ In regular functions, the value of `this` is determined by the object on which t
 
 ```js
 function logThis() {
-  console.log(this);
+  console.log(this)
 }
 
 const obj = {
   logThis
-};
+}
 
-logThis(); // window
-obj.logThis(); // obj
+logThis() // window
+obj.logThis() // obj
 ```
 ## Arrow functions
 For arrow functions, `this` is determined by the lexical environment in which the arrow function is __defined__.
@@ -25,10 +25,10 @@ const logThis = () => {
 
 const obj = {
   logThis
-};
+}
 
-logThis(); // window (where the function was defined)
-obj.logThis(); // window (where the function was defined)
+logThis() // window (where the function was defined)
+obj.logThis() // window (where the function was defined)
 ```
 
 ## Classes
@@ -41,11 +41,11 @@ class User {
   }
 }
 
-const user1 = new User();
-const user2 = new User();
+const user1 = new User()
+const user2 = new User()
 
-user1.getThis(); // user1
-user2.getThis(); // user2
+user1.getThis() // user1
+user2.getThis() // user2
 ```
 
 ## Strict mode
@@ -69,3 +69,34 @@ logThis() // undefined
 obj.logThis() // obj
 obj.logThis2() // undefined
 ```
+
+## Event handlers
+The value of the `this` keyword is event handlers using a regular function is __the element that received the event__.
+
+```js
+button.addEventListener("click", function() {
+  console.log(this)
+}
+
+button.click() // <button>...</button>
+```
+
+### `.call()`
+Calls a function with a given `this` value. (Invokes the function)
+
+### `.bind()`
+Creates a new function with a specified `this` value and optional initial arguments. (Doesn't invoke the function)
+
+### `.apply()`
+Calls a function with a given `this` value and arguments provided as an array. (Invokes the function)
+
+```js
+function greet(text = "Welcome") {
+  console.log(`${text}, ${this.username}`)
+}
+
+greet.call({ username: "John" }) // Welcome, John
+
+greet.bind({ username: "John2" })() // Welcome, John2
+
+greet.apply({ username: "John3" }, ["Hey"]) // Hey, John3
