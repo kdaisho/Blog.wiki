@@ -100,3 +100,4 @@ greet.call({ username: "John" }) // Welcome, John
 greet.bind({ username: "John2" })() // Welcome, John2
 
 greet.apply({ username: "John3" }, ["Hey"]) // Hey, John3
+```
