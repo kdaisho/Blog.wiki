@@ -30,3 +30,20 @@ const obj = {
 logThis(); // window (where the function was defined)
 obj.logThis(); // window (where the function was defined)
 ```
+
+## Classes
+The value of the `this` keyword is constructor functions or classes is the value of __the newly created instance__.
+
+```js
+class User {
+  getThis() {
+    return this
+  }
+}
+
+let user1 = new User();
+let user2 = new User();
+
+user1.getThis(); // user1
+user2.getThis(); // user2
+```
