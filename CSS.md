@@ -1,3 +1,4 @@
+* [Scalable way to define font sizes](https://github.com/kdaisho/Blog/wiki/Scalable-way-to-define-font-sizes)
 * [How to make footer stick to the bottom of a page](https://github.com/kdaisho/Blog/wiki/How-to-make-footer-stick-to-the-bottom-of-a-page)
 * [Flexbox - Achieving grid layout using flexbox](https://github.com/kdaisho/Blog/wiki/Achieving-Grid-Layout-Using-Flexbox)
 * [Flexbox - Rule of thumb](https://github.com/kdaisho/Blog/wiki/Flexbox-Rule-of-Thumb)
