@@ -1,3 +1,7 @@
+## Good read
+- [Using branded types](https://egghead.io/blog/using-branded-types-in-typescript)
+
+## Posts
 - [How infer keyword works](https://github.com/kdaisho/Blog/wiki/How-infer-keyword-works)
 - [Implement Exclude, Extract](https://github.com/kdaisho/Blog/wiki/Implement-Exclude,-Extract)
 - [What makes a good generic and what makes a bad one?](https://github.com/kdaisho/Blog/wiki/What-makes-a-good-generic-and-what-makes-a-bad-one%3F)
