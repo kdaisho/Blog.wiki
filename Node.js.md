@@ -1,1 +1,1 @@
-haha
+* [How to create .gitignore for node.js project](https://github.com/kdaisho/Blog/wiki/How-to-create-.gitignore-file-for-node.js-project)
