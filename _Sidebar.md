@@ -10,6 +10,7 @@
 * [GitHub](https://github.com/kdaisho/Blog/wiki/Github)
 * [Good design](https://github.com/kdaisho/Blog/wiki/Good-design)
 * [Docker](https://github.com/kdaisho/Blog/wiki/Docker)
+* [Haskell](https://github.com/kdaisho/Blog/wiki/Haskell)
 * [HTML](https://github.com/kdaisho/Blog/wiki/HTML)
 * [HTML Email](https://github.com/kdaisho/Blog/wiki/HTML-Email)
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
