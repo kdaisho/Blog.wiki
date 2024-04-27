@@ -1,3 +1,4 @@
+- [Tail Call Optimization (TCO)](https://github.com/kdaisho/Blog/wiki/Tail-Call-Optimization-(TCO))
 - [`this` keyword](https://github.com/kdaisho/Blog/wiki/this-keyword)
 - [How to implement pipe function](https://github.com/kdaisho/Blog/wiki/How-to-implement-pipe-function)
 - [Common pitfalls when developing routing for single-page app](https://github.com/kdaisho/Blog/wiki/Common-pitfalls-when-developing-routing-for-single%E2%80%90page-app)
