@@ -1,5 +1,3 @@
-# How to setup a formatter
-
 If you've had trouble finding a formatter that works well with Haskell, you're not alone. After some searching, I settled on [fourmolu](https://github.com/fourmolu/fourmolu).
 
 ### Requirements:
