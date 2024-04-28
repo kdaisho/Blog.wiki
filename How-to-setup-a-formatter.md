@@ -8,6 +8,7 @@ If you've had trouble finding a formatter that works well with Haskell, you're n
 ```sh
 cabal install fourmolu
 ```
+This command may take some time to complete. Be patient while the installation process runs.
 
 Once installed, you can format your Haskell files by running:
 
