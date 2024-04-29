@@ -50,11 +50,11 @@ The above configuration represents the bash command `fourmolu -i .`.
 ## Set up a Hotkey
 - Press `Cmd + K, Cmd + S` to open the Keyboard Shortcuts editor.
 - Search for "Tasks: Run Task", click "+" to add a new hotkey.
-- Add your desired hotkey combination. For example, I used `Cmd + Shift + F, Cmd + Shift + F`. Since `Cmd + Shift + F` was taken, I doubled it.
+- Add your desired hotkey combination. For example, I have set `Cmd + h`.
 
 ## Usage (formatting .hs files)
 
-- Press `Cmd + Shift + F` twice (in my case) to open the dropdown.
+- Press `Cmd + h` (in my case) to open the dropdown.
 - Select "fourmolu" from the dropdown or press Enter. This will format all .hs files in the current directory and its subdirectories.
 
 
