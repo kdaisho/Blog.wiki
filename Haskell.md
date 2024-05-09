@@ -7,6 +7,7 @@
 * [Learn you a Haskell for great good!](https://learnyouahaskell.github.io/chapters.html)
 
 ## Posts
+* [How-to-install-random](https://github.com/kdaisho/Blog/wiki/How-to-install-%60random%60)
 * [How to setup a formatter](https://github.com/kdaisho/Blog/wiki/How-to-setup-a-formatter)
 * [Calculating Fibonacci numbers](https://github.com/kdaisho/Blog/wiki/Calculating-Fibonacci-numbers)
 * [Understand lambda function](https://github.com/kdaisho/Blog/wiki/Understand-lambda-function)
