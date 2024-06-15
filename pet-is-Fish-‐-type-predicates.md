@@ -58,3 +58,17 @@ if (isFish(pet)) {
 }
 ```
 Type predicates simplify type checks, ensuring the correct usage of properties without the need for additional guards.
+
+## Use with caution.
+Type predicate functions provide a convenient and DRY way to perform runtime type checks. However, they can potentially mislead TypeScript's type checker, similar to type casting.
+
+Consider the example below, isRegistrationOptionsData doesn't perform any actual checks but always returns true. This leads TypeScript to assume that any object passed to this function is of the specified type, even though this might not be the case.
+
+```ts
+function isRegistrationOptionsData(arg: object): arg is {
+    data: { email: string; registrationOptions: PublicKeyCredentialCreationOptionsJSON }
+} {
+    // nothing is checked here
+    return true
+}
+```
