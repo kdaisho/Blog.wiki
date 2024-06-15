@@ -347,3 +347,10 @@ DELETE FROM my_table WHERE my_id = 1;
 ```sql
 CREATE VIEW {view_name} AS SELECT * FROM "user";
 ```
+
+### Print length of json type column
+E.g., in the user table, there's a column of json type named devices.
+
+```sql
+SELECT json_array_length(devices) from "user";
+```
