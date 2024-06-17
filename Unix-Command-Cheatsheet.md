@@ -1,3 +1,8 @@
+### List all files
+```sh
+find ./
+```
+
 ### Count number of files under the current directory
 ```sh
 find ./ -type f | wc -l
