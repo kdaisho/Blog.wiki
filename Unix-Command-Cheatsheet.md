@@ -1,3 +1,13 @@
+### Count number of files under the current directory
+```sh
+find ./ -type f | wc -l
+```
+
+### Count number of directories under the current directory
+```sh
+find ./ -type d | wc -l
+```
+
 ### List active ports
 `lsof -i -P -n | grep LISTEN`
 
