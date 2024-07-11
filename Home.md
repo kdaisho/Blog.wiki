@@ -1,5 +1,9 @@
 ![the evil](https://user-images.githubusercontent.com/10104683/283301839-3368d642-9dc8-40ad-8b88-762e91f6ace8.jpg)
 
+## So, here I am.
+Humans are not good about this: being told generalization and knowing how to apply it, instead what we good at is "I'm gonna give you a bunch of examples, you will generalize it for yourself, then you will know how to apply it."
+
+
 ## UAP Disclosure Act and Werewolf
 
 Villagers and two werewolves are the two teams in the game. The game is played in alternating night and day rounds. At night, the werewolves secretly choose a villager to kill. During the day, the villagers must agree on who to lynch as a werewolf. The game ends when either all the werewolves are killed or the number of werewolves is equal to the number of villagers.
