@@ -1,3 +1,4 @@
+- [btoa() and atob()](https://github.com/kdaisho/Blog/wiki/btoa()-and-atob())
 - [Tail Call Optimization (TCO)](https://github.com/kdaisho/Blog/wiki/Tail-Call-Optimization-(TCO))
 - [`this` keyword](https://github.com/kdaisho/Blog/wiki/this-keyword)
 - [How to implement pipe function](https://github.com/kdaisho/Blog/wiki/How-to-implement-pipe-function)
