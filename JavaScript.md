@@ -1,3 +1,4 @@
+- [Why is it called TypeError in JavaScript](https://github.com/kdaisho/Blog/wiki/Why-is-it-called-TypeError-in-JavaScript%3F)
 - [btoa() and atob()](https://github.com/kdaisho/Blog/wiki/btoa()-and-atob())
 - [Tail Call Optimization (TCO)](https://github.com/kdaisho/Blog/wiki/Tail-Call-Optimization-(TCO))
 - [`this` keyword](https://github.com/kdaisho/Blog/wiki/this-keyword)
