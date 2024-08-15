@@ -58,7 +58,7 @@ sql`SELECT * FROM ${table} WHERE ${column} = ${value}`;
 
 ## More use cases!
 
-### User comes with different property, and I want to display name if avialable.
+### User comes with different set of properties, and I want to display name if available.
 
 ```ts
 type User = {
