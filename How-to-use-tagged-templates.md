@@ -111,7 +111,7 @@ console.log('case 2:', getUserLabel`Our primary customer is ${user2} and all goo
 console.log('case 3:', getUserLabel`Our primary customer is ${user3} and all good.`)
 // case 3: Our primary customer is Jason Smith, phone: 123-456-7890 and all good.
 console.log('case 4:', getUserLabel`Our primary customer is ${user4} and all good.`)
-case 4: Our primary customer is spvm@gmail.com, phone: 911 and all good.
+// case 4: Our primary customer is spvm@gmail.com, phone: 911 and all good.
 ```
 If you want to do above without tagged template, you would end up with a lot of `?.` and `??` operators just like below examples.
 
