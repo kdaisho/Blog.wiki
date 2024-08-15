@@ -58,6 +58,8 @@ sql`SELECT * FROM ${table} WHERE ${column} = ${value}`;
 
 ## More use cases!
 
+### User comes with different property, and I want to display name if avialable.
+
 ```ts
 type User = {
     name?: string
@@ -136,3 +138,31 @@ console.log(
 )
 ```
 It's not only hard to read but also error-prone. Tagged template is a great way to handle this kind of situation.
+
+## More examples! 
+
+### Date or string
+
+```ts
+function incidentTag(strings: TemplateStringsArray, ...values: Date[] | string[]) {
+    const outputArray = values.map(
+        (value, i) =>
+            `${strings[i]}${
+                value instanceof Date
+                    ? value.toLocaleString('en-US', {
+                            month: 'short',
+                            day: 'numeric',
+                            year: 'numeric',
+                        })
+                    : value
+            }`
+    )
+    return outputArray.join('') + strings[strings.length - 1]
+}
+
+const date1 = new Date('Aug 14, 2002')
+const date2 = 'Dec 25, 1977'
+
+console.log(incidentTag`The incident occurred on ${date1}.`)
+console.log(incidentTag`The incident occurred on ${date2}.`)
+```
