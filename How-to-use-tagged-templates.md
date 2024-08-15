@@ -131,7 +131,7 @@ It's not only hard to read but also error-prone. Tagged template is a great way 
 
 ## More examples! 
 
-### Date or string
+### I don't care if it's Date or string.
 
 ```ts
 function incidentTag(strings: TemplateStringsArray, ...values: Date[] | string[]) {
@@ -155,5 +155,7 @@ const date1 = new Date('Aug 14, 2002')
 const date2 = 'Dec 25, 1977'
 
 console.log(incidentTag`The incident occurred on ${date1}.`)
+// The incident occurred on Aug 14, 2002.
 console.log(incidentTag`The incident occurred on ${date2}.`)
+// The incident occurred on Dec 25, 1977.
 ```
