@@ -40,6 +40,7 @@ If you want to escape apostrophe `'` by doubling it `''`;
 function sql(strings, ...values) {
   return strings.reduce((result, string, i) => {
     let value = values[i - 1];
+
     if (typeof value === 'string') {
       value = `'${value.replace(/'/g, "''")}'`; // Escape single quotes
     }
