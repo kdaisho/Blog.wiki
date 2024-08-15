@@ -62,50 +62,51 @@ sql`SELECT * FROM ${table} WHERE ${column} = ${value}`;
 
 ```ts
 type User = {
-    name?: string
-    email: string
-    phone?: string
+  name?: string
+  email: string
+  phone?: string
 }
 
 const user1: User = {
-    email: 'someone@gmail.com',
+  email: 'someone@gmail.com',
 }
 
 const user2: User = {
-    name: 'Daisho Komiyama',
-    email: 'daishokomiyama@gmail.com',
+  name: 'Daisho Komiyama',
+  email: 'daishokomiyama@gmail.com',
 }
 
 const user3: User = {
-    name: 'Jason Smith',
-    email: 'jsonsmith@gmail.com',
-    phone: '123-456-7890',
+  name: 'Jason Smith',
+  email: 'jsonsmith@gmail.com',
+  phone: '123-456-7890',
 }
 
 const user4: User = {
-    email: 'spvm@gmail.com',
-    phone: '911',
+  email: 'spvm@gmail.com',
+  phone: '911',
 }
 
 function label(strings: TemplateStringsArray, ...values: User[]) {
-    let output = ''
+  let output = ''
 
-    for (let i = 0; i < strings.length; i++) {
-        output += strings[i]
-        if (values[i]) {
-            if (values[i].name) {
-                output += values[i].name
-            } else {
-                output += values[i].email
-            }
+  for (let i = 0; i < strings.length; i++) {
+    output += strings[i]
 
-            if (values[i].phone) {
-                output += `, phone: ${values[i].phone}`
-            }
-        }
+    if (values[i]) {
+      if (values[i].name) {
+        output += values[i].name
+      } else {
+        output += values[i].email
+      }
+
+      if (values[i].phone) {
+        output += `, phone: ${values[i].phone}`
+      }
     }
+  }
 
-    return output
+  return output
 }
 
 console.log(label`Our primary customer is ${user1} and all good.`)
@@ -134,19 +135,20 @@ It's not only hard to read but also error-prone. Tagged template is a great way 
 
 ```ts
 function incidentTag(strings: TemplateStringsArray, ...values: Date[] | string[]) {
-    const outputArray = values.map(
-        (value, i) =>
-            `${strings[i]}${
-                value instanceof Date
-                    ? value.toLocaleString('en-US', {
-                            month: 'short',
-                            day: 'numeric',
-                            year: 'numeric',
-                        })
-                    : value
-            }`
-    )
-    return outputArray.join('') + strings[strings.length - 1]
+  const outputArray = values.map(
+    (value, i) =>
+    `${strings[i]}${
+      value instanceof Date
+        ? value.toLocaleString('en-US', {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric',
+        })
+        : value
+    }`
+  )
+
+  return outputArray.join('') + strings[strings.length - 1]
 }
 
 const date1 = new Date('Aug 14, 2002')
