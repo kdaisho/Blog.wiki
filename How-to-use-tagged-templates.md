@@ -87,6 +87,7 @@ const user4: User = {
 
 function label(strings: TemplateStringsArray, ...values: User[]) {
     let output = ''
+
     for (let i = 0; i < strings.length; i++) {
         output += strings[i]
         if (values[i]) {
