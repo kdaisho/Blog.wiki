@@ -54,3 +54,79 @@ const value = "O'Reilly";
 sql`SELECT * FROM ${table} WHERE ${column} = ${value}`;
 // SELECT * FROM 'users' WHERE 'name' = 'O''Reilly'
 ```
+
+## More use cases!
+
+```ts
+type User = {
+    name?: string
+    email: string
+    phone?: string
+}
+
+const user1: User = {
+    email: 'someone@gmail.com',
+}
+
+const user2: User = {
+    name: 'Daisho Komiyama',
+    email: 'daishokomiyama@gmail.com',
+}
+
+const user3: User = {
+    name: 'Jason Smith',
+    email: 'jsonsmith@gmail.com',
+    phone: '123-456-7890',
+}
+
+const user4: User = {
+    email: 'spvm@gmail.com',
+    phone: '911',
+}
+
+function getUserLabel(strings: TemplateStringsArray, ...values: User[]) {
+    let output = ''
+    for (let i = 0; i < strings.length; i++) {
+        output += strings[i]
+        if (values[i]) {
+            if (values[i].name) {
+                output += values[i].name
+            } else {
+                output += values[i].email
+            }
+
+            if (values[i].phone) {
+                output += `, phone: ${values[i].phone}`
+            }
+        }
+    }
+
+    return output
+}
+
+console.log('case 1:', getUserLabel`Our primary customer is ${user1} and all good.`)
+console.log('case 2:', getUserLabel`Our primary customer is ${user2} and all good.`)
+console.log('case 3:', getUserLabel`Our primary customer is ${user3} and all good.`)
+console.log('case 4:', getUserLabel`Our primary customer is ${user4} and all good.`)
+```
+If you want to do above without tagged template, you would end up with a lot of `?.` and `??` operators just like below examples.
+
+```ts
+console.log(
+    'case 1 w/o:',
+    `Our primary customer is ${user1?.name ?? user1.email}${user1?.phone ? `, phone: ${user1?.phone}` : ''} and all good.`
+)
+console.log(
+    'case 2 w/o:',
+    `Our primary customer is ${user2?.name ?? user2.email}${user2?.phone ? `, phone: ${user2?.phone}` : ''} and all good.`
+)
+console.log(
+    'case 3 w/o:',
+    `Our primary customer is ${user3?.name ?? user3.email}${user3?.phone ? `, phone: ${user3?.phone}` : ''} and all good.`
+)
+console.log(
+    'case 4 w/o:',
+    `Our primary customer is ${user4?.name ?? user4.email}${user4?.phone ? `, phone: ${user4?.phone}` : ''} and all good.`
+)
+```
+It's not only hard to read but also error-prone. Tagged template is a great way to handle this kind of situation.
