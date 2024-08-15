@@ -84,7 +84,7 @@ const user4: User = {
     phone: '911',
 }
 
-function getUserLabel(strings: TemplateStringsArray, ...values: User[]) {
+function label(strings: TemplateStringsArray, ...values: User[]) {
     let output = ''
     for (let i = 0; i < strings.length; i++) {
         output += strings[i]
@@ -104,13 +104,13 @@ function getUserLabel(strings: TemplateStringsArray, ...values: User[]) {
     return output
 }
 
-console.log('case 1:', getUserLabel`Our primary customer is ${user1} and all good.`)
+console.log('case 1:', label`Our primary customer is ${user1} and all good.`)
 // case 1: Our primary customer is someone@gmail.com and all good.
-console.log('case 2:', getUserLabel`Our primary customer is ${user2} and all good.`)
+console.log('case 2:', label`Our primary customer is ${user2} and all good.`)
 // case 2: Our primary customer is Daisho Komiyama and all good.
-console.log('case 3:', getUserLabel`Our primary customer is ${user3} and all good.`)
+console.log('case 3:', label`Our primary customer is ${user3} and all good.`)
 // case 3: Our primary customer is Jason Smith, phone: 123-456-7890 and all good.
-console.log('case 4:', getUserLabel`Our primary customer is ${user4} and all good.`)
+console.log('case 4:', label`Our primary customer is ${user4} and all good.`)
 // case 4: Our primary customer is spvm@gmail.com, phone: 911 and all good.
 ```
 If you want to do above without tagged template, you would end up with a lot of `?.` and `??` operators just like below examples.
