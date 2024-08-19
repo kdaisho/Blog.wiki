@@ -1,3 +1,4 @@
+- [How to create a singleton class](https://github.com/kdaisho/Blog/wiki/How-to-create-a-singleton-class)
 - [How to use tagged templates](https://github.com/kdaisho/Blog/wiki/How-to-use-tagged-templates)
 - [Difference between Set and WeakSet](https://github.com/kdaisho/Blog/wiki/Difference-between-Set-and-WeakSet)
 - [Why is it called TypeError in JavaScript](https://github.com/kdaisho/Blog/wiki/Why-is-it-called-TypeError-in-JavaScript%3F)
