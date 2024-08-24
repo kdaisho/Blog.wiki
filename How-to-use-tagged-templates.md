@@ -159,3 +159,24 @@ console.log(incidentTag`The incident occurred on ${date1}.`)
 console.log(incidentTag`The incident occurred on ${date2}.`)
 // The incident occurred on Dec 25, 1977.
 ```
+
+```ts
+enum UserStatus = {
+  INACTIVE = 0,
+  ACTIVE = 1,
+  ARCHIVED = 2,
+}
+
+export function tag(
+  strings: TemplateStringsArray,
+  ...placeholders: (Record<string, string | UserStatus> | null)[]
+): string {
+  return strings.reduce((acc, str, i) => {
+      acc += str;
+      if (typeof placeholders[i] === 'object') { // null is also 'object'
+          acc += placeholders[i]?.name ?? placeholders[i]?.email ?? 'an user';
+      }
+      return acc;
+  }, '');
+}
+```
