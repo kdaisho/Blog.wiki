@@ -2,7 +2,7 @@ https://typescale.com/
 
 
 ```css
-root: {
+:root {
   --base-size: 1rem;
   --scale: 1.25;
   --h5: calc(var(--base-size) * var(--scale));
