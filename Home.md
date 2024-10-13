@@ -1,5 +1,4 @@
 ![the evil](https://user-images.githubusercontent.com/10104683/283301839-3368d642-9dc8-40ad-8b88-762e91f6ace8.jpg)
-![yes](https://private-user-images.githubusercontent.com/10104683/375985315-986f64a8-eeef-4706-b7c0-e1c763586b08.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg3NjQ4NjcsIm5iZiI6MTcyODc2NDU2NywicGF0aCI6Ii8xMDEwNDY4My8zNzU5ODUzMTUtOTg2ZjY0YTgtZWVlZi00NzA2LWI3YzAtZTFjNzYzNTg2YjA4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDEyVDIwMjI0N1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWRjNmNjNjgzOWFhMjI3NDIwZjI1NmYwNGY3MzVlMGVmNjg5ZjhmZDIxOTA2ODRhY2E5YmNhZTdhNmNjZjFmNmUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.j4Wkn4vPEvdzNHbpvPDnCxp-DLHt5ZzGxux5O4gv8NI)
 
 ## So, here I am.
 Humans are not good about this: being told generalization and knowing how to apply it, instead what we good at is "I'm gonna give you a bunch of examples, you will generalize it for yourself, then you will know how to apply it."
