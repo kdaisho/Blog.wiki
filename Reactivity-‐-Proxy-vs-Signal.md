@@ -1,0 +1,74 @@
+## 1. Proxy pattern
+
+```js
+function reactive(target) {
+  const listeners = new Set()
+
+  function subscribe(listener) {
+    listeners.add(listener)
+  }
+
+  const proxy = new Proxy(target, {
+    get(obj, prop) {
+      return obj[prop]
+    },
+    set(obj, prop, value) {
+      obj[prop] = value
+      listeners.forEach(listener => listener()) // notify all listeners
+      return true
+    },
+  })
+
+  return { proxy, subscribe }
+}
+
+// usage example
+const state = reactive({ count: 0 })
+
+// subscribe to changes
+state.subscribe(() => {
+  console.log("state changed to:", state.proxy.count)
+})
+
+// updating the value
+state.proxy.count = 1 // output: state change to: 1
+state.proxy.count = 20 // output: state change to: 20
+```
+
+## 2. Signal pattern
+
+```js
+function signal(initialValue) {
+  let value = initialValue
+  const listeners = new Set()
+
+  function get() {
+    return value
+  }
+
+  function set(newValue) {
+    value = newValue
+    listeners.forEach((listener) => listener())
+  }
+
+  function subscribe(listener) {
+    listeners.add(listener)
+
+    return () => listeners.delete(listener) // unsubscribe function
+  }
+
+  return { get, set, subscribe }
+}
+
+// usage example
+const count = signal(0)
+
+// subscribe to changes
+count.subscribe(() => {
+  console.log("count updated to:", count.get())
+})
+
+// update the value
+count.set(1) // output: count updated to: 1
+count.set(200) // output: count updated to: 200
+```
