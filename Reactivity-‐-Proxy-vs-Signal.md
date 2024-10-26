@@ -78,3 +78,6 @@ count.set(200) // output: count updated to: 200
 - Proxy pattern: Uses JavaScript's Proxy objects to intercept operations on objects. It allows for tracking changes to properties through `get` and `set` traps. This pattern is powerful for creating reactive objects but can introduce complexity due to the need for property interception.
 - Signal pattern: Focuses on creating reactive values (or "signals") that notify listeners when they change. This approach promotes a clear separation of concerns, making it easier to manage state and updates without intercepting every property access.
 
+### 2. Performance
+- Proxy pattern: Can incur performance overhead due to the interception of every property access and modification. This might lead to slower updates, especially with deeply nested properties or large objects.
+- Signal pattern: Generally provides better performance for reactive updates. Since signals manage state changes more directly and only notify listeners of relevant changes, then can be more efficient, particularly in scenarios with frequent updates.
