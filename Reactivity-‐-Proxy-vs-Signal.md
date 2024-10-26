@@ -72,3 +72,9 @@ count.subscribe(() => {
 count.set(1) // output: count updated to: 1
 count.set(200) // output: count updated to: 200
 ```
+
+## Key takeaways
+### 1. Conceptual basis
+- Proxy pattern: Uses JavaScript's Proxy objects to intercept operations on objects. It allows for tracking changes to properties through `get` and `set` traps. This pattern is powerful for creating reactive objects but can introduce complexity due to the need for property interception.
+- Signal pattern: Focuses on creating reactive values (or "signals") that notify listeners when they change. This approach promotes a clear separation of concerns, making it easier to manage state and updates without intercepting every property access.
+
