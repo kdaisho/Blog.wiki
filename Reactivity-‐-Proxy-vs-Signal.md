@@ -81,3 +81,57 @@ count.set(200) // output: count updated to: 200
 ### 2. Performance
 - Proxy pattern: Can incur performance overhead due to the interception of every property access and modification. This might lead to slower updates, especially with deeply nested properties or large objects.
 - Signal pattern: Generally provides better performance for reactive updates. Since signals manage state changes more directly and only notify listeners of relevant changes, then can be more efficient, particularly in scenarios with frequent updates.
+
+### Signal pattern in TypeScript example
+
+```ts
+type Listener<T> = (newValue: T) => void;
+
+class Signal<T> {
+  private _value: T;
+  private listeners: Set<Listener<T>> = new Set();
+
+  constructor(initialValue: T) {
+    this._value = initialValue;
+  }
+
+  get value(): T {
+    return this._value;
+  }
+
+  set value(newValue: T) {
+    if (newValue !== this._value) {
+      this._value = newValue;
+      this.notify();
+    }
+  }
+
+  subscribe(listener: Listener<T>): () => void {
+    this.listeners.add(listener);
+    // return an unsubscribe function
+    return () => this.listeners.delete(listener);
+  }
+
+  private notify(): void {
+    this.listeners.forEach(listener => listener(this._value));
+  }
+}
+
+// usage examples
+const counterSignal = new Signal(0);
+const themeSignal = new Signal("light");
+
+// subscribing to counter changes
+counterSignal.subscribe(newValue => {
+  console.log("counter updated:", newValue);
+});
+
+// subscribing to theme changes
+themeSignal.subscribe(newTheme => {
+  console.log("theme updated:", newTheme);
+});
+
+// trigger updates
+counterSignal.value = 23 // output: counter updated: 23
+themeSignal.value = "dark" // output: theme updated: "dark"
+```
