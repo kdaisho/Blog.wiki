@@ -16,7 +16,7 @@
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
-* [Linux](https://github.com/kdaisho/Blog/wiki/Linux)
+* [Linux machines](https://github.com/kdaisho/Blog/wiki/Linux-machines)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
 * [ML](https://github.com/kdaisho/Blog/wiki/Machine-Learning)
 * [Node.js](https://github.com/kdaisho/Blog/wiki/Node.js)
