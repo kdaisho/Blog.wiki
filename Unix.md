@@ -1,6 +1,21 @@
 * [sed](https://github.com/kdaisho/Blog/wiki/sed)
 * [Unix Command Cheatsheet](https://github.com/kdaisho/Blog/wiki/Unix-Command-Cheatsheet)
 
+## List in 1 column
+
+```sh
+ls -1
+
+# output
+README.md
+apps
+docker-compose.yml
+node_modules
+package.json
+...
+```
+
+
 ## Backticks, Parenthesis
 
 ```sh
