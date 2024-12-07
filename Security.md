@@ -1,4 +1,12 @@
-Burp Suite
+https://www.youtube.com/watch?v=X4eRbHgRawI
+
+hunter.io (otto)
+
+weleakinfo.io
+
+Wappalyzer - Firefox extension
+
+Burp Suite - desktop app
 
 securityheaders.com
 
