@@ -1,3 +1,5 @@
+https://www.shodan.io/
+
 https://www.youtube.com/watch?v=X4eRbHgRawI
 
 hunter.io (otto)
