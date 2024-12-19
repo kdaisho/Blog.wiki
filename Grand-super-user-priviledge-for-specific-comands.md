@@ -1,12 +1,15 @@
-For some reason, I have to put my Linux laptop to hibernate as suspend drains so much, like 4% per hour. With hibernation, no battery drain as it's basically the same as power-off. (but it restores the state when you come back)
+If you're using a Linux laptop and find that suspend drains your battery excessively (e.g., around 4% per hour), hibernation might be a better alternative. Hibernation consumes no battery as it effectively powers off the machine while saving your session state to disk, allowing you to restore everything when you power back on.
 
-I can run `sudo systemctl hibernate` but it's painful every time I have to enter the password. I want to override the priviledge just for this command.
 
-There's a way.
+While you can hibernate your system by running:
+```sh
+sudo systemctl hibernate
+```
+having to enter your password each time can be inconvenient. Luckily, you can override the privilege requirement for this specific command using polkit.
 
-Use polkit. It's built-in to Ubuntu. All you need to do is to create a file in a specific location. 
+### 1. Use Polkit to modify rules
 
-Just run this. Then done.
+Polkit is built into Ubuntu and many other Linux distributions. You can create a custom rule to allow hibernation without requiring a password. Run the following command:
 
 ```sh
 echo 'polkit.addRule(function(action, subject) {
@@ -18,11 +21,17 @@ echo 'polkit.addRule(function(action, subject) {
     }
 });' | sudo tee /etc/polkit-1/rules.d/85-hibernate.rules && sudo chmod 644 /etc/polkit-1/rules.d/85-hibernate.rules
 ```
+### 2. Test your setup
 
-Then when you run
+After creating the rule, you can test it by running:
+
 ```sh
 systemctl hibernate
 ```
-It immediately takes a effect.
+Your system should immediately hibernate without prompting for a password.
 
-Maybe you can create an alias for it so that it can be a lot easier.
+### 3. Optional: Create an alias
+
+To make it even easier, you can create an alias for the command. Add this line to your shell configuration file (e.g., ~/.bashrc or ~/.zshrc):
+
+alias hibernate='systemctl hibernate'
