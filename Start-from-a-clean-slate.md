@@ -1,6 +1,6 @@
-### Install Ubuntu from USB
+#### Install Ubuntu from USB
 
-### Install VirtualBox
+#### Install VirtualBox
 https://www.youtube.com/watch?v=eor4YCo2K9c&t=69s
 
 (Browser) Download VirtualBox from [Oracle website](https://www.virtualbox.org/)
@@ -31,12 +31,12 @@ Now you can install virtualbox
 ```sh
 sudo dpkg -i {DOWNLOADED_FILE_NAME}.deb
 ```
-### Installing Kali
+#### Installing Kali
 Go to Kali website
 
 Download from Virtual Machines option, not from Installer Images option
 
-### Set up Kali
+#### Set up Kali
 Launch VirtualBox
 
 Add Kali if it's not there
@@ -47,7 +47,6 @@ Click "Start"
 
 If it doesn't, follow the message. You might need to install a few things. Browse the error message, you'll find solutions easily.
 
-#### Kali
 ```sh
 sudo apt update
 sudo apt upgrade
