@@ -1,3 +1,5 @@
+[note](https://github.com/kdaisho/Blog/wiki/note)
+
 https://www.shodan.io/
 
 https://www.youtube.com/watch?v=X4eRbHgRawI
