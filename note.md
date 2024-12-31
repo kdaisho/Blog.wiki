@@ -1,0 +1,72 @@
+0. how to copy to clipboard from vim
+
+- select text (V selection)
+- "+y
+
+youtube.com/watch?v=dJjQoxwyNCc
+
+1. proxychain configuration file
+etc/proxychains4.conf
+
+- sudo service tor start
+- sudo service tor status
+- proxychains firefox
+
+
+2. use tor with a proxy for all:
+
+export ALL_PROXY=socks5://127.0.0.1:9050
+
+to make sure using tor:
+
+curl https://ifconfig.me
+
+or
+
+curl --proxy socks5h://127.0.0.1:9050 https://check.torproject.org
+
+-------
+
+Web application ethical hacking
+
+https://www.youtube.com/watch?v=X4eRbHgRawI&list=PLdgqgrnMB9RYYYW8bG4HRJQ4ujbURQq-U
+
+3. running juice-shop locally
+
+docs: https://owasp.org/www-project-juice-shop/
+repo: https://github.com/juice-shop/juice-shop
+
+there are some peer dependency issue so make sure to install everything you need by adding the flag:
+
+`pnpm install --shamefully-hoist`
+
+4. Sublist3r
+
+- install sublist3r from github
+- run
+```sh
+python sublist3r.py -d irobot.com
+# or
+# python sublist3r.py -d greyzonewellness.com
+```
+5. crt.sh
+enter:
+%.greyzonewellness.com
+
+6. Burpsuite (37:25~)
+
+7. Securityheaders.com (https://securityheaders.com/)
+
+8. Wappalyzer (firefox extension)
+
+9. weleakinfo.com (not available anymore)
+
+10. shodan
+https://www.shodan.io/
+
+11. hunter.io
+https://hunter.io
+
+```sh
+admin@caprevolution.ca
+```
