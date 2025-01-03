@@ -17,3 +17,5 @@ securityheaders.com
 haveibeenpwned.com
 
 crt.sh
+
+https://www.inspq.qc.ca/en
