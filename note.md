@@ -70,3 +70,11 @@ https://hunter.io
 ```sh
 admin@caprevolution.ca
 ```
+
+OWASP ZAP
+https://www.youtube.com/watch?v=QJ5u_dHwoAk&t=336s
+
+12. SQL injection
+```sql
+' OR 1=1; --
+```
