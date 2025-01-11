@@ -1,4 +1,9 @@
-[note](https://github.com/kdaisho/Blog/wiki/note)
+## Pages
+
+* [note](https://github.com/kdaisho/Blog/wiki/note)
+* [Wifi protocol versions](https://github.com/kdaisho/Blog/wiki/Wifi-protocol-versions)
+
+## Memo
 
 https://www.shodan.io/
 
