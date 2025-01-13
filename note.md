@@ -78,3 +78,10 @@ https://www.youtube.com/watch?v=QJ5u_dHwoAk&t=336s
 ```sql
 ' OR 1=1; --
 ```
+
+--- 
+Trying to run ZAP on tor
+
+```sh
+proxychains /opt/zaproxy/zap.sh
+```
