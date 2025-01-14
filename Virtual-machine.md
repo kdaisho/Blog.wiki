@@ -41,3 +41,23 @@ Then `id` prints `vboxusers`.
 Go to VirutalBox Manager, Settings > USB
 
 I see a list of devices from USB 2.0 and USB 3.0.
+
+
+Now go to the VM while USB Wifi dongle is connected.
+Run:
+```sh
+iwconfig
+```
+Output:
+You should see `wlan0`.
+```sh
+lo        no wireless extensions.
+
+eth0      no wireless extensions.
+
+wlan0     IEEE 802.11  ESSID:off/any  
+          Mode:Managed  Access Point: Not-Associated   Tx-Power=20 dBm   
+          Retry short  long limit:2   RTS thr:off   Fragment thr:off
+          Power Management:off
+          
+```
