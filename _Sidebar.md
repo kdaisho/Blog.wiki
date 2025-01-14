@@ -33,6 +33,7 @@
 * [Unix](https://github.com/kdaisho/Blog/wiki/Unix)
 * [UX](https://github.com/kdaisho/Blog/wiki/UX)
 * [Vim](https://github.com/kdaisho/Blog/wiki/Vim)
+* [Virtual Machine](https://github.com/kdaisho/Blog/wiki/VirtualMachine)
 * [VSCode](https://github.com/kdaisho/Blog/wiki/VS-Code)
 
 
