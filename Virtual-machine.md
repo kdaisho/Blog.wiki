@@ -1,4 +1,6 @@
 ## VM doesn't recognize USB
+__!!! These actions must be done from the host machine, not in your VM !!!__
+
 1. Download VirutalBox Extension Pack from Oracle website
 2. Install it
 3. On host machine, run to make sure if it's installed
