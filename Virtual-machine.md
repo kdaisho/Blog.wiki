@@ -1,7 +1,7 @@
 ## Troubleshooting (Jan 18, 2025)
 - A few days earlier, after successful installation, I was able to see `wlan0` traffics. But today `iwconfig` stopped printing `wlan0` option.
 - I checked the settings for VirutalBox. It recognizes USB so extension pack is working fine. So I started VM again then I checked both USB 2.0 and 3.0 with all combination possible with actual USB port, 3 (new) or 2 (old), both didn't work. I don't see `wlan0`.
-- Solution was to add the Wifi adapter again even though the same one is already in the list with the checkbox is checked. You can add the same device again and you'll see two identical devices in the list (Ralink 802.11 n WLAN [0101]). I think the newly added one is doing the job.
+- Solution was to add the Wifi adapter again even though the same one is already in the list with the checkbox is checked. You can add the same device again and you'll see two identical devices in the list (Ralink 802.11 n WLAN [0101]). I think the newly added one is doing the job. The device is using USB 2.0 (old) one, but VM configuration for USB shows USB 3.0 is selected (radio button). This makes me nuts.
 
 ## VM doesn't recognize USB
 __!!! These actions must be done from the host machine, not in your VM !!!__
