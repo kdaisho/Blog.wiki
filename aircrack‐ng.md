@@ -1,6 +1,6 @@
 ## Steps
 
-Check wlan0 status.
+Check interfaces.
 ```sh
 iwconfig
 ```
@@ -10,7 +10,7 @@ If you see `Mode:Managed`, switch it to Monitor mode.
 sudo airmon-ng start wlan0
 ```
 
-List available network. The previous command would change the network name from `wlan0` to `wlan0mon`.
+List available network. The previous command would change the interface from `wlan0` to `wlan0mon`.
 ```sh
 sudo airodump-ng wlan0mon
 ```
