@@ -1,12 +1,13 @@
 - How to comment multi-lines
   - Select lines
-  - Hit : then type
+  - Hit `:` then type this in Vim's command line
 ```sh
 '<,'>s/^/\/\/
 ```
-_s_: substitute (command for search and replace)
 
 `:[range]s/pattern/replacement/[flags]`
+
+`s` means substitute (command for search and replace)
 
 The result would be:
 
