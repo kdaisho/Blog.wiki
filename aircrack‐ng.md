@@ -1,3 +1,6 @@
+## Troubleshoot
+wlan0mon is on channel 2, but the AP uses channel 11
+
 ## Steps
 
 Check interfaces.
