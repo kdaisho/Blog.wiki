@@ -1,5 +1,10 @@
 ## Troubleshoot
+
+```sh
 wlan0mon is on channel 2, but the AP uses channel 11
+```
+
+hint: https://forum.aircrack-ng.org/index.php?topic=2114.0
 
 ## Steps
 
