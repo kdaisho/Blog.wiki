@@ -8,6 +8,10 @@
 
 ## Memo
 
+Online password calculator
+
+http://lastbit.com/pswcalc.asp
+
 https://www.shodan.io/
 
 https://www.youtube.com/watch?v=X4eRbHgRawI
