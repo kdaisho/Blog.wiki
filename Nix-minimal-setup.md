@@ -20,7 +20,7 @@ After successful installation, run nix.
 When you run `nix-env -q` on Ubuntu, you'll see nix along with other installed packages (after installing nodejs and deno)
 ```sh
 deno-2.1.9
-nix-2.26t.2
+nix-2.26.2
 nodejs-22.13.1
 ```
 
