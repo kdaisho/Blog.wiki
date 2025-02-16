@@ -74,14 +74,17 @@ After running `sudo /sbin/vboxconfig` and failed, Warp AI recommended install `l
 sudo apt-get install -y linux-headers-$(uname -r) gcc make perl
 ```
 
+```sh
+sudo /sbin/vboxconfig
+```
 
-The error indicates that the VirtualBox kernel modules are not properly loaded or installed. This is a common issue, especially on systems with Secure Boot enabled. Let's first check if Secure Boot is enabled on the system.
+Now I can launch it.
 
-Great news! The VirtualBox kernel modules have been successfully rebuilt and installed. The error has been resolved by:
+The error has been resolved by:
 1. Installing the necessary build tool
 2. Rebuilding the VirtualBox kernel modules using vboxconfig
 
-#### tor
+### Tor
 Check proxychains4.conf file to see if `proxy_dns` is not commented in the file.
 ```sh
 vim /etc/proxychains4.conf
