@@ -1,6 +1,6 @@
 https://nixos.org/download/
 
-### Download & isntallation
+### Download & installation
 ```sh
 sh <(curl -L https://nixos.org/nix/install) --daemon
 ```
