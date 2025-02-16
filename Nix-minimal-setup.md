@@ -5,6 +5,8 @@ https://nixos.org/download/
 sh <(curl -L https://nixos.org/nix/install) --daemon
 ```
 
+After successful installation, run nix.
+
 ### On Ubuntu
 ```sh
 . /home/jaeger/.nix-profile/etc/profile.d/nix.sh
