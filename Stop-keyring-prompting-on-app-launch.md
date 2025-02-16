@@ -1,3 +1,8 @@
+### New - Feb 15, 2025
+Forget about everything below. I deleted Login keyring from Password and Keys settings, and that solved the issue. I didn't see the prompt after deleting it. You can delete Login option itself with right click -> Delete
+
+---
+
 After installing Warp editor, Ubuntu started prompting me to enter the keyring.
 
 The prompt says:
