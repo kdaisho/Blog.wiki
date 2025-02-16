@@ -1,0 +1,1 @@
+- [Nix minimal setup](https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup)
