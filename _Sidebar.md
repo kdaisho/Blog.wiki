@@ -19,6 +19,7 @@
 * [Linux machines](https://github.com/kdaisho/Blog/wiki/Linux-machines)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
 * [ML](https://github.com/kdaisho/Blog/wiki/Machine-Learning)
+* [Nix](https://github.com/kdaisho/Blog/wiki/Nix)
 * [Node.js](https://github.com/kdaisho/Blog/wiki/Node.js)
 * [OP-1](https://github.com/kdaisho/Blog/wiki/OP-1)
 * [Python](https://github.com/kdaisho/Blog/wiki/Python)
