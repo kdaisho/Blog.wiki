@@ -51,6 +51,36 @@ If it doesn't, follow the message. You might need to install a few things. Brows
 sudo apt update
 sudo apt upgrade
 ```
+
+### Trouble shooting on launching Kali on VirtualBox
+
+When I try to run Kali on VirtualBox I got this error:
+
+> The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing
+`/sbin/vboxconfig` as root.
+> If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vobxnetflt, vboxnetadp, vboxpci) before you can load them.
+
+I checked BIOS, but Secure Boot was disabled already. (I did it a few months ago)
+
+You can check it without going to BIOS settings.
+
+```sh
+mokutil --sb-state
+```
+
+After running `sudo /sbin/vboxconfig` and failed, Warp AI recommended install `linux-headers-$(uname -r)`, `gcc`, `make`, `perl`. So I ran this:
+
+```sh
+sudo apt-get install -y linux-headers-$(uname -r) gcc make perl
+```
+
+
+The error indicates that the VirtualBox kernel modules are not properly loaded or installed. This is a common issue, especially on systems with Secure Boot enabled. Let's first check if Secure Boot is enabled on the system.
+
+Great news! The VirtualBox kernel modules have been successfully rebuilt and installed. The error has been resolved by:
+1. Installing the necessary build tool
+2. Rebuilding the VirtualBox kernel modules using vboxconfig
+
 #### tor
 Check proxychains4.conf file to see if `proxy_dns` is not commented in the file.
 ```sh
