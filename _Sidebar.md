@@ -15,6 +15,7 @@
 * [HTML Email](https://github.com/kdaisho/Blog/wiki/HTML-Email)
 * [Java](https://github.com/kdaisho/Blog/wiki/Java)
 * [JavaScript](https://github.com/kdaisho/Blog/wiki/JavaScript)
+* [Kali](https://github.com/kdaisho/Blog/wiki/Kali)
 * [Laravel](https://github.com/kdaisho/Blog/wiki/Laravel)
 * [Linux machines](https://github.com/kdaisho/Blog/wiki/Linux-machines)
 * [Miscellaneous](https://github.com/kdaisho/Blog/wiki/Miscellaneous)
