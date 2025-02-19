@@ -27,4 +27,4 @@ With this:
 version = getattr(_bcrypt, '__version__', '<unknown>')
 ```
 
-This is not the best solution as upgrading the language overwrite it, but it does the job for now.
+This is not the best solution as upgrading the language will overwrite it, but it does the job for now.
