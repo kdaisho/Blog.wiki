@@ -1,7 +1,7 @@
 ## Pages
 
 * [OWASP ZAP](https://github.com/kdaisho/Blog/wiki/OWASP-ZAP)
-* [How to install a certificate, enable it - mitmproxy](https://github.com/kdaisho/Blog/wiki/How-to-install-a-certificate,-enable-it-%E2%80%90-mitmproxy)
+* [Mitmproxy](https://github.com/kdaisho/Blog/wiki/Mitmproxy)
 * [aircrack-ng](https://github.com/kdaisho/Blog/wiki/aircrack%E2%80%90ng)
 * [note](https://github.com/kdaisho/Blog/wiki/note)
 * [Wifi protocol versions](https://github.com/kdaisho/Blog/wiki/Wifi-protocol-versions)
