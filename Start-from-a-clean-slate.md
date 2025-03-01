@@ -109,3 +109,6 @@ sudo passwd
 ### Install Nix
 Guide:
 https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup
+
+### Install extension pack for VM to recognize devices through USB slot
+https://github.com/kdaisho/Blog/wiki/Virtual-machine
