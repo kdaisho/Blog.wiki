@@ -1,4 +1,4 @@
-0. how to copy to clipboard from vim
+### how to copy to clipboard from vim
 
 - select text (V selection)
 - "+y
@@ -8,22 +8,35 @@ youtube.com/watch?v=dJjQoxwyNCc
 1. proxychain configuration file
 etc/proxychains4.conf
 
-- sudo service tor start
-- sudo service tor status
-- proxychains firefox
-
+```sh
+sudo service tor start
+sudo service tor status
+proxychains firefox
+```
 
 2. use tor with a proxy for all:
 
+```sh
 export ALL_PROXY=socks5://127.0.0.1:9050
+```
 
-to make sure using tor:
+To check if I'm using tor:
 
+Make sure to start it first.
+```sh
+sudo service tor start
+```
+
+Then
+```sh
 curl https://ifconfig.me
+```
 
 or
 
+```sh
 curl --proxy socks5h://127.0.0.1:9050 https://check.torproject.org
+```
 
 -------
 
