@@ -107,6 +107,6 @@ sudo systemctl restart nginx
 Now you will see the real IP. Tail the access file then open the web app on your browser. You'll see your location IP. (Check using What's my IP service)
 
 ```sh
-sudo tail -n 20 /var/log/nginx/access.log
+sudo tail -f /var/log/nginx/access.log
 ```
 
