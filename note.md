@@ -37,7 +37,16 @@ or
 ```sh
 curl --proxy socks5h://127.0.0.1:9050 https://check.torproject.org
 ```
+or even access to my web app. (A server block file has been configured to read real IPs: [How to configure Nginx to read real IP address from who request](https://github.com/kdaisho/Blog/wiki/How-to-configure-Nginx-to-read-real-IP-address-from-who-request))
 
+```sh
+curl --proxy socks5h://127.0.0.1:9050 https://brailler.daishodesign.com
+```
+From within the server, you can read the access log and you'll see completely randomized IP.
+
+```sh
+sudo tail -f /var/log/nginx/access.log
+```
 -------
 
 Web application ethical hacking
