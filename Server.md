@@ -1,5 +1,6 @@
 Tips and learns for Nginx and Linux server
 
+* [How to configure Nginx to read real IP address from who request](https://github.com/kdaisho/Blog/wiki/How-to-configure-Nginx-to-read-real-IP-address-from-who-request)
 * [How to create a subdomain with Cloudflare and nginx: a step‐by‐step guide](https://github.com/kdaisho/Blog/wiki/How-to-Create-a-Subdomain-with-Cloudflare-and-nginx:-A-Step%E2%80%90by%E2%80%90Step-Guide)
 * [Nginx etc, var,](https://github.com/kdaisho/Blog/wiki/Nginx-etc-,-var-,)
 * [How to examine your network](https://github.com/kdaisho/Blog/wiki/How-to-examine-your-network)
