@@ -1,84 +1,109 @@
-1. Configure Proxychains
+## 1. Configure Proxychains
 
 Open the configuration file:
 
 sudo nano /etc/proxychains4.conf
 
-Make sure you:
+Make sure you enable dynamic chain (so it tries multiple proxies if one fails):
 
-    Enable dynamic chain (so it tries multiple proxies if one fails):
-
+```sh
 dynamic_chain
+```
 
 Disable strict chain (to avoid connection failures when one proxy is down):
 
-#strict_chain
+```sh
+# strict_chain
+```
 
 Uncomment DNS leak protection (useful for anonymity):
 
+```sh
 proxy_dns
+```
 
 Set the proxy at the bottom (e.g., Tor's SOCKS5):
 
-    socks5 127.0.0.1 9050
+```sh
+socks5 127.0.0.1 9050
+```
 
-2. Start Tor (If Using It)
+## 2. Start Tor (If using it)
 
 If you're routing through Tor, make sure it's running:
 
+```sh
 sudo systemctl start tor
+```
 
 (Optional: Enable Tor on boot)
 
+```sh
 sudo systemctl enable tor
+```
 
-3. Run Mitmproxy with Proxychains
+## 3. Run Mitmproxy with Proxychains
 
 Now, start Mitmproxy, Mitmweb, or Mitmdump with Proxychains:
 
-    Mitmproxy (interactive CLI mode)
+### Mitmproxy (interactive CLI mode)
 
+```sh
 proxychains mitmproxy
+```
 
-Mitmweb (GUI mode)
+### Mitmweb (GUI mode)
 
+```sh
 proxychains mitmweb
+```
 
-Mitmdump (headless mode)
+### Mitmdump (headless mode)
 
-    proxychains mitmdump
+```sh
+proxychains mitmdump
+```
 
-4. Verify Traffic is Routed Through Proxy
+## 4. Verify traffic is routed through proxy
 
 To confirm Mitmproxy is routing traffic through Proxychains:
 
-    Check Proxychains output – it will show connection attempts.
-    Verify your IP using Mitmproxy:
+1. Check Proxychains output – it will show connection attempts.
+2. Verify your IP using Mitmproxy:
 
-    proxychains curl https://check.torproject.org/
+```sh
+proxychains curl https://check.torproject.org/
+```
 
-    If you're using Tor, it should say "Congratulations, your IP is from the Tor network."
+_If you're using Tor, it should say "Congratulations, your IP is from the Tor network."_
 
-5. Capture and Forward Traffic with Mitmproxy
+## 5. Capture and Forward Traffic with Mitmproxy
 
 If you need to intercept and analyze traffic, configure your browser or tools to use Mitmproxy as a proxy:
 
-    Set HTTP/HTTPS Proxy to 127.0.0.1:8080
-    Install Mitmproxy CA Certificate:
+1. Set HTTP/HTTPS Proxy to 127.0.0.1:8080
+2. Install Mitmproxy CA Certificate:
 
-    mitmproxy --install
+```sh
+mitmproxy --install
+```
 
-    Then, follow the on-screen instructions.
+Then, follow the on-screen instructions.
 
-Troubleshooting
+## Troubleshooting
 
-    If Proxychains fails, try running:
+If Proxychains fails, try running:
 
+```sh
 proxychains4 -f /etc/proxychains4.conf mitmproxy
+```
 
 If traffic isn't intercepted, make sure clients are configured to use Mitmproxy (127.0.0.1:8080).
+
 If using Tor, confirm it's running:
 
-    systemctl status tor
+```sh
+systemctl status tor
+```
 
-Now, your Mitmproxy setup should be routing traffic through Proxychains successfully! 🔥 Let me know if you hit any snags. 🚀
+Now, your Mitmproxy setup should be routing traffic through Proxychains successfully.
