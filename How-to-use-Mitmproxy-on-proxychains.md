@@ -107,3 +107,23 @@ systemctl status tor
 ```
 
 Now, your Mitmproxy setup should be routing traffic through Proxychains successfully.
+
+
+## Note
+> I have socks4 127.0.0.1 9050 in the last line of proxychains4.conf. Do I need to change that line?
+> I have no issues running tor with socks4 at all. Do I really need to change to use Tor with MitmProxy?
+
+No, you don’t need to change from SOCKS4 to SOCKS5 if everything is working fine.
+
+Mitmproxy itself doesn’t directly care whether you use SOCKS4 or SOCKS5—it just receives traffic from Proxychains, which handles the proxying. If Proxychains is successfully routing traffic through Tor with SOCKS4, then Mitmproxy will work as expected.
+When Would You Need to Change?
+
+You might want to switch to SOCKS5 only if:
+
+- Some applications require SOCKS5 (like SSH tunneling).
+- You need DNS resolution through Tor (SOCKS4 doesn’t support remote DNS, while SOCKS5 does).
+- You experience connection issues with Mitmproxy (unlikely if Proxychains is working fine).
+
+Final Verdict
+
+If you can capture and analyze traffic through Mitmproxy while routing it through Tor without issues, then stick with SOCKS4—no need to change! 🚀
