@@ -1,5 +1,6 @@
 ## Pages
 
+* [How to use FFUF with proxychains](https://github.com/kdaisho/Blog/wiki/How-to-use-FFUF-with-proxychains)
 * [How to use Mitmproxy on proxychains](https://github.com/kdaisho/Blog/wiki/How-to-use-Mitmproxy-on-proxychains)
 * [OWASP ZAP](https://github.com/kdaisho/Blog/wiki/OWASP-ZAP)
 * [Mitmproxy](https://github.com/kdaisho/Blog/wiki/Mitmproxy)
