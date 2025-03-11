@@ -4,8 +4,11 @@ FFUF (Fuzz Faster U Fool) is a fast and flexible web fuzzing tool used for disco
 
 Usage example:
 ```sh
-ffuf -u https://brailler.daishodesign.com -w /usr/share/wordlists/dirb/common.txt -x socks5://127.0.0.1:9050 -e .php,.txt,.html
+ffuf -u https://brailler.daishodesign.com:FUZZ -w /usr/share/wordlists/dirb/common.txt -x socks5://127.0.0.1:9050 -e .php,.txt,.html
 ```
+
+You must end the URL with FUZZ when using FFUF. The FUZZ keyword is a placeholder that FFUF will replace with each entry from your wordlist during the brute-forcing process.
+
 _-u: Target URL_
 
 _-w: Wordlist file path and (optional) keyword separated by colon. eg. '/path/to/wordlists:KEYWORD'_
