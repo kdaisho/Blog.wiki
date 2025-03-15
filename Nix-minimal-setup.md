@@ -63,7 +63,9 @@ I wanted to drop global level installation and have it user-level. It requires t
 ```sh
 nix-env -e deno
 ```
-### Create shell.nix at user-root
+### Define packages in shell.nix at user-root
+
+Create `shell.nix` at (user) root, for example:
 ```nix
 { pkgs ? import <nixpkgs> {} }:
 
@@ -74,6 +76,8 @@ pkgs.mkShell {
   ];
 }
 ```
+https://search.nixos.org/packages
+
 ### Install packages
 ```sh
 nix-shell
