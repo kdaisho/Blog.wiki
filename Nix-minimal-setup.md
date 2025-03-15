@@ -96,3 +96,16 @@ You can use the same shell.nix file across different systems or setups. If you n
 
 #### Reproducibility:
 Even though you're using Nix for personal use, you still get the advantage of reproducibility. If you ever need to recreate your environment or share it with others (for example, another machine or project), your shell.nix file ensures that you can do that easily.
+
+## Miscellaneous
+Want to know if you are in nix shell? You can dynamically modify the shell prompt.
+
+[Modify shell prompt](https://github.com/kdaisho/Blog/wiki/Modify-shell-prompt)
+
+Shell.nix for Ubuntu
+
+[shell.nix](https://gist.github.com/kdaisho/ceaae05ef3b9661fe32ac1a5e83aedad)
+
+Shell.nix for Kali
+
+[shell.nix](https://gist.github.com/kdaisho/827dfae41eef67df62d5928798ca0250)
