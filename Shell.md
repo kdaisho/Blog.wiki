@@ -1,3 +1,6 @@
+- [Modify shell prompt](https://github.com/kdaisho/Blog/wiki/Modify-shell-prompt)
+- [Generate word list](https://github.com/kdaisho/Blog/wiki/Generate-word-list)
+
 ### Generate word list
 
 from
