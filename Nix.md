@@ -1,1 +1,2 @@
+- [Downgrade Nix from 25 to 24.11](https://github.com/kdaisho/Blog/wiki/Downgrade-Nix-from-25-to-24.11)
 - [Nix minimal setup](https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup)
