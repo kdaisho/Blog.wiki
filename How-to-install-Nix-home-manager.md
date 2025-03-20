@@ -81,6 +81,23 @@ home-manager switch
 ```
 
 ### Troubleshooting
+#### Existing .zshrc problem
+If you see:
+
+```sh
+Existing file '/home/kali/.zshrc' is in the way of '/nix/store/hsii3fxmr0ncpkpsfhkz71kf3dq27khp-home-manager-files/.zshrc'                                                                                                                                   
+Please do one of the following:
+- Move or remove the above files and try again.                                                                                                                                                                                                              
+- In standalone mode, use 'home-manager switch -b backup' to back up                                                                                                                                                                                         
+  files automatically.                                                                                                                                                                                                                                       
+- When used as a NixOS or nix-darwin module, set                                                                                                                                                                                                             
+    'home-manager.backupFileExtension'                                                                                                                                                                                                                       
+  to, for example, 'backup' and rebuild.       
+```
+Follow the instruction (run `home-manager switch -b bkup`) or you can even delete `.zshrc`, and try again.
+
+
+#### Default shell problem
 On Ubuntu, setting zsh that way won't immediately take effect as bash is always chosen to run. The easiest way to switch the default shell to zsh is to add this snippet to `.bashrc`.
 
 ```sh
