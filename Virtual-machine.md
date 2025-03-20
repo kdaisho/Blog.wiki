@@ -1,2 +1,2 @@
-* [How to install VirtualBox](https://github.com/kdaisho/Blog/wiki/How-to-install-VirtualBox)
+* [How to install VirtualBox](https://github.com/kdaisho/Blog/wiki/How-to-install-VirtualBox) (<- Hey, is it possible installing through nix home-manager???)
 * [How to set up  WiFi USB Passthrough](https://github.com/kdaisho/Blog/wiki/How-to-set-up-WiFi-USB-Passthrough)
