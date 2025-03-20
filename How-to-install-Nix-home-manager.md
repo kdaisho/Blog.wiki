@@ -2,7 +2,13 @@ This guide shows you how to install home-manager.
 
 Prerequisite: nix
 
-See [Nix minimal setup](https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup) for installing nix. The article demonstrates how to set up nix shell using `shell.nix`, but I've learned using home-manager provides a lot better user experience. So once you installed nix, stop there and come back here. And also try to install nixpkgs version 24.11 to match home-manager version.
+If you haven't installed nix, you may install it via nix-channel? I can't try anymore as I've installed nix different way -- [Nix minimal setup](https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup)
+
+```sh
+nix-channel --add https://nixos.org/channels/nixos-24.11 nixpkgs
+```
+
+If the command doesn't do the job see [Nix minimal setup](https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup) for installing nix. The article demonstrates how to set up nix shell using `shell.nix`, but I've learned using home-manager provides a lot better user experience. So once you installed nix, stop there and come back here. And also try to install nixpkgs version 24.11 to match home-manager version.
 
 ### Install home manager (standalone installation)
 
