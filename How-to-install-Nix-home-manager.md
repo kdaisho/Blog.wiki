@@ -73,3 +73,12 @@ Run home-manager:
 ```sh
 home-manager switch
 ```
+
+### Troubleshooting
+On Ubuntu, setting zsh that way won't immediately take effect as bash is always chosen to run. The easiest way to switch the default shell to zsh is to add this snippet to `.bashrc`.
+
+```sh
+if [ -x "/home/jaeger/.nix-profile/bin/zsh" ]; then
+  exec /home/jaeger/.nix-profile/bin/zsh
+fi
+```
