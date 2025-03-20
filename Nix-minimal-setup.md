@@ -1,6 +1,13 @@
 This is a quick guide for using Nix as a package manager.
 
 ## Install
+(new) deprecated -- I switched to use home-manager. No more `shell.nix`. Go to the link below.
+
+See [How to install Nix home manager](https://github.com/kdaisho/Blog/wiki/How-to-install-Nix-home-manager)
+
+<br />
+<br />
+
 ```sh
 sh <(curl -L https://nixos.org/nix/install) --daemon
 ```
