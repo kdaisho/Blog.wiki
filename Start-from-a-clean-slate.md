@@ -1,36 +1,8 @@
 ### Install Ubuntu from USB
 
 ### Install VirtualBox
-https://www.youtube.com/watch?v=eor4YCo2K9c&t=69s
+[How to install VirtualBox](https://github.com/kdaisho/Blog/wiki/How-to-install-VirtualBox)
 
-(Browser) Download VirtualBox from [Oracle website](https://www.virtualbox.org/)
-
-(Terminal) Go to Download folder, run `sudo dpkg -i {DOWNLOADED_FILE_NAME}.deb`
-
-You'll get error:
-
-```sh
-dpkg: dependency problems prevent configuration of virtualbox-{version}
-virtualbox-{version} depends on liblzf1 (>= 1.5); however:
-  Package liblzf1 is not installed.
-virtualbox-{version} depends on libqt{version}help{version} (>= 1.5); however:
-  Package libqt{version}help{version} is not installed.
-...
-```
-Install those missing dependency: run
-```
-sudo add-apt-repository universe
-sudo apt update
-sudp apt install liblzf1 libqt{version}help{version}
-```
-Then, if you are prompted to run this, run it.
-```sh
-sudo apt --fix-broken install
-```
-Now you can install virtualbox
-```sh
-sudo dpkg -i {DOWNLOADED_FILE_NAME}.deb
-```
 ### Install Kali
 Go to Kali website
 
@@ -52,7 +24,7 @@ sudo apt update
 sudo apt upgrade
 ```
 
-### Trouble shooting while launching Kali on VirtualBox
+### Troubleshooting errors on launching Kali in VirtualBox
 
 When I try to run Kali on VirtualBox I got this error:
 
@@ -62,7 +34,7 @@ When I try to run Kali on VirtualBox I got this error:
 
 I checked BIOS, but Secure Boot was disabled already. (I did it a few months ago)
 
-You can check it without going to BIOS settings.
+You can check it without launching BIOS settings.
 
 ```sh
 mokutil --sb-state
@@ -85,10 +57,12 @@ The error has been resolved by:
 2. Rebuilding the VirtualBox kernel modules using vboxconfig
 
 ### Tor
+
 Check proxychains4.conf file to see if `proxy_dns` is not commented in the file.
 ```sh
 vim /etc/proxychains4.conf
 ```
+
 Installing & running
 ```sh
 sudo apt install tor
@@ -110,5 +84,5 @@ sudo passwd
 Guide:
 https://github.com/kdaisho/Blog/wiki/Nix-minimal-setup
 
-### Install extension pack for VM to recognize devices through USB slot
-https://github.com/kdaisho/Blog/wiki/Virtual-machine
+### Install extension pack for VirtualBox to recognize devices through USB slot -- USB Passthrough
+[How to set up WiFi - USB Passthrough](https://github.com/kdaisho/Blog/wiki/How-to-set-up-WiFi-USB-Passthrough)
