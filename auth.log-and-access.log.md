@@ -56,3 +56,5 @@ server {
 ```
 I added the line in `location` block with `combined` keyword. This enabled logging requests not only for `brailler.daishodesign.com` but also `daishodesign.com`.
 
+Details: [How to configure Nginx to read real IP address from who request](https://github.com/kdaisho/Blog/wiki/How-to-configure-Nginx-to-read-real-IP-address-from-who-request)
+
