@@ -1,4 +1,5 @@
 ## Pages
+* [How to run hydra on porxychains](https://github.com/kdaisho/Blog/wiki/How-to-run-hydra-on-porxychains)
 * [How to run gobuster with socks5](https://github.com/kdaisho/Blog/wiki/How-to-run-gobuster-with-socks5)
 * [How to use FFUF with proxychains](https://github.com/kdaisho/Blog/wiki/How-to-use-FFUF-with-proxychains)
 * [How to use Mitmproxy on proxychains](https://github.com/kdaisho/Blog/wiki/How-to-use-Mitmproxy-on-proxychains)
