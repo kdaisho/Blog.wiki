@@ -1,5 +1,5 @@
 ## Pages
-* [Install linpeas from here - Nix package won't support](https://github.com/peass-ng/PEASS-ng/blob/master/linPEAS/README.md)
+* [Install linpeas from here - Nix package won't support](https://github.com/peass-ng/PEASS-ng/releases/tag/20250320-91fb36a0) - `linpeas.sh (820KB)`
 * [How to run hydra on porxychains](https://github.com/kdaisho/Blog/wiki/How-to-run-hydra-on-porxychains)
 * [How to run gobuster with socks5](https://github.com/kdaisho/Blog/wiki/How-to-run-gobuster-with-socks5)
 * [How to use FFUF with proxychains](https://github.com/kdaisho/Blog/wiki/How-to-use-FFUF-with-proxychains)
