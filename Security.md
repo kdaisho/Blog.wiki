@@ -1,4 +1,5 @@
 ## Pages
+* [How to sit between a tablet and wifi router (unproved)](https://chatgpt.com/c/67e2a2a3-833c-8003-bccf-811c1cd3fbe2)
 * [Install linpeas from here - Nix package won't support](https://github.com/peass-ng/PEASS-ng/releases/tag/20250320-91fb36a0) - `linpeas.sh (820KB)`
 * [How to run hydra on porxychains](https://github.com/kdaisho/Blog/wiki/How-to-run-hydra-on-porxychains)
 * [How to run gobuster with socks5](https://github.com/kdaisho/Blog/wiki/How-to-run-gobuster-with-socks5)
