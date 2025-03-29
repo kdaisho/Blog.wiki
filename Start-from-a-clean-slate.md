@@ -63,7 +63,7 @@ Check proxychains4.conf file to see if `proxy_dns` is not commented in the file.
 vim /etc/proxychains4.conf
 ```
 
-Installing & running
+Installing & running (new: should install via nix package)
 ```sh
 sudo apt install tor
 sudo service tor start
