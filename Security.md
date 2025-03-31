@@ -1,3 +1,7 @@
+```sh
+/usr/bin/sudo $HOME/.nix-profile/bin/mdk4
+```
+
 ## Pages
 * [How to sit between a tablet and wifi router 1 (unproved)](https://chatgpt.com/c/67e2a2a3-833c-8003-bccf-811c1cd3fbe2)
 * [How to sit between a tablet and wifi router 2 (unproved)](https://chatgpt.com/c/67e2a403-02ec-8003-ae0c-9d81e7e4d563)
