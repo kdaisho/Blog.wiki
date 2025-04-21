@@ -26,7 +26,7 @@ Then
 ```sh
 sudo aircrack-ng mytest.cap -w /usr/share/wordlist/rockyou.txt
 ```
-
+🤞🤞🤞
 
 ---
 
