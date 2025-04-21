@@ -24,7 +24,7 @@ wireshark mytest-01.cap
 ```
 Then
 ```sh
-sudo aircrack-ng mytest.cap -w myWordList.txt
+sudo aircrack-ng mytest.cap -w /usr/share/wordlist/rockyou.txt
 ```
 
 
