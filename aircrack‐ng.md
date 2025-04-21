@@ -22,6 +22,11 @@ Open the file with wireshark then filter the packet using `eapol`by entering it 
 ```sh
 wireshark mytest-01.cap
 ```
+Then
+```sh
+sudo aircrack-ng mytest.cap -w myWordList.txt
+```
+
 
 ---
 
