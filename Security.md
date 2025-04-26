@@ -18,7 +18,9 @@
 * [note](https://github.com/kdaisho/Blog/wiki/note)
 * [Wifi protocol versions](https://github.com/kdaisho/Blog/wiki/Wifi-protocol-versions)
 
-## Memo
+## Resources
+
+[Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
 
 Online password calculator
 
