@@ -2,6 +2,11 @@
 /usr/bin/sudo $HOME/.nix-profile/bin/mdk4
 ```
 
+## Tools
+```
+amass enum -passive -d daishodesign.com | grep api
+```
+
 ## Pages
 * [How to run Docker on Kali](https://github.com/kdaisho/Blog/wiki/How-to-run-Docker-on-Kali)
 * [How to sit between a tablet and wifi router 1 (unproved)](https://chatgpt.com/c/67e2a2a3-833c-8003-bccf-811c1cd3fbe2)
