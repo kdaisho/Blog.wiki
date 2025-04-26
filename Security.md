@@ -2,9 +2,16 @@
 /usr/bin/sudo $HOME/.nix-profile/bin/mdk4
 ```
 
-## Tools
-```
+## Snippet
+### OWASP Amass
+```sh
 amass enum -passive -d daishodesign.com | grep api
+
+# this gets you domain names 
+amass intel -addr 192.18.153.207
+
+# use a domain name to perform reverse Whois lookup:
+amass intel -d <target domain> -whois
 ```
 
 ## Pages
@@ -25,11 +32,11 @@ amass enum -passive -d daishodesign.com | grep api
 
 ## Resources
 
+[Assetnote Wordlists](https://wordlists.assetnote.io/)
+
 [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
 
-Online password calculator
-
-http://lastbit.com/pswcalc.asp
+[Online Password Calculator](http://lastbit.com/pswcalc.asp)
 
 https://www.shodan.io/
 
