@@ -3,7 +3,7 @@ Found a better way, so follow this and forget 5GHz. 5GHz is unbreakable. Target 
 
 Run this first `--band bg` is for targetting 2.4GHz.
 ```sh
-sudo airodump-ng wlan0mon --bang bg
+sudo airodump-ng wlan0mon --band bg
 ```
 
 Narrow the channel if you see one that shows more connections than others. Make sure `Data` has to have value, a lot more than 0, and the lower the `PWR` (e.g., pick -23, not -88) is, the better. In this example, we're pinning the channel `11`.
