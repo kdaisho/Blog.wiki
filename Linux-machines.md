@@ -1,3 +1,4 @@
+* [Athena OS (Arch)](https://github.com/kdaisho/Blog/wiki/Athena-OS-(Arch))
 * [No sound after installing Parrot OS to X1 Carbon (7th Gen)](https://github.com/kdaisho/Blog/wiki/No-sound-after-installing-Parrot-OS-to-X1-Carbon-(7th-Gen))
 * [Stop keyring prompting on app launch](https://github.com/kdaisho/Blog/wiki/Stop-keyring-prompting-on-app-launch)
 * [Grant superuser privilege for specific comands](https://github.com/kdaisho/Blog/wiki/Grant-superuser-privilege-for-specific-comands)
