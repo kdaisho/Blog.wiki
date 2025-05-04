@@ -1,5 +1,5 @@
 ## May, 2025
-Don't try 5 GHz frequency. 5 GHz is unbreakable IMO. Let's focus on 2.4 GHz for now. You don't see many today but you can definitely find a few even today (as of May 2025).
+Don't try 5 GHz frequency. 5 GHz is unbreakable IMO. Let's focus on 2.4 GHz for now. You don't see many but you can definitely find a few even today (as of May 2025).
 
 Here's steps:
 
