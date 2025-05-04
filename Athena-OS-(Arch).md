@@ -56,6 +56,10 @@ sudo usermod -aG wireshark $USER
 ```
 
 Enable group permissions:
+
+By setting all these, you won't need to run wireshark with sudo privilege.
+
+[Wireshark](https://wiki.wireshark.org/CaptureSetup/CapturePrivileges)
 ```sh
 sudo chgrp wireshark /usr/bin/dumpcap
 sudo chmod 750 /usr/bin/dumpcap
