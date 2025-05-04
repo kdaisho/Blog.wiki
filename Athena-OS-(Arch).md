@@ -45,6 +45,7 @@ Replace the command with `loginctl lock-session` - this is for GNOME.
 Replace the command with `alacritty` if you chose it over kitty.
 
 ## Third thing to do - install Wireshark
+(NEW) Check GUI -- you might have it already. If so, you just to run it -- Athena prompts you to install it anyway
 Install:
 ```sh
 sudo pacman -S wireshark-qt
