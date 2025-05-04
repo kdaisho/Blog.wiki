@@ -10,7 +10,7 @@ iwconfig
 - _lo_: Loopback interface -- used by the system to communicate with itself
 - _wlan0_ (or wlp0s20fe, or whatever): Wireless network interface (Wi-Fi)
 
-2. Set the network card to monitor mode:
+2. Set the wireless network interface to monitor mode:
 ```sh
 sudo airmon-ng start wlan0
 ```
