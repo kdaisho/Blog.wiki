@@ -43,3 +43,21 @@ Replace the command with `loginctl lock-session` - this is for GNOME.
 
 ### Terminal
 Replace the command with `alacritty` if you chose it over kitty.
+
+## Third thing to do - install Wireshark
+Install:
+```sh
+sudo pacman -S wireshark-qt
+```
+
+Add your user to the wireshark group:
+```sh
+sudo usermod -aG wireshark $USER
+```
+
+Enable group permissions:
+```sh
+sudo chgrp wireshark /usr/bin/dumpcap
+sudo chmod 750 /usr/bin/dumpcap
+sudo setcap cap_net_raw,cap_net_admin=eip /usr/bin/dumpcap
+```
