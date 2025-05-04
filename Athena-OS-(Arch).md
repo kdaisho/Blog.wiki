@@ -35,3 +35,11 @@ reboot
 ```
 
 GDM will now handle your sessions corrctly, and the lock screen should work. You can even use <Super> key for creating shortcut keys.
+
+## Second thing to do - fix shortcuts
+
+### Lock Screen
+Replace the command with `loginctl lock-session` - this is for GNOME.
+
+### Terminal
+Replace the command with `alacritty` if you chose it over kitty.
