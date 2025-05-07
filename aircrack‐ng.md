@@ -1,4 +1,16 @@
-## May, 2025
+## May 6, 2025
+### Deauth attack is ineffective against 5 GHz connections?
+https://forum.aircrack-ng.org/index.php?topic=9638.0
+
+In the thread, someone says:
+
+> Make sure your AP is set to 802.11ac (and not 11ax).
+
+My WiFi adapter (PAU09, Panda) which supports 802.11n.
+
+I should try [ALFA AWUS036AHC](https://www.alfa.com.tw/products/awus036ach_1?variant=40319795789896) soon.
+
+## May 4, 2025
 Don't try 5 GHz frequency. 5 GHz is unbreakable IMO. Let's focus on 2.4 GHz for now. You don't see many but you can definitely find a few even today (as of May 2025).
 
 Here's steps:
