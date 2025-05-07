@@ -6,11 +6,11 @@ In the thread, someone says:
 
 > Make sure your AP is set to 802.11ac (and not 11ax).
 
-My WiFi adapter (PAU09, Panda) which supports 802.11n.
+My WiFi adapter (PAU09, Panda) which supports 802.11n, not 802.11ac.
 
 I should try [ALFA AWUS036AHC](https://www.alfa.com.tw/products/awus036ach_1?variant=40319795789896) soon?
 
-Maybe not. The end of the thread reports no success even with AWUS036ACH. 5 GHz is just invincible.
+Maybe not. The end of the thread they report no success even with AWUS036ACH. 5 GHz is just invincible.
 
 ## May 4, 2025
 Don't try 5 GHz frequency. 5 GHz is unbreakable IMO. Let's focus on 2.4 GHz for now. You don't see many but you can definitely find a few even today (as of May 2025).
