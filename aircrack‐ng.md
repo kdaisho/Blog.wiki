@@ -136,7 +136,7 @@ Let's check the dump files. If handshake occurred between target device and netw
 Open it with Wireshark.
 
 ```sh
-Wireshark MyTest-04.cap
+wireshark MyTest-04.cap
 ```
 There could be a tons of data. They don't look to make sense, you can browse, filter the list with `eapol`*. We'll try to extract the password from this.
 
