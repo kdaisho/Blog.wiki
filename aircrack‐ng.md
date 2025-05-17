@@ -1,3 +1,9 @@
+## May 17, 2025
+### 5GHz is killable!
+Using Yagi antenna, I successfully deauthed Samsung Galaxy A54 (Phone). Maybe it's just a distance. And the capture file was also successfully brute-forced (although I know the pw). But I also took one more down with full handshake (4 of 4).
+
+---
+
 ## May 6, 2025
 ### Deauth attack is ineffective against 5 GHz connections?
 https://forum.aircrack-ng.org/index.php?topic=9638.0
