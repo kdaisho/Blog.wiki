@@ -17,6 +17,31 @@ sudo ufw enable
 sudo ufw status verbose
 ```
 
+4. Make sure the status survive reboot!
+
+I noticed that `ufw` was disabled even setting enabled a few weeks ago. So make sure to run this at the end:
+```sh
+sudo systemctl enable ufw
+```
+This ensures your firewall rules are applied at startup without you having to manually enable them again.
+
+__So - is `ufw enable` not enough?__
+
+- In many setups, `sudo ufw enable` also enables the service for auto-start.
+- But in some distributions (or depending on versions), you still need to run `sudo systemctl enable ufw` to guarantee persistence across reboots. Especially on Arch-based systems like Athena, it's safer to run both:
+```sh
+sudo ufw enable
+sudo systemctl enable ufw
+```
+
+__How to check if `ufw` is enabled at boot:__
+```sh
+systemctl is-enabled ufw
+```
+- If it returns `enabled`, you're all set for auto-start.
+ 
+
+
 ## What these rules do:
 - `deny incoming`: Blocks all unsolicited inbound connections (e.g., port scans, remote shell attempts)
 - `allow outgoing`: Allows your device to make outbound connections (e.g., to websites, VPNs, email servers)
