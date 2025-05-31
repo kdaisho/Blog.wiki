@@ -1,1 +1,2 @@
+- Wordlists location - `/usr/share/payloads`
 - [Installation & setup guide](https://github.com/kdaisho/Blog/wiki/Installation-&-setup-guide)
