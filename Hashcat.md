@@ -45,9 +45,38 @@ hashcat --show your_captured.22000
 
 The results are saved in `~/.local/share/hashcat/hashcat.potfile` (Debian). If you want to rerun Hashcat against the same file, delete the corresponding line in `hashcat.potfile`.
 
+---
+
 ## How to check benchmark
 ```sh
 hashcat -b -m 22000
 ```
 
+## June 8, 2025
+### Running Hashcat against 10 digits password (`ddddd-ddddd`):
+```sh
+5c5484ca...:ea63daa4....:74c246...:<network_name>:<password>
+
+Status...........: Cracked
+Hash.Mode........: 22000 (WPA-PBKDF2-PMKID+EAPOL)
+Hash.Target......: apt***-01.22000
+Time.Started.....: Sun Jun 8 15:49:37 2025 (4 hours, 39 mins)
+Time.Estimated...: Sun Jun 8 20:29:04 2025 (0 secs)
+Kernal.Feature...: Pure Kernel
+Guess.Mask.......: ?d?d?d?d?d-?d?d?d?d?d [11]
+Guess.Queue......: 1/1 (100.00%)
+Speed.#1.........: 370.4 kH/s (9.09ms)
+...
+Progress.........: 6_210_011_136/10_000_000_000 (62.09%)
+...
+
+Started: Sun Jun 8 15:49:35 2025
+Stopped: Sun Jun 8 20:29:06 2025
+```
+
+### What is `kH/s`?
+
+- `kH/s` = 1,000 hashes per second
+- `370.4 kH/s` = 370,400 hashes per second
+- Higher numbers are better--it means your system is faster at trying passwords
 
