@@ -11,7 +11,7 @@ ip link show $IFACE | grep ether
 
 ```
 # for fish
-set IFACE wlan0
+set IFACE wlp0s20f0u4
 set MAC (printf '02:%02X:%02X:%02X:%02X:%02X\n' \
     (math "$RANDOM % 256") (math "$RANDOM % 256") (math "$RANDOM % 256") (math "$RANDOM % 256") (math "$RANDOM % 256"))
 echo "Setting $IFACE MAC to $MAC"
