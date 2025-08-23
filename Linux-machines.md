@@ -1,3 +1,4 @@
+* [How to connect to WiFi from CLI](https://github.com/kdaisho/Blog/wiki/How-to-connect-to-WiFi-from-CLI)
 * [How to take a photo using a linux machine webcam](https://github.com/kdaisho/Blog/wiki/ffmpeg)
 * [How to run a binary without entering password even with sudo privilege](https://github.com/kdaisho/Blog/wiki/How-to-run-a-binary-without-entering-password-even-with-sudo-privilege)
 * [Set up firewalls](https://github.com/kdaisho/Blog/wiki/Set-up-firewalls)
