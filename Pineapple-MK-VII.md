@@ -1,0 +1,10 @@
+1. Install antennas
+2. Connect it to power
+3. Find SSID `Pineapple_XXXX` from network and connect
+4. Visit 172.16.42.1:1471
+5. Login to it
+6. Disable `Pineapple_XXXX`
+
+Downloadable documents PDF is for version 1 and it's deprecated.
+
+Visit for the version 2 documentation: https://docs.hak5.org/wifi-pineapple/wifi-pineapple-mk7-by-hak5/
