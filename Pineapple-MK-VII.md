@@ -1,6 +1,6 @@
 1. Install antennas
 2. Connect it to power
-3. Find SSID `Pineapple_XXXX` from network and connect
+3. Find SSID ~~`Pineapple_XXXX`~~ `pellus_home` from network and connect
 4. Visit 172.16.42.1:1471
 5. Login to it
 6. Disable `Pineapple_XXXX`
