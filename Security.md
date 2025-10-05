@@ -15,6 +15,7 @@ amass intel -d <target domain> -whois
 ```
 
 ## Pages
+* [Pineapple MK VII](https://github.com/kdaisho/Blog/wiki/Pineapple-MK-VII)
 * [Hashcat](https://github.com/kdaisho/Blog/wiki/Hashcat)
 * [Bettercap](https://github.com/kdaisho/Blog/wiki/Bettercap)
 * [How to run Docker on Kali](https://github.com/kdaisho/Blog/wiki/How-to-run-Docker-on-Kali)
