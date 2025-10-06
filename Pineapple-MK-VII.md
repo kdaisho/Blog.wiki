@@ -13,7 +13,7 @@ Visit for the version 2 documentation: https://docs.hak5.org/wifi-pineapple/wifi
 
 ## How to properly shut down
 1. Logout from the UI
-2. Open terminal, SSH into the pineapple -- root@172.16.42.1 then enter the password
+2. Open terminal, SSH into the pineapple -- `ssh root@172.16.42.1` then enter the password
 3. Inside the shell, shut it down with `poweroff` command
 
 
