@@ -2,6 +2,7 @@
 
 * [Home :house:](https://www.github.com/kdaisho/Blog/wiki)
 * [Accessibility](https://github.com/kdaisho/Blog/wiki/Accessibility)
+* [Claude Code](https://github.com/kdaisho/Blog/wiki/Claude-code)
 * [CSS](https://github.com/kdaisho/Blog/wiki/CSS)
 * [Browser](https://github.com/kdaisho/Blog/wiki/Browser)
 * [Figma](https://github.com/kdaisho/Blog/wiki/Figma)
