@@ -1,3 +1,4 @@
+* [MacOS internal screen recording guide](https://github.com/kdaisho/Blog/wiki/MacOS-internal-screen-recording-guide)
 * [Embrace the craft of programming, avoid merely being a tool user](https://github.com/kdaisho/Blog/wiki/Embrace-the-craft-of-programming,-avoid-merely-being-a-tool-user)
 * [Naming ideas](https://github.com/kdaisho/Blog/wiki/Naming-ideas)
 * [Install telnet and join the network in docker](https://github.com/kdaisho/Blog/wiki/Install-telnet-and-join-the-network-in-docker)
