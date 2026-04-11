@@ -1,1 +1,1 @@
-* [Hi](test)
+* [Project NOMAD installation guide](https://github.com/kdaisho/Blog/wiki/Project-Nomad-installation-guide:-Kali-linux-edition)
