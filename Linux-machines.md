@@ -1,3 +1,4 @@
+* [How to set No-Sleep for Kali](https://github.com/kdaisho/Blog/wiki/How-to-set-%22No%E2%80%90Sleep%22-for-Kali)
 * [Kali linux upgrade recovery log](https://github.com/kdaisho/Blog/wiki/Kali-Linux-Update-Recovery-Log:-Post%E2%80%90I-O-Error-&-Dependency-Deadlock)
 * [How to randomize MAC address](https://github.com/kdaisho/Blog/wiki/How-to-randomize-MAC-address)
 * [How to connect to WiFi from CLI](https://github.com/kdaisho/Blog/wiki/How-to-connect-to-WiFi-from-CLI)
