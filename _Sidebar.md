@@ -26,6 +26,7 @@
 * [OP-1](https://github.com/kdaisho/Blog/wiki/OP-1)
 * [Python](https://github.com/kdaisho/Blog/wiki/Python)
 * [PostgreSQL](https://github.com/kdaisho/Blog/wiki/PostgreSQL)
+* [Project NOMAD](https://github.com/kdaisho/Blog/wiki/Project-nomad)
 * [React](https://github.com/kdaisho/Blog/wiki/React)
 * [Recipes :blue_book:](https://github.com/kdaisho/Blog/wiki/Recipes)
 * [Rust](https://github.com/kdaisho/Blog/wiki/Rust)
