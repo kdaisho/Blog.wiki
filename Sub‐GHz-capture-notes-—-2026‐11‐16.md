@@ -42,3 +42,4 @@ No transmissions found 16:13–17:05 or 17:07–17:30.
 
 - Mac: `~/Downloads/flipper-backup/extracted/`
 - Flipper: `/ext/subghz/extracted/` (Sub-GHz → Saved → extracted) — all 8 files copied and MD5-verified
+- Google Drive: `https://drive.google.com/drive/folders/1imviaWfk4_cd1HIK9oDksBZkDVaNUNQZ`
