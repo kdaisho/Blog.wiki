@@ -45,8 +45,6 @@ amass intel -d <target domain> -whois
 
 ## Resources
 
-[Flipper Zero Online Signal Editors/Analyzers](https://github.com/kdaisho/Blog/wiki/Flipper-Zero-Online-Signal-Editors-Analyzers)
-
 [Assetnote Wordlists](https://wordlists.assetnote.io/)
 
 [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
