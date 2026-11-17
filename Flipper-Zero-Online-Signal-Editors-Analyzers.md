@@ -1,0 +1,2 @@
+- [RF Spectrums](https://airfence.pages.dev/pages/rf-spectrum)
+- [Flipper Zero signal editor](https://j0n17.github.io/flipperzero-signal-cutter/)
