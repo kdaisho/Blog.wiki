@@ -1,0 +1,2 @@
+- 434.775 MHz--nothing was captured--this is not the one for the garage
+- 303.875 MHz--nothing was captured--this is not the one for the garage
