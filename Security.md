@@ -42,6 +42,7 @@ amass intel -d <target domain> -whois
 * [aircrack-ng](https://github.com/kdaisho/Blog/wiki/aircrack%E2%80%90ng)
 * [note](https://github.com/kdaisho/Blog/wiki/note)
 * [Wifi protocol versions](https://github.com/kdaisho/Blog/wiki/Wifi-protocol-versions)
+* [Why are passkeys considered secure?](https://github.com/kdaisho/Blog/wiki/Why-are-passkeys-considered-secure)
 
 ## Resources
 
