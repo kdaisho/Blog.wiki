@@ -25,4 +25,4 @@ To
 ```
 
 - [How to dynamically apply syntax highlights on vim](https://github.com/kdaisho/Blog/wiki/How-to-dynamically-apply-syntax-highlights-on-vim)
-
+- [How to format PHP files with HTML in Neovim](https://github.com/kdaisho/Blog/wiki/How-to-format-PHP-files-with-HTML-in-Neovim)
